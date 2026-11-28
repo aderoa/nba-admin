@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA Indiana State 91, IU Columbus 41",
+   "detected_at": "2026-11-28 12:45:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/IU-Columbus-at-Indiana-State/543859"
+  },
+  {
+   "detail": "NCAA Colgate 63, Vermont 58",
+   "detected_at": "2026-11-28 12:45:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/Vermont-at-Colgate/540139"
+  },
+  {
+   "detail": "NCAA Princeton 77, St Thomas 76",
+   "detected_at": "2026-11-28 12:45:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/Princeton-at-St-Thomas/540137"
+  },
+  {
+   "detail": "NCAA NC State 96, Elon 72",
+   "detected_at": "2026-11-28 12:45:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/Elon-at-NC-State/539104"
+  },
+  {
+   "detail": "NCAA Seton Hall 92, Siena 89",
+   "detected_at": "2026-11-28 12:44:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/Siena-at-Seton-Hall/540134"
+  },
+  {
    "detail": "Tom Wilson Australia 84, Iran 67",
    "detected_at": "2026-11-28 07:43:18",
    "source": "SCORES",
@@ -10333,41 +10368,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-19/Khimki-2-at-Avtodor-2/543458"
-  },
-  {
-   "detail": "VTB Youth United League + Maxim Lukov → Avtodor 2",
-   "detected_at": "2026-11-20 08:52:35",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "VTB Youth United League Tsmoki Minsk III 74, Samara 2 67",
-   "detected_at": "2026-11-20 08:52:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-19/Tsmoki-Minsk-III-at-Samara-2/543459"
-  },
-  {
-   "detail": "VTB Youth United League ~ RETURN Egor Batvenkov → Tsmoki Minsk III (from Tsmoki Minsk 2)",
-   "detected_at": "2026-11-20 08:52:31",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "VTB Youth United League ~ RETURN Stanislav Kozel → Tsmoki Minsk III (from Tsmoki Minsk 2)",
-   "detected_at": "2026-11-20 08:52:31",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "VTB Youth United League ~ RETURN Artem Zhebrovsky → Tsmoki Minsk III (from Tsmoki Minsk 2)",
-   "detected_at": "2026-11-20 08:52:31",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10392,8 +10392,8 @@
    "last": "2026-11-27 19:41:52"
   },
   "SCORES": {
-   "count": 6892,
-   "last": "2026-11-28 07:43:18"
+   "count": 6897,
+   "last": "2026-11-28 12:45:18"
   },
   "SHEETS": {
    "count": 5312,
@@ -10412,6 +10412,6 @@
    "last": "2026-11-25 09:08:58"
   }
  },
- "generated_at": "2026-11-28T12:00:41",
- "total": 44783
+ "generated_at": "2026-11-28T12:45:23",
+ "total": 44788
 }
