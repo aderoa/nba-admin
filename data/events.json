@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "Pool Play Saudi Arabia 85, Korea 84",
+   "detected_at": "2026-11-29 12:10:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/national/boxscore/2026-11-29/Korea-at-Saudi-Arabia/516960"
+  },
+  {
+   "detail": "Pool Play Montenegro 77, Ukraine 71",
+   "detected_at": "2026-11-29 12:10:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/national/boxscore/2026-11-29/Montenegro-at-Ukraine/516978"
+  },
+  {
+   "detail": "Pool Play Georgia 92, Portugal 78",
+   "detected_at": "2026-11-29 12:10:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/national/boxscore/2026-11-29/Portugal-at-Georgia/516979"
+  },
+  {
+   "detail": "Pool Play Turkiye 101, Iceland 83",
+   "detected_at": "2026-11-29 12:10:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/national/boxscore/2026-11-29/Iceland-at-Turkiye/516995"
+  },
+  {
+   "detail": "Basketball Africa League - Qualification Patriots BBC 111, Dar City Basketball Team 99",
+   "detected_at": "2026-11-29 12:09:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-29/Dar-City-Basketball-Team-at-Patriots-BBC/546686"
+  },
+  {
+   "detail": "Alex Sarr  ~ position: Center -> Center / power forward",
+   "detected_at": "2026-11-29 12:09:35",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Alex_Sarr"
+  },
+  {
+   "detail": "Tristan Vukčević  ~ position: Power forward -> Center",
+   "detected_at": "2026-11-29 12:09:35",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Tristan_Vuk%C4%8Devi%C4%87"
+  },
+  {
    "detail": "Adama Bal  ~ number: 8 -> 72",
    "detected_at": "2026-11-29 08:46:09",
    "source": "WIKI",
@@ -10322,54 +10371,6 @@
    "detected_at": "2026-11-21 06:16:19",
    "source": "GLEAGUE",
    "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-11-21  Acquired from Player Pool: Conor Enright (Cruise)",
-   "detected_at": "2026-11-21 06:16:19",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "BNXT League CB Liege Mailleux 94, Kortrijk Spurs 93",
-   "detected_at": "2026-11-21 05:53:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-20/Kortrijk-Spurs-at-CB-Liege-Mailleux/527983"
-  },
-  {
-   "detail": "BNXT League + Timo Casteele → Kortrijk Spurs",
-   "detected_at": "2026-11-21 05:53:35",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Polish OBL Gornik Zamek Ksiaz Walbrzych 70, GTK Gliwice 52",
-   "detected_at": "2026-11-21 05:53:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-20/GTK-Gliwice-at-Gornik-Zamek-Ksiaz-Walbrzych/531901"
-  },
-  {
-   "detail": "Polish OBL + Maksymilian Karwik → Gornik Zamek Ksiaz Walbrzych",
-   "detected_at": "2026-11-21 05:53:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Polish OBL + Filip Drzazga → Gornik Zamek Ksiaz Walbrzych",
-   "detected_at": "2026-11-21 05:53:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Finnish Korisliiga Korihait 103, Tapiolan Honka 99",
-   "detected_at": "2026-11-21 05:53:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-20/Tapiolan-Honka-at-Korihait/537403"
   }
  ],
  "feeds": {
@@ -10394,8 +10395,8 @@
    "last": "2026-11-29 08:07:45"
   },
   "SCORES": {
-   "count": 7022,
-   "last": "2026-11-29 08:09:45"
+   "count": 7027,
+   "last": "2026-11-29 12:10:23"
   },
   "SHEETS": {
    "count": 5312,
@@ -10406,14 +10407,14 @@
    "last": "2026-11-27 10:07:12"
   },
   "WIKI": {
-   "count": 10568,
-   "last": "2026-11-29 08:46:09"
+   "count": 10570,
+   "last": "2026-11-29 12:09:35"
   },
   "WIKIWATCH": {
    "count": 681,
    "last": "2026-11-29 08:37:59"
   }
  },
- "generated_at": "2026-11-29T11:34:37",
- "total": 44975
+ "generated_at": "2026-11-29T12:10:27",
+ "total": 44982
 }
