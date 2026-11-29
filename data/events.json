@@ -1,6 +1,153 @@
 {
  "events": [
   {
+   "detail": "NCAA Duquesne 79, South Carolina State 53",
+   "detected_at": "2026-11-28 20:35:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/South-Carolina-State-at-Duquesne/543046"
+  },
+  {
+   "detail": "NCAA Pennsylvania 83, Bucknell 68",
+   "detected_at": "2026-11-28 20:35:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/Bucknell-at-Pennsylvania-/535332"
+  },
+  {
+   "detail": "NCAA Notre Dame 70, Stonehill 51",
+   "detected_at": "2026-11-28 20:35:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/Stonehill-at-Notre-Dame/539337"
+  },
+  {
+   "detail": "NCAA California 66, Minnesota 54",
+   "detected_at": "2026-11-28 20:35:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-28/California-at-Minnesota/537449"
+  },
+  {
+   "detail": "Montenegrin Prva A Liga Studentski Centar Podgorica 85, KK Kotor 67",
+   "detected_at": "2026-11-28 20:34:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/Studentski-Centar-Podgorica-at-KK-Kotor/546174"
+  },
+  {
+   "detail": "Montenegrin Prva A Liga + Aleksander Begovic → KK Kotor",
+   "detected_at": "2026-11-28 20:34:42",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Montenegrin Prva A Liga KK Jedinstvo Bijelo Polje 98, KK Lovcen Cetinje 84",
+   "detected_at": "2026-11-28 20:34:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/KK-Jedinstvo-Bijelo-Polje-at-KK-Lovcen-Cetinje/546176"
+  },
+  {
+   "detail": "Montenegrin Prva A Liga ~ RETURN Vasilije Vucinic → KK Jedinstvo Bijelo Polje (from KK Mornar)",
+   "detected_at": "2026-11-28 20:34:37",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Lithuanian NKL Marijampole Suduva Arvi 102, Jurbarko Jurbarkas Karys 83",
+   "detected_at": "2026-11-28 20:34:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/Jurbarko-Jurbarkas-Karys-at-Marijampole-Suduva-Arvi/546491"
+  },
+  {
+   "detail": "Belarusian BPL Tsmoki Minsk 86, Grondo GrGU 49",
+   "detected_at": "2026-11-28 20:34:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/Grondo-GrGU-at-Tsmoki-Minsk/544922"
+  },
+  {
+   "detail": "Lithuanian NKL Olimpas Palangos 93, Telsiai 79",
+   "detected_at": "2026-11-28 20:34:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/Telsiai-at-Olimpas-Palangos/546486"
+  },
+  {
+   "detail": "Lithuanian NKL Lietuvos Rytas II 85, Silute 80",
+   "detected_at": "2026-11-28 20:34:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/Silute-at-Lietuvos-Rytas-II/546488"
+  },
+  {
+   "detail": "Belarusian BPL Rubon 111, Brest Region 72",
+   "detected_at": "2026-11-28 20:34:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/Brest-Region-at-Rubon/544923"
+  },
+  {
+   "detail": "Belarusian BPL ~ RETURN Dmitry Kontsevich → Brest Region (from Brest Region II)",
+   "detected_at": "2026-11-28 20:34:09",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Belarusian BPL ~ RETURN Ilya Vasilevsky → Rubon (from Rubon 2)",
+   "detected_at": "2026-11-28 20:34:09",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Belarusian BPL Borisfen Mogilev 69, GOCOR Soj Gomel 59",
+   "detected_at": "2026-11-28 20:34:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/Borisfen-Mogilev-at-GOCOR-Soj-Gomel/544924"
+  },
+  {
+   "detail": "Belarusian BPL ~ RETURN Artem Pototsky → GOCOR Soj Gomel (from Gomel Lynx Youth)",
+   "detected_at": "2026-11-28 20:34:04",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Belarusian BPL ~ RETURN Danil Kanishev → GOCOR Soj Gomel (from Gomel Lynx Youth)",
+   "detected_at": "2026-11-28 20:34:04",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Lithuanian NKL Vilniaus Stekas 84, Kauno LKKA Atletas 72",
+   "detected_at": "2026-11-28 20:34:01",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-28/Kauno-LKKA-Atletas-at-Vilniaus-Stekas/546490"
+  },
+  {
+   "detail": "Lithuanian NKL + Vilius Valuntonis → Vilniaus Stekas",
+   "detected_at": "2026-11-28 20:33:58",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Lithuanian NKL ~ MOVED Mykhailo Bublyk → Vilniaus Stekas (from Marijampole Suduva Arvi)",
+   "detected_at": "2026-11-28 20:33:58",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
    "detail": "Lithuanian NKL Kedainiu SC 90, Kretingos Kretinga 60",
    "detected_at": "2026-11-28 20:33:42",
    "source": "SCORES",
@@ -10232,153 +10379,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-20/SK-Cherkasy-Monkeys-at-BC-Goverla/546432"
-  },
-  {
-   "detail": "Euroleague Anadolu Efes 107, ASVEL Basket 81",
-   "detected_at": "2026-11-21 04:48:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-20/ASVEL-Basket-at-Anadolu-Efes/526901"
-  },
-  {
-   "detail": "French LNB Pro B Orleans Loiret Basket 86, Poitiers Basket 86 77",
-   "detected_at": "2026-11-21 04:48:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Poitiers-Basket-86-at-Orleans-Loiret-Basket/537910"
-  },
-  {
-   "detail": "German Pro B Ahorn Camp BIS Baskets Speyer 80, Culture City Weimar 75",
-   "detected_at": "2026-11-21 04:48:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Ahorn-Camp-BIS-Baskets-Speyer-at-Culture-City-Weimar/525740"
-  },
-  {
-   "detail": "Shannon Evans  ~ number: - -> 2",
-   "detected_at": "2026-11-21 04:48:27",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Shannon_Evans"
-  },
-  {
-   "detail": "Igor Marić (basketball)  ~ team: Ía -> ÍA",
-   "detected_at": "2026-11-21 04:48:27",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Igor_Mari%C4%87_(basketball)"
-  },
-  {
-   "detail": "Igor Marić (basketball)  ~ league: Fursta deild -> 1. deild karla",
-   "detected_at": "2026-11-21 04:48:27",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Igor_Mari%C4%87_(basketball)"
-  },
-  {
-   "detail": "Igor Marić (basketball)  ~ CAREER  + 2026 Valur",
-   "detected_at": "2026-11-21 04:48:27",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Igor_Mari%C4%87_(basketball)"
-  },
-  {
-   "detail": "Igor Marić (basketball)  ~ CAREER  + 2026–present ÍA",
-   "detected_at": "2026-11-21 04:48:27",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Igor_Mari%C4%87_(basketball)"
-  },
-  {
-   "detail": "Awudu Abass  ~ number: 55 -> 50",
-   "detected_at": "2026-11-21 04:48:27",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Awudu_Abass"
-  },
-  {
-   "detail": "NCAA Kennesaw State 96, Southeastern Louisiana 59",
-   "detected_at": "2026-11-20 21:08:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Southeastern-Louisiana-at-Kennesaw-State/537576"
-  },
-  {
-   "detail": "NCAA Georgia 88, Georgia Tech 82",
-   "detected_at": "2026-11-20 21:08:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Georgia-at-Georgia-Tech/528977"
-  },
-  {
-   "detail": "NCAA Mississippi State 72, Tulsa 61",
-   "detected_at": "2026-11-20 21:07:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Mississippi-State-at-Tulsa/543007"
-  },
-  {
-   "detail": "NCAA Drexel 75, Saint Josephs 64",
-   "detected_at": "2026-11-20 21:07:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Saint-Josephs-at-Drexel/539737"
-  },
-  {
-   "detail": "NCAA Harvard 77, Holy Cross 65",
-   "detected_at": "2026-11-20 21:07:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Harvard-at-Holy-Cross/539736"
-  },
-  {
-   "detail": "NCAA Murray State 70, Wisconsin 53",
-   "detected_at": "2026-11-20 21:07:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Wisconsin-at-Murray-State/535235"
-  },
-  {
-   "detail": "NCAA Pittsburgh 104, Central Michigan 82",
-   "detected_at": "2026-11-20 21:07:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Central-Michigan-at-Pittsburgh/530482"
-  },
-  {
-   "detail": "NCAA Iowa 83, Xavier 65",
-   "detected_at": "2026-11-20 21:07:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Iowa-at-Xavier/530484"
-  },
-  {
-   "detail": "NCAA Arkansas 92, Mississippi Valley State 48",
-   "detected_at": "2026-11-20 21:07:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Mississippi-Valley-State-at-Arkansas/543009"
-  },
-  {
-   "detail": "NCAA Virginia 103, Loyola MD 61",
-   "detected_at": "2026-11-20 21:07:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-20/Loyola-MD-at-Virginia/539735"
-  },
-  {
-   "detail": "Adriatic League Liga ABA KK Bosna 73, Ilirija 67",
-   "detected_at": "2026-11-20 21:07:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-20/Ilirija-at-KK-Bosna/537388"
-  },
-  {
-   "detail": "Adriatic League Liga ABA BC Igokea 71, FMP Beograd 69",
-   "detected_at": "2026-11-20 21:07:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-20/BC-Igokea-at-FMP-Beograd/537390"
   }
  ],
  "feeds": {
@@ -10399,12 +10399,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12058,
-   "last": "2026-11-28 17:02:54"
+   "count": 12066,
+   "last": "2026-11-28 20:34:42"
   },
   "SCORES": {
-   "count": 6979,
-   "last": "2026-11-28 20:33:42"
+   "count": 6992,
+   "last": "2026-11-28 20:35:30"
   },
   "SHEETS": {
    "count": 5312,
@@ -10423,6 +10423,6 @@
    "last": "2026-11-28 17:54:13"
   }
  },
- "generated_at": "2026-11-28T20:33:50",
- "total": 44908
+ "generated_at": "2026-11-28T21:28:30",
+ "total": 44929
 }
