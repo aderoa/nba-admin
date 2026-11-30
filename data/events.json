@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "Spanish Segunda FEB Spanish Basketball Academy 78, CB Badajoz 70",
+   "detected_at": "2026-11-29 20:45:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-29/CB-Badajoz-at-Spanish-Basketball-Academy/527642"
+  },
+  {
+   "detail": "Spanish Segunda FEB ~ MOVED Hugo Ferreira → CB Badajoz (from FIBWI Palma)",
+   "detected_at": "2026-11-29 20:45:49",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Spanish Segunda FEB Movistar Estudiantes 77, CB Algeciras 74",
+   "detected_at": "2026-11-29 20:45:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-29/CB-Algeciras-at-Movistar-Estudiantes/527640"
+  },
+  {
+   "detail": "Spanish Segunda FEB + Amadeo Vera Picazo → Movistar Estudiantes",
+   "detected_at": "2026-11-29 20:45:44",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Spanish Segunda FEB Club Baloncesto Toledo Basketball 102, Clinica Ponferrada SDP 83",
+   "detected_at": "2026-11-29 20:45:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-29/Clinica-Ponferrada-SDP-at-Club-Baloncesto-Toledo-Basketball/527639"
+  },
+  {
+   "detail": "Spanish Segunda FEB + Victor Moreno → Club Baloncesto Toledo Basketball",
+   "detected_at": "2026-11-29 20:45:39",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Spanish Segunda FEB CB Prat 86, LogroBasket Logi7 72",
+   "detected_at": "2026-11-29 20:45:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-29/CB-Prat-at-LogroBasket-Logi7/527818"
+  },
+  {
+   "detail": "Spanish Segunda FEB Melilla Ciudad Del Deporte 89, CB Getafe 68",
+   "detected_at": "2026-11-29 20:45:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-11-29/CB-Getafe-at-Melilla-Ciudad-Del-Deporte/527643"
+  },
+  {
    "detail": "Norchad Omier  ~ height_in: 7 -> 5",
    "detected_at": "2026-11-29 20:31:36",
    "source": "WIKI",
@@ -10321,62 +10377,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "French LNB Espoirs + Oluwakayode Erogbogbo → Espoirs Chalon Saone",
-   "detected_at": "2026-11-21 15:55:36",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "French NM1 Union Tours Metropole Basket 91, Union Tarbes Lourdes Pyrennes Basket 57",
-   "detected_at": "2026-11-21 15:55:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Union-Tarbes-Lourdes-Pyrennes-Basket-at-Union-Tours-Metropole-Basket/535781"
-  },
-  {
-   "detail": "French NM1 Saint Chamond NM1 74, Lyonso Basket 59",
-   "detected_at": "2026-11-21 15:55:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Lyonso-Basket-at-Saint-Chamond-NM1/535774"
-  },
-  {
-   "detail": "French NM1 ~ RETURN Pape Moustapha Diop → Saint Chamond NM1 (from Saint Chamond Pro B)",
-   "detected_at": "2026-11-21 15:55:27",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Israeli BSL Hapoel Tel Aviv 85, Elitzur Kiryat Ata 60",
-   "detected_at": "2026-11-21 15:55:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Elitzur-Kiryat-Ata-at-Hapoel-Tel-Aviv/536940"
-  },
-  {
-   "detail": "Israeli BSL + Itay Movsowitz → Elitzur Kiryat Ata",
-   "detected_at": "2026-11-21 15:55:23",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Israeli BSL Maccabi FOX Tel Aviv 93, Hapoel Unet Holon 58",
-   "detected_at": "2026-11-21 15:55:20",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Hapoel-Unet-Holon-at-Maccabi-FOX-Tel-Aviv/536941"
-  },
-  {
-   "detail": "Israeli BSL + Gur Lavy → Maccabi FOX Tel Aviv",
-   "detected_at": "2026-11-21 15:55:19",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10397,12 +10397,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12068,
-   "last": "2026-11-29 18:13:37"
+   "count": 12071,
+   "last": "2026-11-29 20:45:49"
   },
   "SCORES": {
-   "count": 7073,
-   "last": "2026-11-29 19:40:42"
+   "count": 7078,
+   "last": "2026-11-29 20:45:52"
   },
   "SHEETS": {
    "count": 5312,
@@ -10421,6 +10421,6 @@
    "last": "2026-11-29 08:37:59"
   }
  },
- "generated_at": "2026-11-29T20:40:24",
- "total": 45040
+ "generated_at": "2026-11-29T20:46:23",
+ "total": 45048
 }
