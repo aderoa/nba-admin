@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "detail": "2026-11-30  Utah Jazz waived center Tony Bradley.",
+   "detected_at": "2026-11-30 14:15:15",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
    "detail": "Cam Thomas  ~ team: Free agent -> Utah Jazz",
    "detected_at": "2026-11-30 14:13:35",
    "source": "WIKI",
@@ -10358,13 +10364,6 @@
    "detected_at": "2026-11-22 07:06:58",
    "source": "GLEAGUE",
    "type": "Waived/Buyout"
-  },
-  {
-   "detail": "NCAA Canisius 91, Albany 81",
-   "detected_at": "2026-11-21 20:19:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-21/Albany-at-Canisius/542305"
   }
  ],
  "feeds": {
@@ -10397,8 +10396,8 @@
    "last": "2026-11-23 11:47:18"
   },
   "TRANSACTIONS": {
-   "count": 718,
-   "last": "2026-11-30 13:51:34"
+   "count": 719,
+   "last": "2026-11-30 14:15:15"
   },
   "WIKI": {
    "count": 10599,
@@ -10409,6 +10408,6 @@
    "last": "2026-11-29 08:37:59"
   }
  },
- "generated_at": "2026-11-30T14:13:36",
- "total": 45121
+ "generated_at": "2026-11-30T14:15:27",
+ "total": 45122
 }
