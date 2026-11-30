@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Norchad Omier  ~ height_in: 7 -> 5",
+   "detected_at": "2026-11-29 20:31:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Norchad_Omier"
+  },
+  {
+   "detail": "NCAA Grand Canyon 91, Incarnate Word 71",
+   "detected_at": "2026-11-29 19:40:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-29/Incarnate-Word-at-Grand-Canyon/532519"
+  },
+  {
+   "detail": "NCAA Washington 68, Norfolk State 59",
+   "detected_at": "2026-11-29 19:40:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-29/Norfolk-State-at-Washington/543052"
+  },
+  {
+   "detail": "NCAA North Texas 62, Drake 47",
+   "detected_at": "2026-11-29 19:40:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-29/Drake-at-North-Texas/544019"
+  },
+  {
+   "detail": "NCAA Houston 95, Queens University 60",
+   "detected_at": "2026-11-29 19:40:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-29/Queens-University-at-Houston/541117"
+  },
+  {
    "detail": "Belarusian BPL RCOP SDUSHOR 115, Brest Region II 44",
    "detected_at": "2026-11-29 19:39:40",
    "source": "SCORES",
@@ -10342,41 +10377,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "German Pro A HAKRO Merlins Crailsheim 79, Nurnberg Falcons BC 72",
-   "detected_at": "2026-11-21 15:55:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Nurnberg-Falcons-BC-at-HAKRO-Merlins-Crailsheim/528170"
-  },
-  {
-   "detail": "German Pro A ~ MOVED Trevor Baskin → Nurnberg Falcons BC (from Sporting Clube de Portugal)",
-   "detected_at": "2026-11-21 15:55:14",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "German Pro A PS Karlsruhe Lions 82, VfL SparkassenStars Bochum 74",
-   "detected_at": "2026-11-21 15:55:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/VfL-SparkassenStars-Bochum-at-PS-Karlsruhe-Lions/528169"
-  },
-  {
-   "detail": "German Pro B TV 1862 Langen 86, TSG Reutlingen Ravens 75",
-   "detected_at": "2026-11-21 15:55:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/TSG-Reutlingen-Ravens-at-TV-1862-Langen/525741"
-  },
-  {
-   "detail": "German Pro A Walter Tigers Tubingen 67, ETB Miners Essen 63",
-   "detected_at": "2026-11-21 15:55:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/ETB-Miners-Essen-at-Walter-Tigers-Tubingen/528168"
   }
  ],
  "feeds": {
@@ -10401,8 +10401,8 @@
    "last": "2026-11-29 18:13:37"
   },
   "SCORES": {
-   "count": 7069,
-   "last": "2026-11-29 19:39:40"
+   "count": 7073,
+   "last": "2026-11-29 19:40:42"
   },
   "SHEETS": {
    "count": 5312,
@@ -10413,14 +10413,14 @@
    "last": "2026-11-27 10:07:12"
   },
   "WIKI": {
-   "count": 10580,
-   "last": "2026-11-29 17:29:34"
+   "count": 10581,
+   "last": "2026-11-29 20:31:36"
   },
   "WIKIWATCH": {
    "count": 681,
    "last": "2026-11-29 08:37:59"
   }
  },
- "generated_at": "2026-11-29T19:39:49",
- "total": 45035
+ "generated_at": "2026-11-29T20:31:38",
+ "total": 45040
 }
