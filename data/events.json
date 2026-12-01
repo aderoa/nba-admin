@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "Tony Bradley (basketball)  ~ team: Utah Jazz -> Free agent",
+   "detected_at": "2026-11-30 18:31:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Tony_Bradley_(basketball)"
+  },
+  {
+   "detail": "Tony Bradley (basketball)  ~ league: NBA -> -",
+   "detected_at": "2026-11-30 18:31:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Tony_Bradley_(basketball)"
+  },
+  {
+   "detail": "Tony Bradley (basketball)  ~ position: Center / power forward -> Center / Power forward",
+   "detected_at": "2026-11-30 18:31:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Tony_Bradley_(basketball)"
+  },
+  {
+   "detail": "Tony Bradley (basketball)  ~ number: 13 -> -",
+   "detected_at": "2026-11-30 18:31:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Tony_Bradley_(basketball)"
+  },
+  {
+   "detail": "Tony Bradley (basketball)  ~ CAREER  + Utah Jazz",
+   "detected_at": "2026-11-30 18:31:36",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Tony_Bradley_(basketball)"
+  },
+  {
+   "detail": "Tony Bradley  ~ 76384: team -> Utah Jazz",
+   "detected_at": "2026-11-30 18:22:04",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "Free agent"
+  },
+  {
+   "detail": "Tony Bradley  ~ 76384: league -> NBA",
+   "detected_at": "2026-11-30 18:22:04",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": ""
+  },
+  {
+   "detail": "Tony Bradley  ~ 76384: position -> Center / power forward",
+   "detected_at": "2026-11-30 18:22:04",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "Center / Power forward"
+  },
+  {
+   "detail": "Tony Bradley  ~ 76384: number -> 13",
+   "detected_at": "2026-11-30 18:22:04",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": ""
+  },
+  {
    "detail": "2026-11-30  Utah Jazz waived center Tony Bradley.",
    "detected_at": "2026-11-30 14:15:15",
    "source": "TRANSACTIONS",
@@ -10310,60 +10373,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Alessandro_Pajola"
-  },
-  {
-   "detail": "2026-11-21  Recalled: Dailyn Swain (Bulls)",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-11-21  Waivers Cleared: Myron Amey",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-11-21  Acquired from Player Pool: Myron Amey (Gold)",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-11-21  Waivers Cleared: Kalifa Sakho",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-11-21  Acquired: Emoni Bates (Legends)",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-11-21  Waived: Conor Enright (Cruise)",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-11-21  Waivers Cleared: Conor Enright",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-11-21  Acquired from Player Pool: Jamar Brown (Lakers)",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-11-22  Waived: Aj Staton Mccray (Skyforce)",
-   "detected_at": "2026-11-22 07:06:58",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
   }
  ],
  "feeds": {
@@ -10400,14 +10409,14 @@
    "last": "2026-11-30 14:15:15"
   },
   "WIKI": {
-   "count": 10599,
-   "last": "2026-11-30 14:13:35"
+   "count": 10604,
+   "last": "2026-11-30 18:31:36"
   },
   "WIKIWATCH": {
-   "count": 681,
-   "last": "2026-11-29 08:37:59"
+   "count": 685,
+   "last": "2026-11-30 18:22:04"
   }
  },
- "generated_at": "2026-11-30T17:51:33",
- "total": 45122
+ "generated_at": "2026-11-30T18:31:40",
+ "total": 45131
 }
