@@ -1,6 +1,18 @@
 {
  "events": [
   {
+   "detail": "2026-27 Veteran Signings  - REMOVED 2 Years for $26,100,000. Rest of Season. Minimum Salary Exception. Team option to extend the contract to include the 2028-29 Season. Insurance Premium Reimbursement. Skill; Injury or Illness; Mental. Compensation protection for 2027-28 Season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2027 NBA Draft. Compensation protection for 2028-29 Season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2028 NBA Draft. Love of the Game. Physical Exam. Alt. 7(b).",
+   "detected_at": "2026-12-01 12:53:17",
+   "source": "DOCS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "2026-27 Veteran Signings  + ADDED  2 Years for $5,882,489. Rest of Season. Minimum Salary Exception. Skill; Injury or Illness. Compensation protection for 2027-28 Season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2027 NBA Draft. Compensation protection for 2028-29 Season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2028 NBA Draft. Love of the Game. Physical Exam. Alt. 7(b).",
+   "detected_at": "2026-12-01 12:53:17",
+   "source": "DOCS",
+   "type": "ADDED"
+  },
+  {
    "detail": "2026-27 Veteran Signings  + ADDED  Kevin Porter Jr. Orlando Magic",
    "detected_at": "2026-12-01 12:51:16",
    "source": "DOCS",
@@ -10322,26 +10334,12 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Radnicki-1950-Kragujevac-at-KK-Dynamic/545604"
-  },
-  {
-   "detail": "Swedish Basketligan Sloga Uppsala 83, Hogsbo 82",
-   "detected_at": "2026-11-22 07:18:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Sloga-Uppsala-at-Hogsbo/524658"
-  },
-  {
-   "detail": "German BBL BV Chemnitz 99 93, Gladiators Trier 80",
-   "detected_at": "2026-11-22 07:18:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/BV-Chemnitz-99-at-Gladiators-Trier/528690"
   }
  ],
  "feeds": {
   "DOCS": {
-   "count": 4418,
-   "last": "2026-12-01 12:51:16"
+   "count": 4420,
+   "last": "2026-12-01 12:53:17"
   },
   "GLEAGUE": {
    "count": 1343,
@@ -10380,6 +10378,6 @@
    "last": "2026-11-30 19:12:01"
   }
  },
- "generated_at": "2026-12-01T12:51:25",
- "total": 45208
+ "generated_at": "2026-12-01T12:53:25",
+ "total": 45210
 }
