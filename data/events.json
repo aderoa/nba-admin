@@ -1,6 +1,60 @@
 {
  "events": [
   {
+   "detail": "ORL  CHANGED Porter Jr., Kevin  -  col3: 2449421.0 -> 2431769.0, col4: - -> 3450720.0, col9: 2449421 -> 5882489",
+   "detected_at": "2026-12-01 13:00:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "ORL  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 224949278 -> 224931626, col4: 192650136.6 -> 196100856.6, col9: 798019054.6 -> 801452122.6",
+   "detected_at": "2026-12-01 13:00:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "ORL  CHANGED Players Under Contract  -  col3: 212314741 -> 212297089, col4: 192650136.6 -> 196100856.6",
+   "detected_at": "2026-12-01 13:00:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "ORL  CHANGED Rest of Season Contracts  -  col3: 2449421 -> 2431769, col4: 0 -> 3450720",
+   "detected_at": "2026-12-01 13:00:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED Luxury Tax  -  col23: 19886741.04 -> 19869089.04",
+   "detected_at": "2026-12-01 13:00:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED 4th Incremental Tax Bracket  -  col23: 13450769.94 -> 13366922.94",
+   "detected_at": "2026-12-01 13:00:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED Tax Liability  -  col23: 46139519.94 -> 46055672.94",
+   "detected_at": "2026-12-01 13:00:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "2026-27 Veteran Signings  - REMOVED 2 Years for $5,882,489. Rest of Season. Minimum Salary Exception. Skill; Injury or Illness. Compensation protection for 2026-27 Season is $350,000. Compensation for 2027-28 season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2027-28 Moratorium Period. Prior Injury Exclusion (“Right Knee”). Love of the Game. Physical Exam. Alt. 7(b).",
+   "detected_at": "2026-12-01 13:00:17",
+   "source": "DOCS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "2026-27 Veteran Signings  + ADDED  2 Years for $5,882,489. Rest of Season. Minimum Salary Exception. Skill; Injury or Illness. Compensation protection for 2026-27 Season is $350,000. Compensation for 2027-28 season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2027-28 Salary Cap Year Moratorium Period. Prior Injury Exclusion (“Right Knee”). Love of the Game. Physical Exam. Alt. 7(b).",
+   "detected_at": "2026-12-01 13:00:17",
+   "source": "DOCS",
+   "type": "ADDED"
+  },
+  {
    "detail": "2026-27 Veteran Signings  - REMOVED 26-27 $2,431,000",
    "detected_at": "2026-12-01 12:58:36",
    "source": "DOCS",
@@ -10254,75 +10308,12 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Slovan-Bratislava-at-KK-Cedevita-Olimpija-Ljubljana/537394"
-  },
-  {
-   "detail": "Polish OBL Anwil Wloclawek 97, King Szczecin 80",
-   "detected_at": "2026-11-22 07:20:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Anwil-Wloclawek-at-King-Szczecin/531902"
-  },
-  {
-   "detail": "Polish OBL Arriva Polski Cukier Torun 101, Start Lublin 94",
-   "detected_at": "2026-11-22 07:20:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Arriva-Polski-Cukier-Torun-at-Start-Lublin/531906"
-  },
-  {
-   "detail": "Slovakian Extraliga BC Prievidza 106, BC Komarno 77",
-   "detected_at": "2026-11-22 07:20:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/BC-Prievidza-at-BC-Komarno/534280"
-  },
-  {
-   "detail": "Portuguese LPB CAB Madeira 86, Esgueira 82",
-   "detected_at": "2026-11-22 07:20:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/CAB-Madeira-at-Esgueira/534860"
-  },
-  {
-   "detail": "Portuguese LPB Sporting Clube de Portugal 74, Portimonense 65",
-   "detected_at": "2026-11-22 07:20:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Portimonense-at-Sporting-Clube-de-Portugal/534861"
-  },
-  {
-   "detail": "Portuguese LPB Queluz Sintra 82, Braga 76",
-   "detected_at": "2026-11-22 07:20:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Braga-at-Queluz-Sintra/534862"
-  },
-  {
-   "detail": "Portuguese LPB Vitoria Alves Guimaraes 85, UD Oliveirense Cacarola 84",
-   "detected_at": "2026-11-22 07:20:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Vitoria-Alves-Guimaraes-at-UD-Oliveirense-Cacarola/534863"
-  },
-  {
-   "detail": "Hungarian NBIA NHSZ Szolnoki Olajbanyasz 88, KTE Duna Aszfalt 82",
-   "detected_at": "2026-11-22 07:19:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/NHSZ-Szolnoki-Olajbanyasz-at-KTE-Duna-Aszfalt/535414"
-  },
-  {
-   "detail": "Kosovo FBK Golden Eagle YLLI 92, Sigal Prishtina 79",
-   "detected_at": "2026-11-22 07:19:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Sigal-Prishtina-at-Golden-Eagle-YLLI/535925"
   }
  ],
  "feeds": {
   "DOCS": {
-   "count": 4428,
-   "last": "2026-12-01 12:58:36"
+   "count": 4430,
+   "last": "2026-12-01 13:00:17"
   },
   "GLEAGUE": {
    "count": 1343,
@@ -10345,8 +10336,8 @@
    "last": "2026-12-01 08:11:33"
   },
   "SHEETS": {
-   "count": 5328,
-   "last": "2026-12-01 12:57:19"
+   "count": 5335,
+   "last": "2026-12-01 13:00:20"
   },
   "TRANSACTIONS": {
    "count": 719,
@@ -10361,6 +10352,6 @@
    "last": "2026-11-30 19:12:01"
   }
  },
- "generated_at": "2026-12-01T12:58:43",
- "total": 45227
+ "generated_at": "2026-12-01T13:00:26",
+ "total": 45236
 }
