@@ -1,6 +1,84 @@
 {
  "events": [
   {
+   "detail": "ORL  + ADDED  Porter Jr., Kevin",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "ORL  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 222499857 -> 224949278, col9: 795569633.6 -> 798019054.6",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "ORL  CHANGED Players Under Contract  -  col3: 209865320 -> 212314741",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "ORL  CHANGED Rest of Season Contracts  -  col3: 0 -> 2449421",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "ORL  CHANGED Avg, Salary (Mean) (ALL Compensation Obligations)  -  col6: 14 -> 15",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "ORL  CHANGED Avg, Salary (Mean) (No 10-Day K's)  -  col6: 1 -> 0",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED Luxury Tax  -  col23: 17437320.04 -> 19886741.04",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED 4th Incremental Tax Bracket  -  col23: 1816020.19 -> 13450769.94",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED Tax Liability  -  col23: 34504770.19 -> 46139519.94",
+   "detected_at": "2026-12-01 12:57:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "2026-27 Veteran Signings  - REMOVED 2 Years for $5,882,489. Rest of Season. Minimum Salary Exception. Skill; Injury or Illness. Compensation protection for 2026-27 Season is $350,000. Compensation for 2027-28 season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2027-28 Moratorium Period. Compensation protection for 2028-29 Season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2028 NBA Draft. Love of the Game. Physical Exam. Alt. 7(b).",
+   "detected_at": "2026-12-01 12:57:16",
+   "source": "DOCS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "2026-27 Veteran Signings  - REMOVED Execution Date: 7/8/26",
+   "detected_at": "2026-12-01 12:57:16",
+   "source": "DOCS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "2026-27 Veteran Signings  + ADDED  2 Years for $5,882,489. Rest of Season. Minimum Salary Exception. Skill; Injury or Illness. Compensation protection for 2026-27 Season is $350,000. Compensation for 2027-28 season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2027-28 Moratorium Period. Prior Injury Exclusion (“Right Knee”). Love of the Game. Physical Exam. Alt. 7(b).",
+   "detected_at": "2026-12-01 12:57:16",
+   "source": "DOCS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "2026-27 Veteran Signings  + ADDED  Execution Date: 11/25/26",
+   "detected_at": "2026-12-01 12:57:16",
+   "source": "DOCS",
+   "type": "ADDED"
+  },
+  {
    "detail": "2026-27 Veteran Signings  - REMOVED 2 Years for $5,882,489. Rest of Season. Minimum Salary Exception. Skill; Injury or Illness. Compensation protection for 2027-28 Season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2027 NBA Draft. Compensation protection for 2028-29 Season is none but will increase to full if team has not requested waivers on player on or before the date that is two days after the 2028 NBA Draft. Love of the Game. Physical Exam. Alt. 7(b).",
    "detected_at": "2026-12-01 12:55:16",
    "source": "DOCS",
@@ -10241,103 +10319,12 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/MoraBanc-Andorra-at-BAXI-Manresa/533483"
-  },
-  {
-   "detail": "Spanish ACB Unicaja 94, Siblo San Pablo Burgos 71",
-   "detected_at": "2026-11-22 07:19:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Unicaja-at-Siblo-San-Pablo-Burgos/533482"
-  },
-  {
-   "detail": "Spanish ACB ~ MOVED Shannon Evans → Siblo San Pablo Burgos (from ASP Promitheas Patras)",
-   "detected_at": "2026-11-22 07:19:35",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "VTB United League Zenit Saint Petersburg 79, MBA Moscow 75",
-   "detected_at": "2026-11-22 07:19:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Zenit-Saint-Petersburg-at-MBA-Moscow/533331"
-  },
-  {
-   "detail": "VTB United League ~ RETURN Ivan Karpenko → MBA Moscow (from MBA 2 Moscow)",
-   "detected_at": "2026-11-22 07:19:30",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "VTB United League Lokomotiv Kuban 97, Dynamo Vladivostok 90",
-   "detected_at": "2026-11-22 07:19:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Lokomotiv-Kuban-at-Dynamo-Vladivostok/533330"
-  },
-  {
-   "detail": "Slovakian Extraliga MBK Handlova 83, BK Spisska Rytieri 63",
-   "detected_at": "2026-11-22 07:19:22",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/BK-Spisska-Rytieri-at-MBK-Handlova/534282"
-  },
-  {
-   "detail": "Slovakian Extraliga + Martin Pivovar → BK Spisska Rytieri",
-   "detected_at": "2026-11-22 07:19:20",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Swedish Basketligan Sodertalje 90, UMEA Bskt 87",
-   "detected_at": "2026-11-22 07:19:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/UMEA-Bskt-at-Sodertalje/524657"
-  },
-  {
-   "detail": "Bosnian BiH Liga KK Igman Burch Ilidza 93, Orlovik 78",
-   "detected_at": "2026-11-22 07:19:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Orlovik-at-KK-Igman-Burch-Ilidza/540963"
-  },
-  {
-   "detail": "Bosnian BiH Liga + Saladin Preldzic → Orlovik",
-   "detected_at": "2026-11-22 07:19:10",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Croatian A-1 Liga KK Split 95, KK Cedevita Junior Zagreb 75",
-   "detected_at": "2026-11-22 07:19:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/KK-Split-at-KK-Cedevita-Junior-Zagreb/539583"
-  },
-  {
-   "detail": "Macedonian Superleague MZT Skopje Aerodrom 96, KK Stip 74",
-   "detected_at": "2026-11-22 07:19:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/KK-Stip-at-MZT-Skopje-Aerodrom/545404"
-  },
-  {
-   "detail": "Macedonian Superleague KK Pelister Sport Bitola 85, KK Kumanovo 72",
-   "detected_at": "2026-11-22 07:18:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/KK-Kumanovo-at-KK-Pelister-Sport-Bitola/545405"
   }
  ],
  "feeds": {
   "DOCS": {
-   "count": 4422,
-   "last": "2026-12-01 12:55:16"
+   "count": 4426,
+   "last": "2026-12-01 12:57:16"
   },
   "GLEAGUE": {
    "count": 1343,
@@ -10360,8 +10347,8 @@
    "last": "2026-12-01 08:11:33"
   },
   "SHEETS": {
-   "count": 5319,
-   "last": "2026-12-01 12:04:20"
+   "count": 5328,
+   "last": "2026-12-01 12:57:19"
   },
   "TRANSACTIONS": {
    "count": 719,
@@ -10376,6 +10363,6 @@
    "last": "2026-11-30 19:12:01"
   }
  },
- "generated_at": "2026-12-01T12:55:23",
- "total": 45212
+ "generated_at": "2026-12-01T12:57:24",
+ "total": 45225
 }
