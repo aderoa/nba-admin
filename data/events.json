@@ -1,6 +1,42 @@
 {
  "events": [
   {
+   "detail": "UTH  + ADDED  Thomas, Cam",
+   "detected_at": "2026-12-01 14:10:20",
+   "source": "SHEETS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "UTH  CHANGED Bradley, Tony  -  col3: 2449421.0 -> 886741.35632184, col9: 2449421 -> 886741.3563",
+   "detected_at": "2026-12-01 14:10:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "UTH  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 190850100.4 -> 189287420.8, col9: 707783813.3 -> 706221133.6",
+   "detected_at": "2026-12-01 14:10:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "UTH  CHANGED Waived Contracts  -  col3: 2449421 -> 886741.3563",
+   "detected_at": "2026-12-01 14:10:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "UTH  CHANGED Avg, Salary (Mean) (ALL Compensation Obligations)  -  col6: 14 -> 15",
+   "detected_at": "2026-12-01 14:10:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "UTH  CHANGED Avg, Salary (Mean) (No 10-Day K's)  -  col6: 1 -> 0",
+   "detected_at": "2026-12-01 14:10:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "UTH  CHANGED Bradley, Tony  -  TEAM SALARY CAP REPORT\n       -  UTAH JAZZ: 1 - FULL SEASON -> 7 - WAIVED",
    "detected_at": "2026-12-01 14:07:21",
    "source": "SHEETS",
@@ -10260,48 +10296,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Palma-Basquet-Mallorca-at-Palencia-Baloncesto/532931"
-  },
-  {
-   "detail": "Spanish Segunda FEB Lobe Huesca La Magia 105, Amics Castello 83",
-   "detected_at": "2026-11-22 07:21:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Amics-Castello-at-Lobe-Huesca-La-Magia/527809"
-  },
-  {
-   "detail": "Spanish Segunda FEB + Alex Rubin de Celis → Lobe Huesca La Magia",
-   "detected_at": "2026-11-22 07:21:02",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Slovenian SKL Sencur Gorenjska Gradbena Druzba Kranj 82, Helios Domzale 78",
-   "detected_at": "2026-11-22 07:20:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Helios-Domzale-at-Sencur-Gorenjska-Gradbena-Druzba-Kranj/537269"
-  },
-  {
-   "detail": "Slovenian SKL Rogaska Crystal 79, KK Tajfun Sentjur 77",
-   "detected_at": "2026-11-22 07:20:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/KK-Tajfun-Sentjur-at-Rogaska-Crystal/537268"
-  },
-  {
-   "detail": "Slovenian SKL + Jakob Cebasek → KK Tajfun Sentjur",
-   "detected_at": "2026-11-22 07:20:52",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "VTB United League Parma Basket Perm 89, Avtodor Saratov 75",
-   "detected_at": "2026-11-22 07:20:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-21/Parma-Basket-Perm-at-Avtodor-Saratov/533332"
   }
  ],
  "feeds": {
@@ -10330,8 +10324,8 @@
    "last": "2026-12-01 08:11:33"
   },
   "SHEETS": {
-   "count": 5341,
-   "last": "2026-12-01 14:07:21"
+   "count": 5347,
+   "last": "2026-12-01 14:10:20"
   },
   "TRANSACTIONS": {
    "count": 719,
@@ -10346,6 +10340,6 @@
    "last": "2026-11-30 19:12:01"
   }
  },
- "generated_at": "2026-12-01T14:08:45",
- "total": 45242
+ "generated_at": "2026-12-01T14:10:24",
+ "total": 45248
 }
