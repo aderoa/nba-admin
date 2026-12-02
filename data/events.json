@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Gardner Webb 100, Bob Jones 68",
+   "detected_at": "2026-12-02 10:43:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-02/Bob-Jones-at-Gardner-Webb/532526"
+  },
+  {
+   "detail": "NCAA UMBC 72, Army West Point 58",
+   "detected_at": "2026-12-02 10:43:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-02/UMBC-at-Army-West-Point/533635"
+  },
+  {
    "detail": "2026-11-08  Sacramento Kings received draft consideration from Oklahoma City Thunder.",
    "detected_at": "2026-12-02 09:43:34",
    "source": "TRANSACTIONS",
@@ -10241,20 +10255,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Culturaly-Y-Deportiva-Leonesa-at-Jaen-Paraiso-Interior-CB/527636"
-  },
-  {
-   "detail": "Spanish Segunda FEB + Souleymane Traore → Culturaly Y Deportiva Leonesa",
-   "detected_at": "2026-11-23 06:50:59",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification Patriots BBC 77, Munali Suns 72",
-   "detected_at": "2026-11-23 06:50:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-23/Munali-Suns-at-Patriots-BBC/546471"
   }
  ],
  "feeds": {
@@ -10279,8 +10279,8 @@
    "last": "2026-12-01 08:09:38"
   },
   "SCORES": {
-   "count": 7208,
-   "last": "2026-12-02 08:34:21"
+   "count": 7210,
+   "last": "2026-12-02 10:43:47"
   },
   "SHEETS": {
    "count": 5357,
@@ -10299,6 +10299,6 @@
    "last": "2026-12-01 22:35:46"
   }
  },
- "generated_at": "2026-12-02T10:41:22",
- "total": 45401
+ "generated_at": "2026-12-02T10:43:52",
+ "total": 45403
 }
