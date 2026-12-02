@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Jordan Mickey  ~ 28236: team -> -",
+   "detected_at": "2026-12-01 22:35:46",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "Qingdao Eagles"
+  },
+  {
+   "detail": "Jordan Mickey  ~ 28236: league -> -",
+   "detected_at": "2026-12-01 22:35:46",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "CBA"
+  },
+  {
+   "detail": "Jordan Mickey  ~ 28236: position -> -",
+   "detected_at": "2026-12-01 22:35:46",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "Power forward / center"
+  },
+  {
+   "detail": "Jordan Mickey  ~ 28236: number -> -",
+   "detected_at": "2026-12-01 22:35:46",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "55"
+  },
+  {
+   "detail": "Jordan Mickey  ~ 28236: (page changed) -> -",
+   "detected_at": "2026-12-01 22:35:46",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": ""
+  },
+  {
    "detail": "NCAA Seattle 89, Norfolk State 38",
    "detected_at": "2026-12-01 21:53:21",
    "source": "SCORES",
@@ -10228,41 +10263,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "German BBL ~ RETURN Julius Leander Baumer → MHP Riesen (from Porsche BBA)",
-   "detected_at": "2026-11-22 22:26:30",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "German BBL Telekom Baskets Bonn 89, Ratiopharm Ulm 72",
-   "detected_at": "2026-11-22 22:26:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Ratiopharm-Ulm-at-Telekom-Baskets-Bonn/528692"
-  },
-  {
-   "detail": "German BBL ~ RETURN Chukwuemeka Justin Onyyejiaka → Telekom Baskets Bonn (from Dragons Rhoendorf)",
-   "detected_at": "2026-11-22 22:26:25",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Raul Neto  ~ team: Free agent -> Illawarra Hawks",
-   "detected_at": "2026-11-22 22:16:36",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Raul_Neto"
-  },
-  {
-   "detail": "Raul Neto  ~ league: - -> NBL",
-   "detected_at": "2026-11-22 22:16:36",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Raul_Neto"
   }
  ],
  "feeds": {
@@ -10303,10 +10303,10 @@
    "last": "2026-12-01 15:53:26"
   },
   "WIKIWATCH": {
-   "count": 687,
-   "last": "2026-12-01 15:53:37"
+   "count": 692,
+   "last": "2026-12-01 22:35:46"
   }
  },
- "generated_at": "2026-12-01T22:35:37",
- "total": 45344
+ "generated_at": "2026-12-01T22:37:25",
+ "total": 45349
 }
