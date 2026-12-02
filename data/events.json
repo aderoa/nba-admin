@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Seattle 89, Norfolk State 38",
+   "detected_at": "2026-12-01 21:53:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-01/Norfolk-State-at-Seattle/538018"
+  },
+  {
+   "detail": "NCAA UCLA 88, Oregon 73",
+   "detected_at": "2026-12-01 21:53:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-01/Oregon-at-UCLA/541122"
+  },
+  {
    "detail": "NCAA San Diego 69, Hawaii 68",
    "detected_at": "2026-12-01 20:51:51",
    "source": "SCORES",
@@ -10249,20 +10263,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Raul_Neto"
-  },
-  {
-   "detail": "Raul Neto  ~ CAREER  + 2026-present Illawarra Hawks",
-   "detected_at": "2026-11-22 22:16:36",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Raul_Neto"
-  },
-  {
-   "detail": "NCAA IU Indy 81, Maryland Eastern Shore 61",
-   "detected_at": "2026-11-22 21:25:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-22/Maryland-Eastern-Shore-at-IU-Indy/540093"
   }
  ],
  "feeds": {
@@ -10287,8 +10287,8 @@
    "last": "2026-12-01 08:09:38"
   },
   "SCORES": {
-   "count": 7191,
-   "last": "2026-12-01 20:51:51"
+   "count": 7193,
+   "last": "2026-12-01 21:53:21"
   },
   "SHEETS": {
    "count": 5357,
@@ -10307,6 +10307,6 @@
    "last": "2026-12-01 15:53:37"
   }
  },
- "generated_at": "2026-12-01T21:51:30",
- "total": 45342
+ "generated_at": "2026-12-01T21:53:27",
+ "total": 45344
 }
