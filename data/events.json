@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Ivan Buva  ~ height_ft: 6 -> -",
+   "detected_at": "2026-12-02 17:30:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Ivan_Buva"
+  },
+  {
+   "detail": "Ivan Buva  ~ height_in: 10 -> -",
+   "detected_at": "2026-12-02 17:30:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Ivan_Buva"
+  },
+  {
+   "detail": "Ivan Buva  ~ weight_lb: 250 -> -",
+   "detected_at": "2026-12-02 17:30:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Ivan_Buva"
+  },
+  {
    "detail": "Tyson Carter  ~ position: Shooting guard / point guard -> Shooting guard",
    "detected_at": "2026-12-02 14:46:36",
    "source": "WIKI",
@@ -10234,27 +10255,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/BG-Hagen-at-SG-Braunschweig/525567"
-  },
-  {
-   "detail": "German Pro B ~ RETURN Noah Eklou → SG Braunschweig (from Basketball Lowen Braunschweig)",
-   "detected_at": "2026-11-23 06:51:24",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "German Pro B + Esli Edigin → SG Braunschweig",
-   "detected_at": "2026-11-23 06:51:24",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Greek HEBA A1 Olympiacos 81, AS Karditsas 75",
-   "detected_at": "2026-11-23 06:51:22",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/AS-Karditsas-at-Olympiacos/544051"
   }
  ],
  "feeds": {
@@ -10291,14 +10291,14 @@
    "last": "2026-12-02 09:43:34"
   },
   "WIKI": {
-   "count": 10645,
-   "last": "2026-12-02 14:46:36"
+   "count": 10648,
+   "last": "2026-12-02 17:30:34"
   },
   "WIKIWATCH": {
    "count": 692,
    "last": "2026-12-01 22:35:46"
   }
  },
- "generated_at": "2026-12-02T17:21:22",
- "total": 45409
+ "generated_at": "2026-12-02T17:30:36",
+ "total": 45412
 }
