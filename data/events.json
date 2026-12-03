@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Alessandro Pajola  ~ career_start: 2016 -> 2013",
+   "detected_at": "2026-12-03 13:01:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Alessandro_Pajola"
+  },
+  {
+   "detail": "Alessandro Pajola  ~ CAREER  + 2015–2026 Virtus Bologna",
+   "detected_at": "2026-12-03 13:01:34",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Alessandro_Pajola"
+  },
+  {
    "detail": "2026-12-03  New Orleans Pelicans received guard Jalen Green from Phoenix Suns.",
    "detected_at": "2026-12-03 12:44:15",
    "source": "TRANSACTIONS",
@@ -10224,20 +10238,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification ~ MOVED Tyler Bey → Dar City Basketball Team (from RSSB Tigers)",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Jean-Jacques Boissy → Dar City Basketball Team",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10274,14 +10274,14 @@
    "last": "2026-12-03 12:44:15"
   },
   "WIKI": {
-   "count": 10676,
-   "last": "2026-12-03 11:05:34"
+   "count": 10678,
+   "last": "2026-12-03 13:01:34"
   },
   "WIKIWATCH": {
    "count": 692,
    "last": "2026-12-01 22:35:46"
   }
  },
- "generated_at": "2026-12-03T12:52:26",
- "total": 45576
+ "generated_at": "2026-12-03T13:01:37",
+ "total": 45578
 }
