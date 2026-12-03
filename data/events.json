@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "Danish Basketligaen Horsens IC 95, Gladsaxe Basketball Klub 74",
+   "detected_at": "2026-12-03 11:05:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/Horsens-IC-at-Gladsaxe-Basketball-Klub/530354"
+  },
+  {
+   "detail": "Danish Basketligaen + Abdulahi Yasin Hussein → Horsens IC",
+   "detected_at": "2026-12-03 11:05:42",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Myles Cale  ~ team: Free agent -> BC Roma",
+   "detected_at": "2026-12-03 11:05:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Myles_Cale"
+  },
+  {
+   "detail": "Myles Cale  ~ league: - -> LBA EuroCup",
+   "detected_at": "2026-12-03 11:05:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Myles_Cale"
+  },
+  {
+   "detail": "Myles Cale  ~ number: - -> 20",
+   "detected_at": "2026-12-03 11:05:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Myles_Cale"
+  },
+  {
+   "detail": "Myles Cale  ~ CAREER  + 2026–present BC Roma",
+   "detected_at": "2026-12-03 11:05:34",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Myles_Cale"
+  },
+  {
    "detail": "Brazilian NBB Uniao Corinthians 95, Basquete Cearense 61",
    "detected_at": "2026-12-03 07:59:08",
    "source": "SCORES",
@@ -10199,48 +10241,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Amin Mkosa → Dar City Basketball Team",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Jamal Salum → Dar City Basketball Team",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Sisco George Ngaiza → Dar City Basketball Team",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification ~ MOVED Atiki Atiki → Dar City Basketball Team (from Lobe Huesca La Magia)",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Brazilian NBB Flamengo 92, Basquete Cearense 66",
-   "detected_at": "2026-11-23 08:06:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Flamengo-at-Basquete-Cearense/545330"
-  },
-  {
-   "detail": "Brazilian NBB Corinthians 86, Sao Jose Unimed Vinac 67",
-   "detected_at": "2026-11-23 08:06:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Corinthians-at-Sao-Jose-Unimed-Vinac/545331"
   }
  ],
  "feeds": {
@@ -10261,12 +10261,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12107,
-   "last": "2026-12-03 07:59:06"
+   "count": 12108,
+   "last": "2026-12-03 11:05:42"
   },
   "SCORES": {
-   "count": 7305,
-   "last": "2026-12-03 07:59:08"
+   "count": 7306,
+   "last": "2026-12-03 11:05:46"
   },
   "SHEETS": {
    "count": 5357,
@@ -10277,14 +10277,14 @@
    "last": "2026-12-02 09:43:34"
   },
   "WIKI": {
-   "count": 10672,
-   "last": "2026-12-03 06:50:35"
+   "count": 10676,
+   "last": "2026-12-03 11:05:34"
   },
   "WIKIWATCH": {
    "count": 692,
    "last": "2026-12-01 22:35:46"
   }
  },
- "generated_at": "2026-12-03T10:56:28",
- "total": 45567
+ "generated_at": "2026-12-03T11:06:17",
+ "total": 45573
 }
