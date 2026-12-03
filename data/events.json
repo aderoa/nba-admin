@@ -1,6 +1,104 @@
 {
  "events": [
   {
+   "detail": "NCAA Texas AM 75, Stanford 72",
+   "detected_at": "2026-12-02 22:33:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-02/Stanford-at-Texas-AM/540166"
+  },
+  {
+   "detail": "NCAA Gonzaga 113, Eastern Oregon 70",
+   "detected_at": "2026-12-02 22:33:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-02/Eastern-Oregon-at-Gonzaga/544479"
+  },
+  {
+   "detail": "NCAA USC 77, Washington 72",
+   "detected_at": "2026-12-02 22:33:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-02/Washington-at-USC/541126"
+  },
+  {
+   "detail": "French Basketball Cup ASVEL Basket 95, Hyeres Toulon 94",
+   "detected_at": "2026-12-02 22:33:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/ASVEL-Basket-at-Hyeres-Toulon/546428"
+  },
+  {
+   "detail": "French Basketball Cup ~ MOVED Sofiane Briki → Hyeres Toulon (from Caen Basket Calvados)",
+   "detected_at": "2026-12-02 22:33:01",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "French Basketball Cup JL Bourg en Bresse 96, Nanterre 92 80",
+   "detected_at": "2026-12-02 22:32:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/JL-Bourg-en-Bresse-at-Nanterre-92/546426"
+  },
+  {
+   "detail": "French Basketball Cup ~ RETURN Leni Monnet → JL Bourg en Bresse (from Espoirs Bourg en Bresse)",
+   "detected_at": "2026-12-02 22:32:56",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "French Basketball Cup Strasbourg IG 74, Pau Orthez 59",
+   "detected_at": "2026-12-02 22:32:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/Pau-Orthez-at-Strasbourg-IG/546429"
+  },
+  {
+   "detail": "French Basketball Cup ~ RETURN Nathan Assira Engoute → Pau Orthez (from Espoirs Pau Lacq Orthez)",
+   "detected_at": "2026-12-02 22:32:51",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "French Basketball Cup + Cliff Omoruyi → Strasbourg IG",
+   "detected_at": "2026-12-02 22:32:51",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French Basketball Cup ~ RETURN Boubacar Traore → Strasbourg IG (from Espoirs Strasbourg)",
+   "detected_at": "2026-12-02 22:32:51",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "French Basketball Cup ~ RETURN Miguell Nguidjol → Strasbourg IG (from Espoirs Strasbourg)",
+   "detected_at": "2026-12-02 22:32:51",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Swedish Basketligan UMEA Bskt 111, Hogsbo 108",
+   "detected_at": "2026-12-02 22:32:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/UMEA-Bskt-at-Hogsbo/524661"
+  },
+  {
+   "detail": "Lebanese Division A Antranik Beirut 88, Chabeb El Batroun 76",
+   "detected_at": "2026-12-02 22:32:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/Antranik-Beirut-at-Chabeb-El-Batroun/546223"
+  },
+  {
    "detail": "Dejounte Murray  ~ team: New Orleans Pelicans -> Phoenix Suns",
    "detected_at": "2026-12-02 22:09:37",
    "source": "WIKI",
@@ -10157,104 +10255,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Roma-SPQR-at-Virtus-Bologna/529619"
-  },
-  {
-   "detail": "Italian Lega Basket Serie A + Awudu Abass → Virtus Bologna",
-   "detected_at": "2026-11-23 06:55:27",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Italian Lega Basket Serie A Givova Scafati 83, Acqua San Bernardo Cantu 67",
-   "detected_at": "2026-11-23 06:55:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Acqua-San-Bernardo-Cantu-at-Givova-Scafati/529626"
-  },
-  {
-   "detail": "Italian Lega Basket Serie A ~ MOVED Mike Smith → Acqua San Bernardo Cantu (from Mersin BSB)",
-   "detected_at": "2026-11-23 06:55:23",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Polish OBL MKS Dabrowa Gornicza 93, Legia Warszawa 81",
-   "detected_at": "2026-11-23 06:55:20",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Legia-Warszawa-at-MKS-Dabrowa-Gornicza/531903"
-  },
-  {
-   "detail": "Swedish Basketligan BC Lulea 96, Boras Basket 74",
-   "detected_at": "2026-11-23 06:55:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Boras-Basket-at-BC-Lulea/524659"
-  },
-  {
-   "detail": "Slovakian Extraliga BK Levicki Patrioti Levice 92, MBK Lucenec 88",
-   "detected_at": "2026-11-23 06:55:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/MBK-Lucenec-at-BK-Levicki-Patrioti-Levice/534283"
-  },
-  {
-   "detail": "Serbian KLS OKK Beograd 98, KK Hercegovac Gajdobra 97",
-   "detected_at": "2026-11-23 06:55:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/KK-Hercegovac-Gajdobra-at-OKK-Beograd/545598"
-  },
-  {
-   "detail": "Serbian KLS Zlatibor Cajetina 95, KK Cacak 94 67",
-   "detected_at": "2026-11-23 06:55:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Zlatibor-Cajetina-at-KK-Cacak-94/545597"
-  },
-  {
-   "detail": "Bosnian BiH Liga Borac Nektar 76, KK Gradina Srebrenik 68",
-   "detected_at": "2026-11-23 06:54:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Borac-Nektar-at-KK-Gradina-Srebrenik/540964"
-  },
-  {
-   "detail": "Spanish Liga U Obradoiro Liga U 71, UCAM Murcia Liga U 69",
-   "detected_at": "2026-11-23 06:54:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/UCAM-Murcia-Liga-U-at-Obradoiro-Liga-U/541974"
-  },
-  {
-   "detail": "VTB Youth United League Avtodor 2 78, Tsmoki Minsk III 64",
-   "detected_at": "2026-11-23 06:54:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Tsmoki-Minsk-III-at-Avtodor-2/543466"
-  },
-  {
-   "detail": "VTB Youth United League ~ RETURN Anton Poznyak → Tsmoki Minsk III (from Tsmoki Minsk 2)",
-   "detected_at": "2026-11-23 06:54:44",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "VTB Youth United League ~ RETURN Mark Shulyak → Tsmoki Minsk III (from Tsmoki Minsk 2)",
-   "detected_at": "2026-11-23 06:54:44",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "VTB Youth United League ~ RETURN Alexander Shenderov → Avtodor 2 (from Avtodor Saratov)",
-   "detected_at": "2026-11-23 06:54:44",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10275,12 +10275,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12085,
-   "last": "2026-12-02 21:23:42"
+   "count": 12091,
+   "last": "2026-12-02 22:33:01"
   },
   "SCORES": {
-   "count": 7262,
-   "last": "2026-12-02 21:25:05"
+   "count": 7270,
+   "last": "2026-12-02 22:33:35"
   },
   "SHEETS": {
    "count": 5357,
@@ -10299,6 +10299,6 @@
    "last": "2026-12-01 22:35:46"
   }
  },
- "generated_at": "2026-12-02T22:23:24",
- "total": 45475
+ "generated_at": "2026-12-02T22:33:41",
+ "total": 45489
 }
