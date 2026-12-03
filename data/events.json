@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Bulgarian NBL Shumen 80, Polytechnica 71",
+   "detected_at": "2026-12-03 15:22:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Polytechnica-at-Shumen/539904"
+  },
+  {
+   "detail": "Bulgarian NBL Lokomotiv Plovdiv 99, Akademik Bulteks 99 Plovdiv 74",
+   "detected_at": "2026-12-03 15:22:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Lokomotiv-Plovdiv-at-Akademik-Bulteks-99-Plovdiv/539909"
+  },
+  {
+   "detail": "Bulgarian NBL ~ MOVED Collin Parker → Lokomotiv Plovdiv (from KK Madzari)",
+   "detected_at": "2026-12-03 15:22:39",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
    "detail": "Shane Larkin  ~ position: Point guard / shooting guard -> Point guard",
    "detected_at": "2026-12-03 13:49:35",
    "source": "WIKI",
@@ -10217,27 +10238,6 @@
    "detected_at": "2026-11-23 11:21:14",
    "source": "TRANSACTIONS",
    "type": "Signing"
-  },
-  {
-   "detail": "Basketball Africa League - Qualification Dar City Basketball Team 96, Ferroviario de Beira 76",
-   "detected_at": "2026-11-23 09:08:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-23/Ferroviario-de-Beira-at-Dar-City-Basketball-Team/546472"
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Rene Diop → Ferroviario de Beira",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Anthony Chukwurah → Ferroviario de Beira",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10258,12 +10258,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12108,
-   "last": "2026-12-03 11:05:42"
+   "count": 12109,
+   "last": "2026-12-03 15:22:39"
   },
   "SCORES": {
-   "count": 7306,
-   "last": "2026-12-03 11:05:46"
+   "count": 7308,
+   "last": "2026-12-03 15:22:46"
   },
   "SHEETS": {
    "count": 5357,
@@ -10282,6 +10282,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-03T15:14:43",
- "total": 45581
+ "generated_at": "2026-12-03T15:23:13",
+ "total": 45584
 }
