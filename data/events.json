@@ -1,6 +1,24 @@
 {
  "events": [
   {
+   "detail": "2026-12-03  New Orleans Pelicans received guard Jalen Green from Phoenix Suns.",
+   "detected_at": "2026-12-03 12:44:15",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-03  Phoenix Suns received guard Dejounte Murray from New Orleans Pelicans.",
+   "detected_at": "2026-12-03 12:44:15",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-03  Phoenix Suns received draft consideration from New Orleans Pelicans.",
+   "detected_at": "2026-12-03 12:44:15",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
    "detail": "Danish Basketligaen Horsens IC 95, Gladsaxe Basketball Klub 74",
    "detected_at": "2026-12-03 11:05:46",
    "source": "SCORES",
@@ -10220,27 +10238,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Youssou Ndoye → Dar City Basketball Team",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Ally Faraji Abdallah → Dar City Basketball Team",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Africa League - Qualification + Fotius Ngaiza Felesian → Dar City Basketball Team",
-   "detected_at": "2026-11-23 09:08:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10273,8 +10270,8 @@
    "last": "2026-12-01 14:26:23"
   },
   "TRANSACTIONS": {
-   "count": 720,
-   "last": "2026-12-02 09:43:34"
+   "count": 723,
+   "last": "2026-12-03 12:44:15"
   },
   "WIKI": {
    "count": 10676,
@@ -10285,6 +10282,6 @@
    "last": "2026-12-01 22:35:46"
   }
  },
- "generated_at": "2026-12-03T12:42:45",
- "total": 45573
+ "generated_at": "2026-12-03T12:44:25",
+ "total": 45576
 }
