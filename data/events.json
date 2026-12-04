@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Hunter Dickinson  ~ number: 4 -> 1",
+   "detected_at": "2026-12-03 16:56:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Hunter_Dickinson"
+  },
+  {
+   "detail": "Markquis Nowell  ~ number: 1 -> 15",
+   "detected_at": "2026-12-03 16:56:34",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Markquis_Nowell"
+  },
+  {
    "detail": "Bulgarian NBL Shumen 80, Polytechnica 71",
    "detected_at": "2026-12-03 15:22:46",
    "source": "SCORES",
@@ -10225,19 +10239,6 @@
    "detected_at": "2026-11-23 11:43:16",
    "source": "DOCS",
    "type": "ADDED"
-  },
-  {
-   "detail": "Max Shulga  ~ position: Shooting guard -> Point guard / shooting guard",
-   "detected_at": "2026-11-23 11:41:36",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Max_Shulga"
-  },
-  {
-   "detail": "2026-11-23  Sacramento Kings signed guard Gabe Vincent to a Rest-of-Season Contract.",
-   "detected_at": "2026-11-23 11:21:14",
-   "source": "TRANSACTIONS",
-   "type": "Signing"
   }
  ],
  "feeds": {
@@ -10274,14 +10275,14 @@
    "last": "2026-12-03 12:44:15"
   },
   "WIKI": {
-   "count": 10680,
-   "last": "2026-12-03 13:49:35"
+   "count": 10682,
+   "last": "2026-12-03 16:56:34"
   },
   "WIKIWATCH": {
    "count": 693,
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-03T16:47:29",
- "total": 45584
+ "generated_at": "2026-12-03T16:56:38",
+ "total": 45586
 }
