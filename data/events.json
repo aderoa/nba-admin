@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "detail": "PHX  CHANGED Green, Jalen  -  col11: - -> Murray, Dejounte, col12: - -> 1 - FULL SEASON, col13: - -> 32785071.0, col14: - -> 30751504.0",
+   "detected_at": "2026-12-04 13:19:44",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "Derrick Alston Jr.  ~ position: Power forward -> Power forward / small forward",
    "detected_at": "2026-12-04 12:04:35",
    "source": "WIKI",
@@ -10252,13 +10258,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/San-Jose-State-at-UC-San-Diego/546624"
-  },
-  {
-   "detail": "NCAA UNLV 82, Eastern Washington 61",
-   "detected_at": "2026-11-24 07:48:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Eastern-Washington-at-UNLV/540101"
   }
  ],
  "feeds": {
@@ -10287,8 +10286,8 @@
    "last": "2026-12-04 08:33:46"
   },
   "SHEETS": {
-   "count": 5357,
-   "last": "2026-12-01 14:26:23"
+   "count": 5358,
+   "last": "2026-12-04 13:19:44"
   },
   "TRANSACTIONS": {
    "count": 723,
@@ -10303,6 +10302,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-04T13:17:53",
- "total": 45708
+ "generated_at": "2026-12-04T13:19:51",
+ "total": 45709
 }
