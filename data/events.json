@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "French Basketball Cup JDA Dijon Basket 92, Berck Rang Du Fliers 84",
+   "detected_at": "2026-12-03 21:45:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/JDA-Dijon-Basket-at-Berck-Rang-Du-Fliers/546424"
+  },
+  {
+   "detail": "French Basketball Cup ~ MOVED Raphael Gay → Berck Rang Du Fliers (from Kufstein Towers)",
+   "detected_at": "2026-12-03 21:45:37",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Finnish Korisliiga Salon Vilpas 93, Joensuun Kataja 82",
+   "detected_at": "2026-12-03 21:45:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/Joensuun-Kataja-at-Salon-Vilpas/535081"
+  },
+  {
+   "detail": "Finnish Korisliiga + Joel Jeremi Venhe → Joensuun Kataja",
+   "detected_at": "2026-12-03 21:45:29",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Finnish Korisliiga + Devonte McCall → Salon Vilpas",
+   "detected_at": "2026-12-03 21:45:29",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "NCAA Texas RGV 77, Nicholls State 72",
    "detected_at": "2026-12-03 20:43:50",
    "source": "SCORES",
@@ -10231,41 +10266,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Mersin-BSB-at-Final-Spor-Genclik/534815"
-  },
-  {
-   "detail": "Turkish TBL + Nihat Atalan → Mersin BSB",
-   "detected_at": "2026-11-23 14:48:43",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Turkish TBL + Basar Sener → Final Spor Genclik",
-   "detected_at": "2026-11-23 14:48:43",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Chris Silva  ~ position: Center -> Power forward / center",
-   "detected_at": "2026-11-23 12:28:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Chris_Silva"
-  },
-  {
-   "detail": "Kyle Allman Jr.  ~ position: Shooting guard / point guard -> Point guard / shooting guard",
-   "detected_at": "2026-11-23 12:28:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Kyle_Allman_Jr."
-  },
-  {
-   "detail": "Myles Cale  ~ team: ASVEL -> Free agent",
-   "detected_at": "2026-11-23 12:28:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Myles_Cale"
   }
  ],
  "feeds": {
@@ -10286,12 +10286,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12110,
-   "last": "2026-12-03 20:43:26"
+   "count": 12113,
+   "last": "2026-12-03 21:45:37"
   },
   "SCORES": {
-   "count": 7329,
-   "last": "2026-12-03 20:43:50"
+   "count": 7331,
+   "last": "2026-12-03 21:45:40"
   },
   "SHEETS": {
    "count": 5357,
@@ -10310,6 +10310,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-03T21:43:22",
- "total": 45616
+ "generated_at": "2026-12-03T21:46:08",
+ "total": 45621
 }
