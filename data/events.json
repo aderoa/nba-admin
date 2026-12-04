@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Idaho State 86, Southern Utah 70",
+   "detected_at": "2026-12-03 22:48:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Idaho-State-at-Southern-Utah/534519"
+  },
+  {
    "detail": "French Basketball Cup JDA Dijon Basket 92, Berck Rang Du Fliers 84",
    "detected_at": "2026-12-03 21:45:40",
    "source": "SCORES",
@@ -10259,13 +10266,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Turkish TBL Final Spor Genclik 84, Mersin BSB 65",
-   "detected_at": "2026-11-23 14:48:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Mersin-BSB-at-Final-Spor-Genclik/534815"
   }
  ],
  "feeds": {
@@ -10290,8 +10290,8 @@
    "last": "2026-12-03 21:45:37"
   },
   "SCORES": {
-   "count": 7331,
-   "last": "2026-12-03 21:45:40"
+   "count": 7332,
+   "last": "2026-12-03 22:48:55"
   },
   "SHEETS": {
    "count": 5357,
@@ -10310,6 +10310,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-03T22:39:41",
- "total": 45621
+ "generated_at": "2026-12-03T22:49:01",
+ "total": 45622
 }
