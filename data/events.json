@@ -1,6 +1,516 @@
 {
  "events": [
   {
+   "detail": "NCAA Cal State Fullerton 94, Sacramento State 84",
+   "detected_at": "2026-12-04 07:30:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Sacramento-State-at-Cal-State-Fullerton/538024"
+  },
+  {
+   "detail": "NCAA Cal State Northridge 96, Cal Poly 92",
+   "detected_at": "2026-12-04 07:30:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Cal-Poly-at-Cal-State-Northridge/538020"
+  },
+  {
+   "detail": "NCAA Portland State 86, Eastern Washington 71",
+   "detected_at": "2026-12-04 07:30:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Eastern-Washington-at-Portland-State/534521"
+  },
+  {
+   "detail": "NCAA California Baptist 83, UC San Diego 77",
+   "detected_at": "2026-12-04 07:30:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/California-Baptist-at-UC-San-Diego/538022"
+  },
+  {
+   "detail": "NCAA Long Beach State 80, Utah Valley 68",
+   "detected_at": "2026-12-04 07:30:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Utah-Valley-at-Long-Beach-State/538260"
+  },
+  {
+   "detail": "NCAA UC Irvine 87, UC Riverside 78",
+   "detected_at": "2026-12-04 07:30:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/UC-Riverside-at-UC-Irvine/538023"
+  },
+  {
+   "detail": "NCAA Cal State Bakersfield 72, UC Santa Barbara 67",
+   "detected_at": "2026-12-04 07:30:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/UC-Santa-Barbara-at-Cal-State-Bakersfield/538021"
+  },
+  {
+   "detail": "NCAA Utah Tech 82, Weber State 77",
+   "detected_at": "2026-12-04 07:29:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Weber-State-at-Utah-Tech/534517"
+  },
+  {
+   "detail": "Brazilian NBB Minas 71, Cruzeiro 68",
+   "detected_at": "2026-12-04 07:29:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Minas-at-Cruzeiro/545341"
+  },
+  {
+   "detail": "Argentinian Liga A Racing de Chivilcoy 108, Ferrocarril Oeste Buenos Aires 93",
+   "detected_at": "2026-12-04 07:29:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Racing-de-Chivilcoy-at-Ferrocarril-Oeste-Buenos-Aires/545766"
+  },
+  {
+   "detail": "Argentinian Liga A ~ MOVED Jerome Meyinsse → Racing de Chivilcoy (from Soles)",
+   "detected_at": "2026-12-04 07:29:29",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Brazilian NBB Paulistano 84, Osasco Basquete 64",
+   "detected_at": "2026-12-04 07:29:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Osasco-Basquete-at-Paulistano/545340"
+  },
+  {
+   "detail": "Euroleague Real Madrid 89, Barca 77",
+   "detected_at": "2026-12-04 07:29:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Barca-at-Real-Madrid/526919"
+  },
+  {
+   "detail": "Euroleague + Killian Hayes → Barca",
+   "detected_at": "2026-12-04 07:29:18",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Euroleague KK Partizan 89, Virtus Bologna 83",
+   "detected_at": "2026-12-04 07:29:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/KK-Partizan-at-Virtus-Bologna/526923"
+  },
+  {
+   "detail": "Euroleague Baskonia 89, Maccabi FOX Tel Aviv 64",
+   "detected_at": "2026-12-04 07:29:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Maccabi-FOX-Tel-Aviv-at-Baskonia/526924"
+  },
+  {
+   "detail": "Euroleague Paris Basketball 87, Bayern Munich 77",
+   "detected_at": "2026-12-04 07:29:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Paris-Basketball-at-Bayern-Munich/526918"
+  },
+  {
+   "detail": "Montenegrin Prva A Liga KK Kotor 75, KK Mornar 68",
+   "detected_at": "2026-12-04 07:28:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/KK-Kotor-at-KK-Mornar/546183"
+  },
+  {
+   "detail": "Montenegrin Prva A Liga ~ RETURN Vasilije Vucinic → KK Mornar (from KK Jedinstvo Bijelo Polje)",
+   "detected_at": "2026-12-04 07:28:53",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Euroleague AX Armani Exchange Milan 83, Hapoel Tel Aviv 74",
+   "detected_at": "2026-12-04 07:28:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/AX-Armani-Exchange-Milan-at-Hapoel-Tel-Aviv/526917"
+  },
+  {
+   "detail": "Belarusian BPL GOCOR Soj Gomel 76, Grondo GrGU 54",
+   "detected_at": "2026-12-04 07:28:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/GOCOR-Soj-Gomel-at-Grondo-GrGU/544964"
+  },
+  {
+   "detail": "Belarusian BPL ~ RETURN Kirill Shishlovsky → GOCOR Soj Gomel (from Gomel Lynx Youth)",
+   "detected_at": "2026-12-04 07:28:38",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Lithuanian NKL Olimpas Palangos 95, Kretingos Kretinga 89",
+   "detected_at": "2026-12-04 07:28:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Kretingos-Kretinga-at-Olimpas-Palangos/546500"
+  },
+  {
+   "detail": "Lithuanian NKL ~ MOVED Kristupas Grybas → Olimpas Palangos (from Kretingos Kretinga)",
+   "detected_at": "2026-12-04 07:28:30",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Lithuanian NKL Zalgiris II 114, Lietuvos Rytas II 102",
+   "detected_at": "2026-12-04 07:28:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Zalgiris-II-at-Lietuvos-Rytas-II/546499"
+  },
+  {
+   "detail": "Lithuanian NKL + Rapolas Klisauskas → Lietuvos Rytas II",
+   "detected_at": "2026-12-04 07:28:25",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Lithuanian NKL Alytus Alytus 88, Plunges Olimpas 82",
+   "detected_at": "2026-12-04 07:28:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Alytus-Alytus-at-Plunges-Olimpas/546498"
+  },
+  {
+   "detail": "Lithuanian NKL Mazeikiai 89, Vytis Zanavykas Sakiai 83",
+   "detected_at": "2026-12-04 07:28:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Mazeikiai-at-Vytis-Zanavykas-Sakiai/546496"
+  },
+  {
+   "detail": "Lithuanian NKL Marijampole Suduva Arvi 96, Neptuans Akvaservis Klaipeda 91",
+   "detected_at": "2026-12-04 07:28:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Neptuans-Akvaservis-Klaipeda-at-Marijampole-Suduva-Arvi/546495"
+  },
+  {
+   "detail": "Lithuanian NKL Kedainiu SC 107, Kauno LKKA Atletas 90",
+   "detected_at": "2026-12-04 07:28:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Kedainiu-SC-at-Kauno-LKKA-Atletas/546494"
+  },
+  {
+   "detail": "Euroleague Fenerbahce Beko 95, KK Crvena Zvezda 85",
+   "detected_at": "2026-12-04 07:28:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/KK-Crvena-Zvezda-at-Fenerbahce-Beko/526916"
+  },
+  {
+   "detail": "Euroleague Valencia Basket 79, Anadolu Efes 78",
+   "detected_at": "2026-12-04 07:27:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Valencia-Basket-at-Anadolu-Efes/526915"
+  },
+  {
+   "detail": "Chinese CBA Nanjing Tongxi Monkey King 110, Ningbo Rockets 106",
+   "detected_at": "2026-12-04 07:27:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Nanjing-Tongxi-Monkey-King-at-Ningbo-Rockets/544832"
+  },
+  {
+   "detail": "Chinese CBA + Dominique Jones → Nanjing Tongxi Monkey King",
+   "detected_at": "2026-12-04 07:27:44",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA + Derrick Walton, Jr. → Ningbo Rockets",
+   "detected_at": "2026-12-04 07:27:44",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA + Akol Mawein → Ningbo Rockets",
+   "detected_at": "2026-12-04 07:27:44",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA Jiangsu Kendia 87, Sichuan Blue Whales 73",
+   "detected_at": "2026-12-04 07:27:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Sichuan-Blue-Whales-at-Jiangsu-Kendia/544873"
+  },
+  {
+   "detail": "Chinese CBA ~ MOVED Kyle Vinales → Sichuan Blue Whales (from Niagara River Lions)",
+   "detected_at": "2026-12-04 07:27:38",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA ~ MOVED Marial Shayok → Jiangsu Kendia (from Buducnost Voli Podgorica)",
+   "detected_at": "2026-12-04 07:27:38",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA Jilin Northeast 114, Liaoning 106",
+   "detected_at": "2026-12-04 07:27:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Liaoning-at-Jilin-Northeast/544872"
+  },
+  {
+   "detail": "Chinese CBA ~ MOVED Tavon King → Jilin Northeast (from Saint Chamond Pro B)",
+   "detected_at": "2026-12-04 07:27:33",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA Xinjiang Guanghui 99, Shanghai Dongfang 87",
+   "detected_at": "2026-12-04 07:27:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Shanghai-Dongfang-at-Xinjiang-Guanghui/544835"
+  },
+  {
+   "detail": "Chinese CBA + Yang Rui → Xinjiang Guanghui",
+   "detected_at": "2026-12-04 07:27:27",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA Guangdong Dongguan 82, Shenzhen 78",
+   "detected_at": "2026-12-04 07:27:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Shenzhen-at-Guangdong-Dongguan/544834"
+  },
+  {
+   "detail": "Chinese CBA + Jabari Parker → Shenzhen",
+   "detected_at": "2026-12-04 07:27:22",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA + Xiaoyi Chen → Shenzhen",
+   "detected_at": "2026-12-04 07:27:22",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA + Clyde Huang → Guangdong Dongguan",
+   "detected_at": "2026-12-04 07:27:22",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA Zhejiang Guangsha 99, Shandong 78",
+   "detected_at": "2026-12-04 07:27:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Shandong-at-Zhejiang-Guangsha/544833"
+  },
+  {
+   "detail": "Chinese CBA + ShiYan Gao → Shandong",
+   "detected_at": "2026-12-04 07:27:02",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA + Chris Livingston → Shandong",
+   "detected_at": "2026-12-04 07:27:02",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA + Zhu Junlong → Zhejiang Guangsha",
+   "detected_at": "2026-12-04 07:27:02",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA + Jiayi Zhao → Zhejiang Guangsha",
+   "detected_at": "2026-12-04 07:27:02",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Australian NBL Illawarra 100, Sydney 87",
+   "detected_at": "2026-12-04 07:26:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Sydney-at-Illawarra/524452"
+  },
+  {
+   "detail": "Australian NBL ~ MOVED Mawot Mag → Sydney (from Brisbane)",
+   "detected_at": "2026-12-04 07:26:46",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Australian NBL ~ MOVED Raulzinho Neto → Illawarra (from Brisbane)",
+   "detected_at": "2026-12-04 07:26:46",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Chris Duarte (basketball)  ~ weight_lb: 190 -> -",
+   "detected_at": "2026-12-04 07:26:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Chris_Duarte_(basketball)"
+  },
+  {
+   "detail": "Bakary Dibba  ~ number: - -> 10",
+   "detected_at": "2026-12-04 07:26:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Bakary_Dibba"
+  },
+  {
+   "detail": "Dragan Apić  ~ number: - -> 18",
+   "detected_at": "2026-12-04 07:26:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Dragan_Api%C4%87"
+  },
+  {
+   "detail": "Yam Madar  ~ league: Israeli Premier League EuroLeague -> Ligat HaAl EuroLeague",
+   "detected_at": "2026-12-04 07:26:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Yam_Madar"
+  },
+  {
+   "detail": "Yam Madar  ~ position: Point guard -> Point guard / shooting guard",
+   "detected_at": "2026-12-04 07:26:36",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Yam_Madar"
+  },
+  {
+   "detail": "2026-12-03  Assigned: Tobias Harris (Spurs)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-03  Assigned: Koa Peat (Suns)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-03  Assigned: Rasheer Fleming (Suns)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-03  Assigned: Aj Johnson (Squadron)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-03  Waived: Myron Amey (Gold)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-03  Assigned: Andre Drummond (Knicks)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-03  Assigned: Hannes Steinbach (Swarm)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-03  Waivers Cleared: Emmitt Matthews, Jr",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-03  Waivers Cleared: Jamal Bey",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-03  Waivers Cleared: Esteban Ezequiel Roacho Amador",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-03  Recalled: Tobias Harris (Spurs)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-03  Recalled: Tarris Reed Jr (Spurs)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-03  Waived: Kebba Njie (Legends)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-03  Recalled: Andre Drummond (Knicks)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-04  Recalled: Bronny James (Lakers)",
+   "detected_at": "2026-12-04 07:18:58",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
    "detail": "NCAA Idaho State 86, Southern Utah 70",
    "detected_at": "2026-12-03 22:48:55",
    "source": "SCORES",
@@ -9749,523 +10259,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Urania-Milano-at-Zeus-Energy-Group-Rieti/529891"
-  },
-  {
-   "detail": "Italian Serie A2 Basket + Marcus Tyus → Urania Milano",
-   "detected_at": "2026-11-24 07:47:19",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Italian Serie A2 Basket Fortituto Kontatto Bologna 95, Sella Cento 91",
-   "detected_at": "2026-11-24 07:47:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Fortituto-Kontatto-Bologna-at-Sella-Cento/529894"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Elachem Vigevano 101, Ferraroni Juvi Cremona 84",
-   "detected_at": "2026-11-24 07:47:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Ferraroni-Juvi-Cremona-at-Elachem-Vigevano/529895"
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League Parnu Sadam 85, Keila Coolbet 73",
-   "detected_at": "2026-11-24 07:47:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Parnu-Sadam-at-Keila-Coolbet/537108"
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League + Robert Valma → Keila Coolbet",
-   "detected_at": "2026-11-24 07:47:02",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League + Greyson Pampuu → Keila Coolbet",
-   "detected_at": "2026-11-24 07:47:02",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Serbian KLS KK Vojvodina Novi Sad 78, KK Sloboda Uzice 77",
-   "detected_at": "2026-11-24 07:46:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-23/KK-Sloboda-Uzice-at-KK-Vojvodina-Novi-Sad/545602"
-  },
-  {
-   "detail": "Mason Plumlee  ~ number: 24 -> 45",
-   "detected_at": "2026-11-24 07:46:49",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Mason_Plumlee"
-  },
-  {
-   "detail": "Raul Neto  ~ number: - -> 19",
-   "detected_at": "2026-11-24 07:46:49",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Raul_Neto"
-  },
-  {
-   "detail": "Will Cherry  ~ team: Free agent -> South East Melbourne Phoenix",
-   "detected_at": "2026-11-24 07:46:49",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Will_Cherry"
-  },
-  {
-   "detail": "Will Cherry  ~ league: - -> NBL",
-   "detected_at": "2026-11-24 07:46:49",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Will_Cherry"
-  },
-  {
-   "detail": "Will Cherry  ~ CAREER  + 2026–present South East Melbourne Phoenix",
-   "detected_at": "2026-11-24 07:46:49",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Will_Cherry"
-  },
-  {
-   "detail": "Chris Silva  ~ position: Power forward / center -> Center",
-   "detected_at": "2026-11-24 07:46:49",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Chris_Silva"
-  },
-  {
-   "detail": "Duane Washington Jr.  ~ position: Point guard -> Shooting guard / point guard",
-   "detected_at": "2026-11-24 07:46:49",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Duane_Washington_Jr."
-  },
-  {
-   "detail": "2026-11-23  Acquired from Player Pool: Kalifa Sakho (Herd)",
-   "detected_at": "2026-11-24 07:39:15",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-11-23  Waivers Cleared: Hakim Hart",
-   "detected_at": "2026-11-24 07:39:15",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-11-23  Acquired from Player Pool: Hakim Hart (Remix)",
-   "detected_at": "2026-11-24 07:39:15",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-11-23  Acquired from Player Pool: Cameron Smith (Spurs)",
-   "detected_at": "2026-11-24 07:39:15",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-11-23  Waived: Jeremiah Burke (Herd)",
-   "detected_at": "2026-11-24 07:39:15",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-11-23  Waived: Jestin Porter (Skyhawks)",
-   "detected_at": "2026-11-24 07:39:15",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-11-23  Acquired from Player Pool: Daveon Thomas (Skyhawks)",
-   "detected_at": "2026-11-24 07:39:15",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-11-24  Recalled: Bogoljub Markovic (Herd)",
-   "detected_at": "2026-11-24 07:39:15",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "Orlando Robinson  ~ CAREER  + 2026–present Windy City Bulls",
-   "detected_at": "2026-11-23 22:47:39",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Orlando_Robinson"
-  },
-  {
-   "detail": "NCAA Howard 101, Notre Dame MD 73",
-   "detected_at": "2026-11-23 22:15:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Notre-Dame-MD-at-Howard/546353"
-  },
-  {
-   "detail": "NCAA Georgia Southern 84, Northern Kentucky 79",
-   "detected_at": "2026-11-23 22:15:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Georgia-Southern-at-Northern-Kentucky/540099"
-  },
-  {
-   "detail": "NCAA William Mary 87, IU Indy 82",
-   "detected_at": "2026-11-23 22:14:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/William-Mary-at-IU-Indy/540098"
-  },
-  {
-   "detail": "NCAA Seattle 76, Loyola IL 63",
-   "detected_at": "2026-11-23 22:14:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Loyola-IL-at-Seattle/546623"
-  },
-  {
-   "detail": "NCAA Pepperdine 89, UNC Greensboro 62",
-   "detected_at": "2026-11-23 22:14:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/UNC-Greensboro-at-Pepperdine/543021"
-  },
-  {
-   "detail": "NCAA Montana 82, Carroll MT 54",
-   "detected_at": "2026-11-23 22:14:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Carroll-MT-at-Montana/541096"
-  },
-  {
-   "detail": "NCAA Providence 72, VCU 66",
-   "detected_at": "2026-11-23 22:14:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/VCU-at-Providence/530492"
-  },
-  {
-   "detail": "NCAA Stephen F Austin 77, Utah Valley 72",
-   "detected_at": "2026-11-23 22:14:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Stephen-F-Austin-at-Utah-Valley/546622"
-  },
-  {
-   "detail": "NCAA North Dakota State 84, Wisconsin Stout 49",
-   "detected_at": "2026-11-23 22:14:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Wisconsin-Stout-at-North-Dakota-State/544624"
-  },
-  {
-   "detail": "NCAA North Carolina Central 105, Carolina 46",
-   "detected_at": "2026-11-23 22:14:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Carolina-at-North-Carolina-Central/543854"
-  },
-  {
-   "detail": "NCAA Wichita State 91, Texas AM CC 73",
-   "detected_at": "2026-11-23 22:14:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Texas-AM-CC-at-Wichita-State/539095"
-  },
-  {
-   "detail": "NCAA Brigham Young 83, Washington 77",
-   "detected_at": "2026-11-23 22:14:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Brigham-Young-at-Washington/535270"
-  },
-  {
-   "detail": "NCAA Kansas 84, Denver 67",
-   "detected_at": "2026-11-23 22:14:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Denver-at-Kansas/530491"
-  },
-  {
-   "detail": "NCAA Illinois 133, Winthrop 83",
-   "detected_at": "2026-11-23 22:14:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Winthrop-at-Illinois/534515"
-  },
-  {
-   "detail": "Gabe Vincent  ~ number: 7 -> 10",
-   "detected_at": "2026-11-23 21:38:41",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Gabe_Vincent"
-  },
-  {
-   "detail": "Raul Neto  ~ CAREER  + 2026–present Illawarra Hawks",
-   "detected_at": "2026-11-23 21:38:41",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Raul_Neto"
-  },
-  {
-   "detail": "NCAA Le Moyne 68, Mansfield 58",
-   "detected_at": "2026-11-23 20:56:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Mansfield-at-Le-Moyne/539332"
-  },
-  {
-   "detail": "NCAA Youngstown State 69, Maryland Eastern Shore 65",
-   "detected_at": "2026-11-23 20:56:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Maryland-Eastern-Shore-at-Youngstown-State/540100"
-  },
-  {
-   "detail": "NCAA Ball State 94, Spalding 36",
-   "detected_at": "2026-11-23 20:55:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Spalding-at-Ball-State/544465"
-  },
-  {
-   "detail": "NCAA La Salle 90, Penn State Brandywine 42",
-   "detected_at": "2026-11-23 20:55:53",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Penn-State-Brandywine-at-La-Salle/543023"
-  },
-  {
-   "detail": "NCAA East Tennessee State 108, Kentucky State 56",
-   "detected_at": "2026-11-23 20:55:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Kentucky-State-at-East-Tennessee-State/543022"
-  },
-  {
-   "detail": "NCAA Fairleigh Dickinson 49, Iona 46",
-   "detected_at": "2026-11-23 20:55:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Fairleigh-Dickinson-at-Iona/539331"
-  },
-  {
-   "detail": "NCAA Central Arkansas 80, North Florida 66",
-   "detected_at": "2026-11-23 20:55:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Central-Arkansas-at-North-Florida/538515"
-  },
-  {
-   "detail": "NCAA Santa Clara 102, Illinois State 99",
-   "detected_at": "2026-11-23 20:55:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Santa-Clara-at-Illinois-State/538006"
-  },
-  {
-   "detail": "NCAA Buffalo 93, RIT 47",
-   "detected_at": "2026-11-23 20:55:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/RIT-at-Buffalo/532133"
-  },
-  {
-   "detail": "NCAA Tennessee Martin 90, Temple 81",
-   "detected_at": "2026-11-23 20:55:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Temple-at-Tennessee-Martin/546621"
-  },
-  {
-   "detail": "NCAA Nevada 71, San Francisco 62",
-   "detected_at": "2026-11-23 20:55:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/San-Francisco-at-Nevada/532505"
-  },
-  {
-   "detail": "NCAA Belmont 68, Yale 60",
-   "detected_at": "2026-11-23 20:55:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Belmont-at-Yale/544382"
-  },
-  {
-   "detail": "NCAA Georgia State 73, Tulane 63",
-   "detected_at": "2026-11-23 20:55:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Georgia-State-at-Tulane/535288"
-  },
-  {
-   "detail": "NCAA Arkansas State 104, Southern Utah 102",
-   "detected_at": "2026-11-23 20:55:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Southern-Utah-at-Arkansas-State/544623"
-  },
-  {
-   "detail": "Sonny Weems  ~ team: Jiaozuo Cultural Tourism -> Free agent",
-   "detected_at": "2026-11-23 20:54:40",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Sonny_Weems"
-  },
-  {
-   "detail": "Sonny Weems  ~ league: National Basketball League -> -",
-   "detected_at": "2026-11-23 20:54:40",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Sonny_Weems"
-  },
-  {
-   "detail": "Sonny Weems  ~ number: 13 -> -",
-   "detected_at": "2026-11-23 20:54:40",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Sonny_Weems"
-  },
-  {
-   "detail": "Sonny Weems  ~ CAREER  + 2026 Jiaozuo Cultural Tourism",
-   "detected_at": "2026-11-23 20:54:40",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Sonny_Weems"
-  },
-  {
-   "detail": "NCAA Eastern Illinois 83, IU South Bend 66",
-   "detected_at": "2026-11-23 18:21:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/IU-South-Bend-at-Eastern-Illinois/543313"
-  },
-  {
-   "detail": "NCAA Florida International 79, Long Beach State 75",
-   "detected_at": "2026-11-23 18:21:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Long-Beach-State-at-Florida-International/542368"
-  },
-  {
-   "detail": "NCAA Indiana State 77, East Carolina 76",
-   "detected_at": "2026-11-23 18:21:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Indiana-State-at-East-Carolina/546619"
-  },
-  {
-   "detail": "Cliff Hammonds  ~ team: Free Agent -> -",
-   "detected_at": "2026-11-23 18:20:38",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Cliff_Hammonds"
-  },
-  {
-   "detail": "Cliff Hammonds  ~ position: Point guard -> -",
-   "detected_at": "2026-11-23 18:20:38",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Cliff_Hammonds"
-  },
-  {
-   "detail": "Cliff Hammonds  ~ career_end: - -> 2025",
-   "detected_at": "2026-11-23 18:20:38",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Cliff_Hammonds"
-  },
-  {
-   "detail": "Gabe Vincent  ~ league: - -> NBA",
-   "detected_at": "2026-11-23 17:48:38",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Gabe_Vincent"
-  },
-  {
-   "detail": "NCAA St Bonaventure 71, Appalachian State 65",
-   "detected_at": "2026-11-23 17:17:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Appalachian-State-at-St-Bonaventure/543853"
-  },
-  {
-   "detail": "NCAA Davidson 79, Northern Iowa 48",
-   "detected_at": "2026-11-23 17:17:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Davidson-at-Northern-Iowa/535286"
-  },
-  {
-   "detail": "NCAA Middle Tennessee State 77, Southern Illinois 76",
-   "detected_at": "2026-11-23 14:49:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Middle-Tennessee-State-at-Southern-Illinois/546620"
-  },
-  {
-   "detail": "NCAA Grambling State 126, Ecclesia College 45",
-   "detected_at": "2026-11-23 14:49:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Ecclesia-College-at-Grambling-State/544359"
-  },
-  {
-   "detail": "NCAA Ole Miss 82, Clemson 62",
-   "detected_at": "2026-11-23 14:49:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Clemson-at-Ole-Miss/535269"
-  },
-  {
-   "detail": "NCAA Oregon State 69, Tulsa 66",
-   "detected_at": "2026-11-23 14:49:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Tulsa-at-Oregon-State/541095"
-  },
-  {
-   "detail": "NCAA Wright State 66, Akron 64",
-   "detected_at": "2026-11-23 14:49:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Wright-State-at-Akron/544384"
-  },
-  {
-   "detail": "NCAA Charlotte 71, Florida Gulf Coast 58",
-   "detected_at": "2026-11-23 14:49:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-11-23/Florida-Gulf-Coast-at-Charlotte/535287"
-  },
-  {
-   "detail": "Bulgarian NBL Lokomotiv Plovdiv 85, Shumen 77",
-   "detected_at": "2026-11-23 14:48:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-11-22/Shumen-at-Lokomotiv-Plovdiv/539903"
-  },
-  {
-   "detail": "Bulgarian NBL + Efe Gaytanov → Shumen",
-   "detected_at": "2026-11-23 14:48:49",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Bulgarian NBL + Krastan Krastanov → Lokomotiv Plovdiv",
-   "detected_at": "2026-11-23 14:48:49",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10274,8 +10267,8 @@
    "last": "2026-12-01 14:26:19"
   },
   "GLEAGUE": {
-   "count": 1373,
-   "last": "2026-12-03 06:43:18"
+   "count": 1388,
+   "last": "2026-12-04 07:18:58"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10286,12 +10279,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12113,
-   "last": "2026-12-03 21:45:37"
+   "count": 12135,
+   "last": "2026-12-04 07:29:29"
   },
   "SCORES": {
-   "count": 7332,
-   "last": "2026-12-03 22:48:55"
+   "count": 7365,
+   "last": "2026-12-04 07:30:36"
   },
   "SHEETS": {
    "count": 5357,
@@ -10302,14 +10295,14 @@
    "last": "2026-12-03 12:44:15"
   },
   "WIKI": {
-   "count": 10690,
-   "last": "2026-12-03 20:28:35"
+   "count": 10695,
+   "last": "2026-12-04 07:26:36"
   },
   "WIKIWATCH": {
    "count": 693,
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-03T23:36:51",
- "total": 45622
+ "generated_at": "2026-12-04T07:30:40",
+ "total": 45697
 }
