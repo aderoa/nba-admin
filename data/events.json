@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "G League Delaware Blue Coats 118, College Park Skyhawks 115",
+   "detected_at": "2026-12-04 19:45:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Windy City Bulls 137, Iowa Wolves 84",
+   "detected_at": "2026-12-04 19:45:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Memphis Hustle 105, Laketown Squadron 96",
+   "detected_at": "2026-12-04 19:45:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Rice 79, Sam Houston State 71",
    "detected_at": "2026-12-04 19:22:56",
    "source": "SCORES",
@@ -754,13 +775,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Alex_Antetokounmpo"
-  },
-  {
-   "detail": "G League Delaware Blue Coats 118, College Park Skyhawks 115",
-   "detected_at": "2026-12-04 07:38:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "G League Rio Grande Valley Vipers 120, Laketown Squadron 114",
@@ -10452,20 +10466,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2025-12-08/Samara-2-at-CSKA-2/510747"
-  },
-  {
-   "detail": "Spanish Liga U Casademont Zaragoza Liga U 87, Real Madrid Liga U 72",
-   "detected_at": "2026-12-03 08:07:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2025-12-08/Real-Madrid-Liga-U-at-Casademont-Zaragoza-Liga-U/517182"
-  },
-  {
-   "detail": "VTB Youth United League Nizhny Novgorod 2 64, UNICS 2 54",
-   "detected_at": "2026-12-03 08:06:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2025-12-08/Nizhny-Novgorod-2-at-UNICS-2/510748"
   }
  ],
  "feeds": {
@@ -10494,8 +10494,8 @@
    "last": "2026-12-04 18:12:41"
   },
   "SCORES": {
-   "count": 20521,
-   "last": "2026-12-04 19:22:56"
+   "count": 20523,
+   "last": "2026-12-04 19:45:46"
   },
   "SHEETS": {
    "count": 5372,
@@ -10514,6 +10514,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-04T19:44:29",
- "total": 58904
+ "generated_at": "2026-12-04T19:46:24",
+ "total": 58906
 }
