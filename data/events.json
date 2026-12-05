@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Illinois 90, UConn 68",
+   "detected_at": "2026-12-04 18:30:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651362"
+  },
+  {
    "detail": "NCAA High Point 79, Wagner 46",
    "detected_at": "2026-12-04 18:15:57",
    "source": "SCORES",
@@ -10459,13 +10466,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2025-12-07/Converge-Fiber-Xers-at-Rain-or-Shine-Elasto-Painters/516525"
-  },
-  {
-   "detail": "Spanish Segunda FEB Clinica Ponferrada SDP 95, Jaen Paraiso Interior CB 88",
-   "detected_at": "2026-12-03 08:06:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2025-12-07/Clinica-Ponferrada-SDP-at-Jaen-Paraiso-Interior-CB/502459"
   }
  ],
  "feeds": {
@@ -10494,8 +10494,8 @@
    "last": "2026-12-04 18:12:41"
   },
   "SCORES": {
-   "count": 20507,
-   "last": "2026-12-04 18:15:57"
+   "count": 20508,
+   "last": "2026-12-04 18:30:19"
   },
   "SHEETS": {
    "count": 5372,
@@ -10514,6 +10514,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-04T18:25:48",
- "total": 58890
+ "generated_at": "2026-12-04T18:35:38",
+ "total": 58891
 }
