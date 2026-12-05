@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Rhode Island 75, Providence 71",
+   "detected_at": "2026-12-05 11:30:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650913"
+  },
+  {
+   "detail": "NCAA St Johns 64, Arizona 62",
+   "detected_at": "2026-12-05 11:30:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651512"
+  },
+  {
    "detail": "Dalano Banton  ~ team: Free agent -> Dallas mavericks",
    "detected_at": "2026-12-05 11:21:37",
    "source": "WIKI",
@@ -10438,20 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2025-12-22/Parma-2-at-UNICS-2/510774"
-  },
-  {
-   "detail": "Lebanese Division A Hoops Club 91, Nadim Souaid Academy 80",
-   "detected_at": "2026-12-03 08:13:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2025-12-22/Nadim-Souaid-Academy-at-Hoops-Club/517670"
-  },
-  {
-   "detail": "VTB Youth United League Lokomotiv Kuban 2 93, Avtodor 2 61",
-   "detected_at": "2026-12-03 08:12:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2025-12-22/Lokomotiv-Kuban-2-at-Avtodor-2/510771"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-05 08:40:53"
   },
   "SCORES": {
-   "count": 20570,
-   "last": "2026-12-05 11:05:57"
+   "count": 20572,
+   "last": "2026-12-05 11:30:21"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T11:27:53",
- "total": 59026
+ "generated_at": "2026-12-05T11:30:25",
+ "total": 59028
 }
