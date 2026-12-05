@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Delaware Blue Coats 118, College Park Skyhawks 115",
+   "detected_at": "2026-12-04 21:26:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Hawaii 61, Loyola Marymount 56",
    "detected_at": "2026-12-04 21:00:20",
    "source": "SCORES",
@@ -41,13 +48,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Adrien_Moerman"
-  },
-  {
-   "detail": "G League Delaware Blue Coats 118, College Park Skyhawks 115",
-   "detected_at": "2026-12-04 19:45:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "G League Windy City Bulls 137, Iowa Wolves 84",
@@ -10495,7 +10495,7 @@
   },
   "SCORES": {
    "count": 20524,
-   "last": "2026-12-04 21:00:20"
+   "last": "2026-12-04 21:26:50"
   },
   "SHEETS": {
    "count": 5372,
@@ -10514,6 +10514,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-04T21:26:26",
+ "generated_at": "2026-12-04T21:28:27",
  "total": 58912
 }
