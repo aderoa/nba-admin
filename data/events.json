@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Tennessee State 64, Grambling State 56",
+   "detected_at": "2026-12-04 17:15:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655976"
+  },
+  {
    "detail": "French NM1 AS Loon Plage Basket 79, Etoile Charleville Mezieres 71",
    "detected_at": "2026-12-04 17:04:25",
    "source": "SCORES",
@@ -10459,13 +10466,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2025-12-06/Phoenix-Fuel-Masters-at-Blackwater-Bossings/516523"
-  },
-  {
-   "detail": "Macedonian Superleague KK Kumanovo 94, KK Tikvesh 77",
-   "detected_at": "2026-12-03 08:05:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2025-12-06/KK-Tikvesh-at-KK-Kumanovo/513095"
   }
  ],
  "feeds": {
@@ -10494,8 +10494,8 @@
    "last": "2026-12-04 17:04:11"
   },
   "SCORES": {
-   "count": 20498,
-   "last": "2026-12-04 17:04:25"
+   "count": 20499,
+   "last": "2026-12-04 17:15:56"
   },
   "SHEETS": {
    "count": 5372,
@@ -10514,6 +10514,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-04T17:14:33",
- "total": 58880
+ "generated_at": "2026-12-04T17:16:29",
+ "total": 58881
 }
