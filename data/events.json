@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA ATL 107, PHI 98",
+   "detected_at": "2026-12-04 18:54:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601202"
+  },
+  {
    "detail": "NCAA Illinois 90, UConn 68",
    "detected_at": "2026-12-04 18:30:19",
    "source": "SCORES",
@@ -10459,13 +10466,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2025-12-07/Coto-Cordoba-CB-at-Reina-Proteinas-Clavijo/502464"
-  },
-  {
-   "detail": "PBA - Philippine Cup Rain or Shine Elasto Painters 90, Converge Fiber Xers 84",
-   "detected_at": "2026-12-03 08:06:21",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2025-12-07/Converge-Fiber-Xers-at-Rain-or-Shine-Elasto-Painters/516525"
   }
  ],
  "feeds": {
@@ -10494,8 +10494,8 @@
    "last": "2026-12-04 18:12:41"
   },
   "SCORES": {
-   "count": 20508,
-   "last": "2026-12-04 18:30:19"
+   "count": 20509,
+   "last": "2026-12-04 18:54:10"
   },
   "SHEETS": {
    "count": 5372,
@@ -10514,6 +10514,6 @@
    "last": "2026-12-03 13:35:53"
   }
  },
- "generated_at": "2026-12-04T18:48:50",
- "total": 58891
+ "generated_at": "2026-12-04T18:57:21",
+ "total": 58892
 }
