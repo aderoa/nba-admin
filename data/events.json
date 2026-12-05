@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Southeastern Louisiana 68, Incarnate Word 63",
+   "detected_at": "2026-12-05 13:45:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650402"
+  },
+  {
+   "detail": "NCAA Michigan State 77, Drake 67",
+   "detected_at": "2026-12-05 13:45:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653009"
+  },
+  {
    "detail": "NCAA East Carolina 85, Radford 79",
    "detected_at": "2026-12-05 13:30:37",
    "source": "SCORES",
@@ -10438,20 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-01-03/Sagesse-Al-Hekmeh-Beirut-at-Sporting-Al-Riyadi-Beirut/517679"
-  },
-  {
-   "detail": "Spanish Liga U Real Madrid Liga U 83, BAXI Manresa Liga U 57",
-   "detected_at": "2026-12-03 08:16:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-03/Real-Madrid-Liga-U-at-BAXI-Manresa-Liga-U/517210"
-  },
-  {
-   "detail": "Spanish Liga U CB Canarias Liga U 81, Joventut Liga U 42",
-   "detected_at": "2026-12-03 08:16:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-03/Joventut-Liga-U-at-CB-Canarias-Liga-U/517209"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-05 13:00:37"
   },
   "SCORES": {
-   "count": 20616,
-   "last": "2026-12-05 13:30:37"
+   "count": 20618,
+   "last": "2026-12-05 13:45:42"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T13:43:57",
- "total": 59080
+ "generated_at": "2026-12-05T13:46:04",
+ "total": 59082
 }
