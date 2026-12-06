@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Pepperdine 75, Florida Gulf Coast 67",
+   "detected_at": "2026-12-05 20:25:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653755"
+  },
+  {
+   "detail": "NCAA Seattle 73, San Jose State 62",
+   "detected_at": "2026-12-05 20:25:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653534"
+  },
+  {
    "detail": "NCAA Utah Tech 84, Idaho State 74",
    "detected_at": "2026-12-05 20:05:32",
    "source": "SCORES",
@@ -10438,20 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Talk-N-Text-Tropang-Texters-at-San-Miguel-Beermen/519687"
-  },
-  {
-   "detail": "Lebanese Division A Sporting Al Riyadi Beirut 103, Hoops Club 73",
-   "detected_at": "2026-12-03 08:23:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Hoops-Club-at-Sporting-Al-Riyadi-Beirut/519252"
-  },
-  {
-   "detail": "Spanish Liga U CB Canarias Liga U 93, Burgos Liga U 78",
-   "detected_at": "2026-12-03 08:23:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Burgos-Liga-U-at-CB-Canarias-Liga-U/519628"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-05 18:40:35"
   },
   "SCORES": {
-   "count": 20734,
-   "last": "2026-12-05 20:05:32"
+   "count": 20736,
+   "last": "2026-12-05 20:25:16"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T20:06:10",
- "total": 59240
+ "generated_at": "2026-12-05T20:31:24",
+ "total": 59242
 }
