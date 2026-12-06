@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "G League Grand Rapids Gold 115, Wisconsin Herd 111",
+   "detected_at": "2026-12-05 19:29:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Oklahoma City Blue 98, Texas Legends 92",
+   "detected_at": "2026-12-05 19:29:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NBA BOS 117, DET 103",
    "detected_at": "2026-12-05 19:21:49",
    "source": "SCORES",
@@ -10438,20 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Arkadia-Traiskirchen-Lions-at-Chin-Min-Dragons-St-Polten/502139"
-  },
-  {
-   "detail": "VTB Youth United League MBA 2 Moscow 86, Zenit 2 74",
-   "detected_at": "2026-12-03 08:23:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-22/Zenit-2-at-MBA-2-Moscow/511690"
-  },
-  {
-   "detail": "VTB Youth United League CSKA 2 78, Tsmoki Minsk III 52",
-   "detected_at": "2026-12-03 08:23:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-22/Tsmoki-Minsk-III-at-CSKA-2/511693"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-05 18:40:35"
   },
   "SCORES": {
-   "count": 20728,
-   "last": "2026-12-05 19:21:49"
+   "count": 20730,
+   "last": "2026-12-05 19:29:33"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T19:29:24",
- "total": 59234
+ "generated_at": "2026-12-05T19:31:24",
+ "total": 59236
 }
