@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Central Connecticut State 76, Brown 65",
+   "detected_at": "2026-12-06 14:39:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652595"
+  },
+  {
    "detail": "NCAA Air Force 88, Navy 74",
    "detected_at": "2026-12-06 14:15:35",
    "source": "SCORES",
@@ -10430,13 +10437,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-03-21/MZT-Skopje-Aerodrom-at-Kozuv-Gevgelija/513451"
-  },
-  {
-   "detail": "VTB Youth United League Lokomotiv Kuban 2 77, Khimki 2 72",
-   "detected_at": "2026-12-03 08:44:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-03-21/Lokomotiv-Kuban-2-at-Khimki-2/511796"
   }
  ],
  "feeds": {
@@ -10465,8 +10465,8 @@
    "last": "2026-12-06 12:30:35"
   },
   "SCORES": {
-   "count": 20906,
-   "last": "2026-12-06 14:15:35"
+   "count": 20907,
+   "last": "2026-12-06 14:39:38"
   },
   "SHEETS": {
    "count": 5372,
@@ -10485,6 +10485,6 @@
    "last": "2026-12-06 13:02:44"
   }
  },
- "generated_at": "2026-12-06T14:39:33",
- "total": 59650
+ "generated_at": "2026-12-06T14:41:28",
+ "total": 59651
 }
