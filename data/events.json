@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Army West Point 93, Albany 86",
+   "detected_at": "2026-12-05 19:00:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649666"
+  },
+  {
+   "detail": "NCAA Villanova 74, Saint Josephs 68",
+   "detected_at": "2026-12-05 19:00:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6679633"
+  },
+  {
    "detail": "NCAA UNC Wilmington 87, Valparaiso 77",
    "detected_at": "2026-12-05 18:45:34",
    "source": "SCORES",
@@ -10438,20 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-01-22/Khimki-2-at-Yenisei-2/511692"
-  },
-  {
-   "detail": "Lebanese Division A Homenetmen Beirut 95, Antonine 91",
-   "detected_at": "2026-12-03 08:23:21",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-22/Homenetmen-Beirut-at-Antonine/519250"
-  },
-  {
-   "detail": "VTB Youth United League Zenit 2 89, MBA 2 Moscow 86",
-   "detected_at": "2026-12-03 08:23:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-21/Zenit-2-at-MBA-2-Moscow/511684"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-05 18:40:35"
   },
   "SCORES": {
-   "count": 20721,
-   "last": "2026-12-05 18:45:34"
+   "count": 20723,
+   "last": "2026-12-05 19:00:45"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T18:54:24",
- "total": 59227
+ "generated_at": "2026-12-05T19:02:36",
+ "total": 59229
 }
