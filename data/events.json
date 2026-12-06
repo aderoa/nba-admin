@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA MEM 102, POR 88",
+   "detected_at": "2026-12-06 11:49:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601204"
+  },
+  {
+   "detail": "Spanish ACB Valencia Basket 101, Unicaja 87",
+   "detected_at": "2026-12-06 11:48:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Valencia-Basket-at-Unicaja/533501"
+  },
+  {
    "detail": "Patty Mills  ~ team: ASVEL -> LDLC ASVEL",
    "detected_at": "2026-12-06 11:22:42",
    "source": "WIKI",
@@ -10423,20 +10437,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-02-21/Class-Basquet-Sant-Antoni-at-Club-Esportiu-Basquet-Lliria/503257"
-  },
-  {
-   "detail": "Macedonian Superleague Cair 2030 99, Kozuv Gevgelija 81",
-   "detected_at": "2026-12-03 08:35:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-02-21/Cair-2030-at-Kozuv-Gevgelija/513392"
-  },
-  {
-   "detail": "Spanish Segunda FEB Spanish Basketball Academy 103, CB Zaragoza 96",
-   "detected_at": "2026-12-03 08:35:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-02-21/CB-Zaragoza-at-Spanish-Basketball-Academy/503252"
   }
  ],
  "feeds": {
@@ -10465,8 +10465,8 @@
    "last": "2026-12-06 02:18:54"
   },
   "SCORES": {
-   "count": 20827,
-   "last": "2026-12-06 11:15:44"
+   "count": 20829,
+   "last": "2026-12-06 11:49:21"
   },
   "SHEETS": {
    "count": 5372,
@@ -10485,6 +10485,6 @@
    "last": "2026-12-06 10:00:55"
   }
  },
- "generated_at": "2026-12-06T11:37:03",
- "total": 59472
+ "generated_at": "2026-12-06T11:54:31",
+ "total": 59474
 }
