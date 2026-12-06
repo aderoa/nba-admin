@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Grand Canyon 83, Santa Clara 78",
+   "detected_at": "2026-12-05 19:50:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654069"
+  },
+  {
+   "detail": "NCAA Weber State 78, Southern Utah 77",
+   "detected_at": "2026-12-05 19:50:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655567"
+  },
+  {
+   "detail": "G League Motor City Cruise 113, Sioux Falls Skyforce 106",
+   "detected_at": "2026-12-05 19:40:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "G League Grand Rapids Gold 115, Wisconsin Herd 111",
    "detected_at": "2026-12-05 19:29:33",
    "source": "SCORES",
@@ -10431,27 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Bilbao-Liga-U-at-Girona-Liga-U/519626"
-  },
-  {
-   "detail": "Spanish Liga U Barca Liga U 76, Real Madrid Liga U 70",
-   "detected_at": "2026-12-03 08:23:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Barca-Liga-U-at-Real-Madrid-Liga-U/519625"
-  },
-  {
-   "detail": "Spanish Liga U BAXI Manresa Liga U 92, Joventut Liga U 80",
-   "detected_at": "2026-12-03 08:23:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/BAXI-Manresa-Liga-U-at-Joventut-Liga-U/519627"
-  },
-  {
-   "detail": "Austrian A Bundesliga Arkadia Traiskirchen Lions 84, Chin Min Dragons St Polten 73",
-   "detected_at": "2026-12-03 08:23:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Arkadia-Traiskirchen-Lions-at-Chin-Min-Dragons-St-Polten/502139"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-05 18:40:35"
   },
   "SCORES": {
-   "count": 20730,
-   "last": "2026-12-05 19:29:33"
+   "count": 20733,
+   "last": "2026-12-05 19:50:08"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T19:39:25",
- "total": 59236
+ "generated_at": "2026-12-05T19:57:28",
+ "total": 59239
 }
