@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA UCLA 89, Gonzaga 81",
+   "detected_at": "2026-12-06 01:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650218"
+  },
+  {
    "detail": "NCAA UNC Wilmington 87, Valparaiso 77",
    "detected_at": "2026-12-06 01:10:34",
    "source": "SCORES",
@@ -10445,13 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-02-02/Homenetmen-Beirut-at-Nadim-Souaid-Academy/519970"
-  },
-  {
-   "detail": "VTB Youth United League MBA 2 Moscow 82, Avtodor 2 51",
-   "detected_at": "2026-12-03 08:28:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-02-02/Avtodor-2-at-MBA-2-Moscow/511709"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-06 01:09:05"
   },
   "SCORES": {
-   "count": 20791,
-   "last": "2026-12-06 01:10:34"
+   "count": 20792,
+   "last": "2026-12-06 01:15:48"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-06T01:14:26",
- "total": 59333
+ "generated_at": "2026-12-06T01:16:28",
+ "total": 59334
 }
