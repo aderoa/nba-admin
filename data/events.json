@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Air Force 88, Navy 74",
+   "detected_at": "2026-12-06 14:15:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650571"
+  },
+  {
+   "detail": "NCAA North Carolina 84, Butler 80",
+   "detected_at": "2026-12-06 14:15:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649290"
+  },
+  {
    "detail": "Nique Clifford  ~ CAREER  + 2026 →Oklahoma City Blue",
    "detected_at": "2026-12-06 14:07:38",
    "source": "WIKI",
@@ -10423,20 +10437,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-03-21/Lokomotiv-Kuban-2-at-Khimki-2/511796"
-  },
-  {
-   "detail": "Spanish Segunda FEB LogroBasket Logi7 82, Castillo de Gorraiz Valle de Egues 65",
-   "detected_at": "2026-12-03 08:44:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-03-21/LogroBasket-Logi7-at-Castillo-de-Gorraiz-Valle-de-Egues/503300"
-  },
-  {
-   "detail": "Macedonian Superleague Gostivar 2015 86, KK Madzari 66",
-   "detected_at": "2026-12-03 08:44:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-03-21/KK-Madzari-at-Gostivar-2015/513448"
   }
  ],
  "feeds": {
@@ -10465,8 +10465,8 @@
    "last": "2026-12-06 12:30:35"
   },
   "SCORES": {
-   "count": 20904,
-   "last": "2026-12-06 13:37:19"
+   "count": 20906,
+   "last": "2026-12-06 14:15:35"
   },
   "SHEETS": {
    "count": 5372,
@@ -10485,6 +10485,6 @@
    "last": "2026-12-06 13:02:44"
   }
  },
- "generated_at": "2026-12-06T14:15:31",
- "total": 59648
+ "generated_at": "2026-12-06T14:17:30",
+ "total": 59650
 }
