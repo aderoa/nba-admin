@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Motor City Cruise 113, Sioux Falls Skyforce 106",
+   "detected_at": "2026-12-05 20:37:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Pepperdine 75, Florida Gulf Coast 67",
    "detected_at": "2026-12-05 20:25:16",
    "source": "SCORES",
@@ -34,13 +41,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6655567"
-  },
-  {
-   "detail": "G League Motor City Cruise 113, Sioux Falls Skyforce 106",
-   "detected_at": "2026-12-05 19:40:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "G League Grand Rapids Gold 115, Wisconsin Herd 111",
@@ -10481,7 +10481,7 @@
   },
   "SCORES": {
    "count": 20736,
-   "last": "2026-12-05 20:25:16"
+   "last": "2026-12-05 20:37:16"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T20:36:55",
+ "generated_at": "2026-12-05T20:40:18",
  "total": 59242
 }
