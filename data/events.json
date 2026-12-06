@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Longwood 81, James Madison 79",
+   "detected_at": "2026-12-06 15:31:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649748"
+  },
+  {
+   "detail": "NCAA North Dakota State 95, Washington State 86",
+   "detected_at": "2026-12-06 15:31:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654639"
+  },
+  {
    "detail": "Johnny Furphy  ~ CAREER  + 2026 →Noblesville Boom",
    "detected_at": "2026-12-06 15:17:55",
    "source": "WIKI",
@@ -10423,20 +10437,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-03-21/Yenisei-2-at-Avtodor-2/511800"
-  },
-  {
-   "detail": "VTB Youth United League MBA 2 Moscow 90, Uralmash 2 53",
-   "detected_at": "2026-12-03 08:44:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-03-21/Uralmash-2-at-MBA-2-Moscow/511799"
-  },
-  {
-   "detail": "VTB Youth United League Nizhny Novgorod 2 99, UNICS 2 68",
-   "detected_at": "2026-12-03 08:44:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-03-21/UNICS-2-at-Nizhny-Novgorod-2/511802"
   }
  ],
  "feeds": {
@@ -10465,8 +10465,8 @@
    "last": "2026-12-06 12:30:35"
   },
   "SCORES": {
-   "count": 20910,
-   "last": "2026-12-06 15:15:43"
+   "count": 20912,
+   "last": "2026-12-06 15:31:43"
   },
   "SHEETS": {
    "count": 5372,
@@ -10485,6 +10485,6 @@
    "last": "2026-12-06 13:02:44"
   }
  },
- "generated_at": "2026-12-06T15:29:28",
- "total": 59655
+ "generated_at": "2026-12-06T15:31:48",
+ "total": 59657
 }
