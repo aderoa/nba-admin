@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA Oregon State 99, Southern Mississippi 85",
+   "detected_at": "2026-12-05 22:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6660622"
+  },
+  {
+   "detail": "NCAA California Baptist 73, UC Riverside 62",
+   "detected_at": "2026-12-05 22:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6648949"
+  },
+  {
+   "detail": "NCAA Colorado 75, Colorado State 60",
+   "detected_at": "2026-12-05 22:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654724"
+  },
+  {
+   "detail": "NCAA UC Irvine 77, UC San Diego 57",
+   "detected_at": "2026-12-05 22:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655345"
+  },
+  {
    "detail": "NCAA North Florida 85, Florida Poly 75",
    "detected_at": "2026-12-05 22:11:10",
    "source": "SCORES",
@@ -10424,34 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-02-01/CB-Getafe-at-Amics-Castello/502958"
-  },
-  {
-   "detail": "Austrian A Bundesliga Allianz Swans Gmunden 89, BC Hallmann Vienna 85",
-   "detected_at": "2026-12-03 08:27:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-02-01/BC-Hallmann-Vienna-at-Allianz-Swans-Gmunden/502175"
-  },
-  {
-   "detail": "Lebanese Division A Sporting Al Riyadi Beirut 107, Antranik Beirut 86",
-   "detected_at": "2026-12-03 08:27:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-02-01/Antranik-Beirut-at-Sporting-Al-Riyadi-Beirut/519968"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Ferraroni Juvi Cremona 79, Akern Libertas Livorno 76",
-   "detected_at": "2026-12-03 08:27:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-02-01/Akern-Libertas-Livorno-at-Ferraroni-Juvi-Cremona/500800"
-  },
-  {
-   "detail": "Spanish Segunda FEB UEMC Real Valladolid Baloncesto 93, Castillo de Gorraiz Valle de Egues 71",
-   "detected_at": "2026-12-03 08:27:43",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-31/UEMC-Real-Valladolid-Baloncesto-at-Castillo-de-Gorraiz-Valle-de-Egues/502959"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-05 22:10:43"
   },
   "SCORES": {
-   "count": 20775,
-   "last": "2026-12-05 22:11:10"
+   "count": 20779,
+   "last": "2026-12-05 22:15:47"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T22:15:31",
- "total": 59312
+ "generated_at": "2026-12-05T22:16:47",
+ "total": 59316
 }
