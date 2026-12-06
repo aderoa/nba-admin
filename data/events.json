@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Utah Tech 84, Idaho State 74",
+   "detected_at": "2026-12-05 20:05:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650164"
+  },
+  {
    "detail": "NCAA Grand Canyon 83, Santa Clara 78",
    "detected_at": "2026-12-05 19:50:08",
    "source": "SCORES",
@@ -10445,13 +10452,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Burgos-Liga-U-at-CB-Canarias-Liga-U/519628"
-  },
-  {
-   "detail": "Spanish Liga U Girona Liga U 87, Bilbao Liga U 63",
-   "detected_at": "2026-12-03 08:23:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-01-23/Bilbao-Liga-U-at-Girona-Liga-U/519626"
   }
  ],
  "feeds": {
@@ -10480,8 +10480,8 @@
    "last": "2026-12-05 18:40:35"
   },
   "SCORES": {
-   "count": 20733,
-   "last": "2026-12-05 19:50:08"
+   "count": 20734,
+   "last": "2026-12-05 20:05:32"
   },
   "SHEETS": {
    "count": 5372,
@@ -10500,6 +10500,6 @@
    "last": "2026-12-05 08:47:52"
   }
  },
- "generated_at": "2026-12-05T19:57:28",
- "total": 59239
+ "generated_at": "2026-12-05T20:06:10",
+ "total": 59240
 }
