@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DEN 115, SAC 102",
+   "detected_at": "2026-12-07 09:03:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601211"
+  },
+  {
    "detail": "Nelson Weidemann  ~ number: - -> 11",
    "detected_at": "2026-12-07 08:43:30",
    "source": "WIKI",
@@ -10415,13 +10422,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-04-19/RivieraBanca-Rimini-at-UEB-Gesteco-Cividale/500921"
-  },
-  {
-   "detail": "Spanish Segunda FEB Jaen Paraiso Interior CB 73, LogroBasket Logi7 69",
-   "detected_at": "2026-12-03 08:57:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-04-19/LogroBasket-Logi7-at-Jaen-Paraiso-Interior-CB/503354"
   }
  ],
  "feeds": {
@@ -10450,8 +10450,8 @@
    "last": "2026-12-07 07:19:22"
   },
   "SCORES": {
-   "count": 21040,
-   "last": "2026-12-07 07:21:16"
+   "count": 21041,
+   "last": "2026-12-07 09:03:14"
   },
   "SHEETS": {
    "count": 5372,
@@ -10470,6 +10470,6 @@
    "last": "2026-12-07 07:21:28"
   }
  },
- "generated_at": "2026-12-07T08:56:12",
- "total": 59879
+ "generated_at": "2026-12-07T09:06:36",
+ "total": 59880
 }
