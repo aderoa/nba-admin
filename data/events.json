@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Vanderbilt 87, California 70",
+   "detected_at": "2026-12-06 19:00:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651724"
+  },
+  {
    "detail": "South Korean KBL Seoul SK 82, Wonju Dongbu Promy 65",
    "detected_at": "2026-12-06 18:51:53",
    "source": "SCORES",
@@ -10430,13 +10437,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-03-29/Enel-Brindisi-at-Gemini-Mestre/500877"
-  },
-  {
-   "detail": "Spanish Segunda FEB Culturaly Y Deportiva Leonesa 68, LogroBasket Logi7 56",
-   "detected_at": "2026-12-03 08:48:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-03-29/Culturaly-Y-Deportiva-Leonesa-at-LogroBasket-Logi7/503322"
   }
  ],
  "feeds": {
@@ -10465,8 +10465,8 @@
    "last": "2026-12-06 18:51:51"
   },
   "SCORES": {
-   "count": 20945,
-   "last": "2026-12-06 18:51:53"
+   "count": 20946,
+   "last": "2026-12-06 19:00:35"
   },
   "SHEETS": {
    "count": 5372,
@@ -10485,6 +10485,6 @@
    "last": "2026-12-06 13:02:44"
   }
  },
- "generated_at": "2026-12-06T19:00:25",
- "total": 59722
+ "generated_at": "2026-12-06T19:02:34",
+ "total": 59723
 }
