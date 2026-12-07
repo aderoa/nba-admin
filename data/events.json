@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "detail": "2026-12-07  Sacramento Kings waived forward Mason Plumlee.",
+   "detected_at": "2026-12-07 14:53:18",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
    "detail": "Davide Moretti  ~ CAREER  + 2023–2024 Varese",
    "detected_at": "2026-12-07 14:39:13",
    "source": "WIKI",
@@ -10415,13 +10421,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-04-24/Parma-2-at-MBA-2-Moscow/522394"
-  },
-  {
-   "detail": "VTB Youth United League CSKA 2 71, Nizhny Novgorod 2 58",
-   "detected_at": "2026-12-03 08:58:21",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-04-24/Nizhny-Novgorod-2-at-CSKA-2/522395"
   }
  ],
  "feeds": {
@@ -10458,8 +10457,8 @@
    "last": "2026-12-04 13:22:25"
   },
   "TRANSACTIONS": {
-   "count": 723,
-   "last": "2026-12-03 12:44:15"
+   "count": 724,
+   "last": "2026-12-07 14:53:18"
   },
   "WIKI": {
    "count": 10915,
@@ -10470,6 +10469,6 @@
    "last": "2026-12-07 07:21:28"
   }
  },
- "generated_at": "2026-12-07T14:51:40",
- "total": 59897
+ "generated_at": "2026-12-07T14:53:38",
+ "total": 59898
 }
