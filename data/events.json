@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Kansas 97, Missouri 64",
+   "detected_at": "2026-12-06 17:15:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650703"
+  },
+  {
    "detail": "NCAA Niagara 80, Rider 75",
    "detected_at": "2026-12-06 16:46:11",
    "source": "SCORES",
@@ -10430,13 +10437,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-03-22/Real-Madrid-Liga-U-at-Barca-Liga-U/520551"
-  },
-  {
-   "detail": "Spanish Segunda FEB Buenos Arenas Albacete Basket 89, Proinbeni UPB Gandia 83",
-   "detected_at": "2026-12-03 08:45:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-03-22/Proinbeni-UPB-Gandia-at-Buenos-Arenas-Albacete-Basket/503306"
   }
  ],
  "feeds": {
@@ -10465,8 +10465,8 @@
    "last": "2026-12-06 12:30:35"
   },
   "SCORES": {
-   "count": 20922,
-   "last": "2026-12-06 16:46:11"
+   "count": 20923,
+   "last": "2026-12-06 17:15:46"
   },
   "SHEETS": {
    "count": 5372,
@@ -10485,6 +10485,6 @@
    "last": "2026-12-06 13:02:44"
   }
  },
- "generated_at": "2026-12-06T17:07:42",
- "total": 59667
+ "generated_at": "2026-12-06T17:17:31",
+ "total": 59668
 }
