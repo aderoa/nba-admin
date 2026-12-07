@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA NC State 79, Tennessee 78",
+   "detected_at": "2026-12-06 18:30:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651458"
+  },
+  {
    "detail": "Tristan Vukčević  ~ position: Center -> Power forward",
    "detected_at": "2026-12-06 18:27:36",
    "source": "WIKI",
@@ -10430,13 +10437,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-03-23/KK-Kumanovo-at-KK-Tikvesh/513450"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Enel Brindisi 90, Zeus Energy Group Rieti 81",
-   "detected_at": "2026-12-03 08:45:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-03-22/Zeus-Energy-Group-Rieti-at-Enel-Brindisi/500864"
   }
  ],
  "feeds": {
@@ -10465,8 +10465,8 @@
    "last": "2026-12-06 12:30:35"
   },
   "SCORES": {
-   "count": 20931,
-   "last": "2026-12-06 18:03:03"
+   "count": 20932,
+   "last": "2026-12-06 18:30:39"
   },
   "SHEETS": {
    "count": 5372,
@@ -10485,6 +10485,6 @@
    "last": "2026-12-06 13:02:44"
   }
  },
- "generated_at": "2026-12-06T18:29:26",
- "total": 59677
+ "generated_at": "2026-12-06T18:31:27",
+ "total": 59678
 }
