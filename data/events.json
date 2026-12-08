@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Toby Knight  ~ career_start: - -> 1977",
+   "detected_at": "2026-12-08 13:41:17",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Toby_Knight"
+  },
+  {
+   "detail": "Toby Knight  ~ career_end: - -> 1982",
+   "detected_at": "2026-12-08 13:41:17",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Toby_Knight"
+  },
+  {
    "detail": "Eurocup Bertram Tortona 95, Le Mans Sarthe Basket 81",
    "detected_at": "2026-12-08 12:57:38",
    "source": "SCORES",
@@ -10389,20 +10403,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-08-23/Vaqueros-de-Bayamon-at-Santeros-de-Aguada/534702"
-  },
-  {
-   "detail": "Mexican LNBP Gambusinos 82, Fuerza Regia 74",
-   "detected_at": "2026-12-03 09:10:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-08-19/Gambusinos-at-Fuerza-Regia/526163"
-  },
-  {
-   "detail": "Mexican LNBP Freseros Irapuato 93, El Calor de Cancun 89",
-   "detected_at": "2026-12-03 09:10:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-08-19/El-Calor-de-Cancun-at-Freseros-Irapuato/526162"
   }
  ],
  "feeds": {
@@ -10443,14 +10443,14 @@
    "last": "2026-12-08 09:10:15"
   },
   "WIKI": {
-   "count": 10952,
-   "last": "2026-12-08 11:41:19"
+   "count": 10954,
+   "last": "2026-12-08 13:41:17"
   },
   "WIKIWATCH": {
    "count": 746,
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T13:27:42",
- "total": 60072
+ "generated_at": "2026-12-08T13:41:19",
+ "total": 60074
 }
