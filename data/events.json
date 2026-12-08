@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Southeastern Louisiana 84, Houston Christian 77",
+   "detected_at": "2026-12-07 18:00:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650404"
+  },
+  {
    "detail": "Adriatic League 2 KK Sutjeska 85, MZT Skopje Aerodrom 75",
    "detected_at": "2026-12-07 17:28:09",
    "source": "SCORES",
@@ -10414,13 +10421,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-04-26/Reale-Mutua-Torino-at-Zeus-Energy-Group-Rieti/500929"
-  },
-  {
-   "detail": "Spanish Segunda FEB CB Starlabs Moron 87, Proinbeni UPB Gandia 72",
-   "detected_at": "2026-12-03 08:59:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-04-26/Proinbeni-UPB-Gandia-at-CB-Starlabs-Moron/522719"
   }
  ],
  "feeds": {
@@ -10449,8 +10449,8 @@
    "last": "2026-12-07 07:19:22"
   },
   "SCORES": {
-   "count": 21064,
-   "last": "2026-12-07 17:28:09"
+   "count": 21065,
+   "last": "2026-12-07 18:00:26"
   },
   "SHEETS": {
    "count": 5372,
@@ -10469,6 +10469,6 @@
    "last": "2026-12-07 07:21:28"
   }
  },
- "generated_at": "2026-12-07T17:59:26",
- "total": 59923
+ "generated_at": "2026-12-07T18:01:28",
+ "total": 59924
 }
