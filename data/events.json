@@ -1,6 +1,97 @@
 {
  "events": [
   {
+   "detail": "G League Rio Grande Valley Vipers 127, Mexico City Capitanes 94",
+   "detected_at": "2026-12-07 21:39:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "NCAA Oklahoma 86, Alabama State 45",
+   "detected_at": "2026-12-07 21:16:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653043"
+  },
+  {
+   "detail": "NCAA Tennessee Tech 120, Welch 65",
+   "detected_at": "2026-12-07 21:15:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Welch-at-Tennessee-Tech-/543088"
+  },
+  {
+   "detail": "NCAA Mercyhurst 89, Coppin State 87",
+   "detected_at": "2026-12-07 21:15:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Mercyhurst-at-Coppin-State/539350"
+  },
+  {
+   "detail": "NCAA Lamar 90, East Texas AM 74",
+   "detected_at": "2026-12-07 21:15:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/East-Texas-AM-at-Lamar/540205"
+  },
+  {
+   "detail": "NCAA VCU 93, North Carolina Central 63",
+   "detected_at": "2026-12-07 21:14:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/North-Carolina-Central-at-VCU/539776"
+  },
+  {
+   "detail": "NCAA Fordham 89, Fairleigh Dickinson 88",
+   "detected_at": "2026-12-07 21:14:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Fairleigh-Dickinson-at-Fordham/532366"
+  },
+  {
+   "detail": "NCAA Seton Hall 70, NJIT 33",
+   "detected_at": "2026-12-07 21:14:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/NJIT-at-Seton-Hall/540206"
+  },
+  {
+   "detail": "Hungarian NBIA Sopron KC 99, Phoenix MT Fot 73",
+   "detected_at": "2026-12-07 21:10:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Phoenix-MT-Fot-at-Sopron-KC/535427"
+  },
+  {
+   "detail": "Hungarian NBIA ~ MOVED Ethan Wright → Phoenix MT Fot (from SZTE Szedeak)",
+   "detected_at": "2026-12-07 21:10:20",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Bosnian BiH Liga HKK Zrinjski 94, Drina Princip 79",
+   "detected_at": "2026-12-07 21:10:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-07/Drina-Princip-at-HKK-Zrinjski/540971"
+  },
+  {
+   "detail": "Bosnian BiH Liga + Eman Sertovic → Drina Princip",
+   "detected_at": "2026-12-07 21:09:57",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Bosnian BiH Liga + Julian Vaughns → HKK Zrinjski",
+   "detected_at": "2026-12-07 21:09:57",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "NCAA Ole Miss 93, William Mary 72",
    "detected_at": "2026-12-07 20:15:41",
    "source": "SCORES",
@@ -113,13 +204,6 @@
    "url": "https://www.ncaa.com/game/6652941"
   },
   {
-   "detail": "NCAA Mercyhurst 89, Coppin State 87",
-   "detected_at": "2026-12-07 19:00:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649065"
-  },
-  {
    "detail": "NCAA McNeese State 70, Incarnate Word 64",
    "detected_at": "2026-12-07 18:46:14",
    "source": "SCORES",
@@ -153,34 +237,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Mason_Plumlee"
-  },
-  {
-   "detail": "NCAA Lamar 90, East Texas AM 74",
-   "detected_at": "2026-12-07 18:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654742"
-  },
-  {
-   "detail": "NCAA Fordham 89, Fairleigh Dickinson 88",
-   "detected_at": "2026-12-07 18:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655402"
-  },
-  {
-   "detail": "NCAA Seton Hall 70, NJIT 33",
-   "detected_at": "2026-12-07 18:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655494"
-  },
-  {
-   "detail": "NCAA VCU 93, North Carolina Central 63",
-   "detected_at": "2026-12-07 18:15:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654485"
   },
   {
    "detail": "Adriatic League 2 KK Sutjeska 85, MZT Skopje Aerodrom 75",
@@ -10365,62 +10421,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-05-05/Georgio-Tesi-Group-Pistoia-at-Crifo-Wines-Ruvo-di-Puglia/522944"
-  },
-  {
-   "detail": "Macedonian Superleague KK Madzari 84, TFT Skopje 82",
-   "detected_at": "2026-12-03 09:01:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-04/KK-Madzari-at-TFT-Skopje/523063"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Sella Cento 81, Roseto Sharks 71",
-   "detected_at": "2026-12-03 09:01:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-03/Roseto-Sharks-at-Sella-Cento/522941"
-  },
-  {
-   "detail": "Spanish Segunda FEB Biele ISB 103, Lobe Huesca La Magia 75",
-   "detected_at": "2026-12-03 09:01:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-03/Lobe-Huesca-La-Magia-at-Biele-ISB/522728"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Crifo Wines Ruvo di Puglia 100, Georgio Tesi Group Pistoia 85",
-   "detected_at": "2026-12-03 09:01:21",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-03/Georgio-Tesi-Group-Pistoia-at-Crifo-Wines-Ruvo-di-Puglia/522942"
-  },
-  {
-   "detail": "Spanish Segunda FEB Amics Castello 83, Coto Cordoba CB 59",
-   "detected_at": "2026-12-03 09:01:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-03/Coto-Cordoba-CB-at-Amics-Castello/522724"
-  },
-  {
-   "detail": "Spanish Segunda FEB Buenos Arenas Albacete Basket 80, Clinica Ponferrada SDP 75",
-   "detected_at": "2026-12-03 09:01:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-03/Clinica-Ponferrada-SDP-at-Buenos-Arenas-Albacete-Basket/522726"
-  },
-  {
-   "detail": "Spanish Segunda FEB Caja 87 81, CB Zaragoza 75",
-   "detected_at": "2026-12-03 09:01:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-03/CB-Zaragoza-at-Caja-87/522727"
-  },
-  {
-   "detail": "Ukrainian Superleague Rivne Oshvsm 82, BC Kharkiv 74",
-   "detected_at": "2026-12-03 09:01:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-02/Rivne-Oshvsm-at-BC-Kharkiv/523014"
   }
  ],
  "feeds": {
@@ -10445,12 +10445,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12306,
-   "last": "2026-12-07 07:19:22"
+   "count": 12309,
+   "last": "2026-12-07 21:10:20"
   },
   "SCORES": {
-   "count": 21085,
-   "last": "2026-12-07 20:15:41"
+   "count": 21090,
+   "last": "2026-12-07 21:39:15"
   },
   "SHEETS": {
    "count": 5372,
@@ -10469,6 +10469,6 @@
    "last": "2026-12-07 07:21:28"
   }
  },
- "generated_at": "2026-12-07T20:56:06",
- "total": 59947
+ "generated_at": "2026-12-07T21:47:38",
+ "total": 59955
 }
