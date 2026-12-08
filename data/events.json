@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Ole Miss 93, William Mary 72",
+   "detected_at": "2026-12-07 20:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653397"
+  },
+  {
+   "detail": "NCAA Montana State 121, West Coast Baptist College 49",
+   "detected_at": "2026-12-07 20:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655817"
+  },
+  {
+   "detail": "G League Oklahoma City Blue 104, Texas Legends 93",
+   "detected_at": "2026-12-07 20:09:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Southeastern Louisiana 84, Houston Christian 77",
    "detected_at": "2026-12-07 19:58:12",
    "source": "SCORES",
@@ -10400,27 +10421,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-05-02/Rivne-Oshvsm-at-BC-Kharkiv/523014"
-  },
-  {
-   "detail": "Spanish Segunda FEB Spanish Basketball Academy 82, Reina Proteinas Clavijo 53",
-   "detected_at": "2026-12-03 09:01:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-02/Reina-Proteinas-Clavijo-at-Spanish-Basketball-Academy/522723"
-  },
-  {
-   "detail": "Spanish Segunda FEB Ciudad Molina Basket 93, Jaen Paraiso Interior CB 82",
-   "detected_at": "2026-12-03 09:01:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-02/Jaen-Paraiso-Interior-CB-at-Ciudad-Molina-Basket/522725"
-  },
-  {
-   "detail": "Spanish Segunda FEB UEMC Real Valladolid Baloncesto 87, Club Esportiu Basquet Lliria 76",
-   "detected_at": "2026-12-03 09:00:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-05-02/Club-Esportiu-Basquet-Lliria-at-UEMC-Real-Valladolid-Baloncesto/522720"
   }
  ],
  "feeds": {
@@ -10449,8 +10449,8 @@
    "last": "2026-12-07 07:19:22"
   },
   "SCORES": {
-   "count": 21082,
-   "last": "2026-12-07 19:58:12"
+   "count": 21085,
+   "last": "2026-12-07 20:15:41"
   },
   "SHEETS": {
    "count": 5372,
@@ -10469,6 +10469,6 @@
    "last": "2026-12-07 07:21:28"
   }
  },
- "generated_at": "2026-12-07T20:07:25",
- "total": 59944
+ "generated_at": "2026-12-07T20:29:11",
+ "total": 59947
 }
