@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Chinese CBA Shandong 101, Zhejiang Guangsha 94",
+   "detected_at": "2026-12-08 11:50:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-08/Zhejiang-Guangsha-at-Shandong/545197"
+  },
+  {
+   "detail": "MarJon Beauchamp  ~ 117599: team -> Bayern Munich",
+   "detected_at": "2026-12-08 11:42:15",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "FC Bayern Munich"
+  },
+  {
    "detail": "MarJon Beauchamp  ~ team: Bayern Munich -> FC Bayern Munich",
    "detected_at": "2026-12-08 11:41:19",
    "source": "WIKI",
@@ -10389,20 +10403,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-07-28/Sporting-Al-Riyadi-Beirut-at-Sagesse-Al-Hekmeh-Beirut/526596"
-  },
-  {
-   "detail": "Lebanese Division A Sporting Al Riyadi Beirut 87, Sagesse Al Hekmeh Beirut 85",
-   "detected_at": "2026-12-03 09:10:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-07-26/Sagesse-Al-Hekmeh-Beirut-at-Sporting-Al-Riyadi-Beirut/526595"
-  },
-  {
-   "detail": "Lebanese Division A Sagesse Al Hekmeh Beirut 101, Sporting Al Riyadi Beirut 96",
-   "detected_at": "2026-12-03 09:09:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-07-24/Sporting-Al-Riyadi-Beirut-at-Sagesse-Al-Hekmeh-Beirut/526594"
   }
  ],
  "feeds": {
@@ -10431,8 +10431,8 @@
    "last": "2026-12-07 23:23:07"
   },
   "SCORES": {
-   "count": 21137,
-   "last": "2026-12-08 11:32:24"
+   "count": 21138,
+   "last": "2026-12-08 11:50:34"
   },
   "SHEETS": {
    "count": 5372,
@@ -10447,10 +10447,10 @@
    "last": "2026-12-08 11:41:19"
   },
   "WIKIWATCH": {
-   "count": 745,
-   "last": "2026-12-07 07:21:28"
+   "count": 746,
+   "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T11:41:24",
- "total": 60067
+ "generated_at": "2026-12-08T11:52:01",
+ "total": 60069
 }
