@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA Charleston Southern 112, Warren Wilson 76",
+   "detected_at": "2026-12-07 18:43:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Warren-Wilson-at-Charleston-Southern/532536"
+  },
+  {
+   "detail": "NCAA Western Carolina 87, Southern Virginia 45",
+   "detected_at": "2026-12-07 18:42:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Southern-Virginia-at-Western-Carolina/543086"
+  },
+  {
+   "detail": "NCAA Army West Point 88, York 36",
+   "detected_at": "2026-12-07 18:42:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/York-at-Army-West-Point/533644"
+  },
+  {
+   "detail": "Mason Plumlee  ~ league: NBA -> -",
+   "detected_at": "2026-12-07 18:40:30",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Mason_Plumlee"
+  },
+  {
    "detail": "NCAA Lamar 90, East Texas AM 74",
    "detected_at": "2026-12-07 18:15:42",
    "source": "SCORES",
@@ -20,13 +48,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6655494"
-  },
-  {
-   "detail": "NCAA Charleston Southern 112, Warren Wilson 76",
-   "detected_at": "2026-12-07 18:15:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651342"
   },
   {
    "detail": "NCAA VCU 93, North Carolina Central 63",
@@ -10400,27 +10421,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-04-29/Urania-Milano-at-Akern-Libertas-Livorno/522940"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Ferraroni Juvi Cremona 59, Reale Mutua Torino 56",
-   "detected_at": "2026-12-03 09:00:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-04-29/Reale-Mutua-Torino-at-Ferraroni-Juvi-Cremona/522939"
-  },
-  {
-   "detail": "Macedonian Superleague KK Kumanovo 98, KK Feniks 2010 92",
-   "detected_at": "2026-12-03 09:00:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-04-29/KK-Kumanovo-at-KK-Feniks-2010/522757"
-  },
-  {
-   "detail": "Ukrainian Superleague Rivne Oshvsm 92, BC Kharkiv 87",
-   "detected_at": "2026-12-03 09:00:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-04-29/BC-Kharkiv-at-Rivne-Oshvsm/522787"
   }
  ],
  "feeds": {
@@ -10449,8 +10449,8 @@
    "last": "2026-12-07 07:19:22"
   },
   "SCORES": {
-   "count": 21070,
-   "last": "2026-12-07 18:15:42"
+   "count": 21072,
+   "last": "2026-12-07 18:43:15"
   },
   "SHEETS": {
    "count": 5372,
@@ -10461,14 +10461,14 @@
    "last": "2026-12-07 14:53:18"
   },
   "WIKI": {
-   "count": 10919,
-   "last": "2026-12-07 17:27:42"
+   "count": 10920,
+   "last": "2026-12-07 18:40:30"
   },
   "WIKIWATCH": {
    "count": 745,
    "last": "2026-12-07 07:21:28"
   }
  },
- "generated_at": "2026-12-07T18:26:45",
- "total": 59929
+ "generated_at": "2026-12-07T18:43:37",
+ "total": 59932
 }
