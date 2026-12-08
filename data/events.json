@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Virginia Military 90, Christendom 41",
+   "detected_at": "2026-12-07 17:15:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654097"
+  },
+  {
    "detail": "Grant Williams (basketball)  ~ position: Power Forward/Small Forward -> Power forward",
    "detected_at": "2026-12-07 17:03:35",
    "source": "WIKI",
@@ -10414,13 +10421,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-04-25/Biele-ISB-at-Lobe-Huesca-La-Magia/522715"
-  },
-  {
-   "detail": "Spanish Segunda FEB Coto Cordoba CB 105, Amics Castello 75",
-   "detected_at": "2026-12-03 08:58:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-04-25/Amics-Castello-at-Coto-Cordoba-CB/522712"
   }
  ],
  "feeds": {
@@ -10449,8 +10449,8 @@
    "last": "2026-12-07 07:19:22"
   },
   "SCORES": {
-   "count": 21044,
-   "last": "2026-12-07 15:52:43"
+   "count": 21045,
+   "last": "2026-12-07 17:15:26"
   },
   "SHEETS": {
    "count": 5372,
@@ -10469,6 +10469,6 @@
    "last": "2026-12-07 07:21:28"
   }
  },
- "generated_at": "2026-12-07T17:14:30",
- "total": 59901
+ "generated_at": "2026-12-07T17:16:26",
+ "total": 59902
 }
