@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "detail": "2026-12-08  Washington Wizards signed forward John Ukomadu to a Two-Way Contract.",
+   "detected_at": "2026-12-08 09:10:15",
+   "source": "TRANSACTIONS",
+   "type": "Signing"
+  },
+  {
    "detail": "Qatari QBL Al Rayyan 115, Qatar Club 97",
    "detected_at": "2026-12-08 08:50:45",
    "source": "SCORES",
@@ -10397,13 +10403,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-06-07/Antonine-at-Antranik-Beirut/524066"
-  },
-  {
-   "detail": "Lebanese Division A Sagesse Al Hekmeh Beirut 118, Homenetmen Beirut 98",
-   "detected_at": "2026-12-03 09:08:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-06-06/Homenetmen-Beirut-at-Sagesse-Al-Hekmeh-Beirut/524065"
   }
  ],
  "feeds": {
@@ -10440,8 +10439,8 @@
    "last": "2026-12-04 13:22:25"
   },
   "TRANSACTIONS": {
-   "count": 724,
-   "last": "2026-12-07 14:53:18"
+   "count": 725,
+   "last": "2026-12-08 09:10:15"
   },
   "WIKI": {
    "count": 10936,
@@ -10452,6 +10451,6 @@
    "last": "2026-12-07 07:21:28"
   }
  },
- "generated_at": "2026-12-08T09:08:10",
- "total": 60043
+ "generated_at": "2026-12-08T09:10:27",
+ "total": 60044
 }
