@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "detail": "2026-12-08  Washington Wizards waived guard Reece Beekman.",
+   "detected_at": "2026-12-08 14:21:27",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
    "detail": "Eurocup Lenovo Tenerife 90, London Lions 69",
    "detected_at": "2026-12-08 14:13:22",
    "source": "SCORES",
@@ -10396,13 +10402,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-08-24/Fuerza-Regia-at-Lobos-Plateados/526535"
-  },
-  {
-   "detail": "Mexican LNBP Freseros Irapuato 77, Gambusinos 73",
-   "detected_at": "2026-12-03 09:10:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-08-24/Freseros-Irapuato-at-Gambusinos/526534"
   }
  ],
  "feeds": {
@@ -10439,8 +10438,8 @@
    "last": "2026-12-04 13:22:25"
   },
   "TRANSACTIONS": {
-   "count": 725,
-   "last": "2026-12-08 09:10:15"
+   "count": 726,
+   "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
    "count": 10954,
@@ -10451,6 +10450,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T14:17:53",
- "total": 60078
+ "generated_at": "2026-12-08T14:23:33",
+ "total": 60079
 }
