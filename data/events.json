@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Purdue 65, Wisconsin 62",
+   "detected_at": "2026-12-08 21:16:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655099"
+  },
+  {
+   "detail": "NCAA USC 66, San Diego 59",
+   "detected_at": "2026-12-08 21:16:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652580"
+  },
+  {
+   "detail": "NCAA San Jose State 80, Long Beach State 71",
+   "detected_at": "2026-12-08 21:16:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653425"
+  },
+  {
    "detail": "NCAA Arizona State 88, Mercer 63",
    "detected_at": "2026-12-08 21:01:20",
    "source": "SCORES",
@@ -10398,24 +10419,6 @@
    "detected_at": "2026-12-04 07:18:58",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-03  Assigned: Koa Peat (Suns)",
-   "detected_at": "2026-12-04 07:18:58",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-03  Assigned: Rasheer Fleming (Suns)",
-   "detected_at": "2026-12-04 07:18:58",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-03  Assigned: Aj Johnson (Squadron)",
-   "detected_at": "2026-12-04 07:18:58",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10444,8 +10447,8 @@
    "last": "2026-12-08 18:26:30"
   },
   "SCORES": {
-   "count": 21216,
-   "last": "2026-12-08 21:01:20"
+   "count": 21219,
+   "last": "2026-12-08 21:16:03"
   },
   "SHEETS": {
    "count": 5372,
@@ -10464,6 +10467,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T21:15:32",
- "total": 60165
+ "generated_at": "2026-12-08T21:18:30",
+ "total": 60168
 }
