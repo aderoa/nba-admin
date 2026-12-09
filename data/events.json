@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Johnny Furphy  ~ CAREER  + 2025–2026 →Indiana Mad Ants / Noblesville Boom",
+   "detected_at": "2026-12-09 10:19:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Johnny_Furphy"
+  },
+  {
+   "detail": "NCAA UMass Lowell 63, Sacred Heart 62",
+   "detected_at": "2026-12-09 10:15:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654875"
+  },
+  {
    "detail": "G League Sioux Falls Skyforce 139, Wisconsin Herd 110",
    "detected_at": "2026-12-09 09:47:17",
    "source": "SCORES",
@@ -10389,20 +10403,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Alex_Antetokounmpo"
-  },
-  {
-   "detail": "G League Rio Grande Valley Vipers 120, Laketown Squadron 114",
-   "detected_at": "2026-12-04 07:38:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "G League Maine Celtics 114, Capital City Go-Go 102",
-   "detected_at": "2026-12-04 07:38:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10431,8 +10431,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21256,
-   "last": "2026-12-09 09:47:17"
+   "count": 21257,
+   "last": "2026-12-09 10:15:23"
   },
   "SHEETS": {
    "count": 5372,
@@ -10443,14 +10443,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 10997,
-   "last": "2026-12-09 08:47:44"
+   "count": 10998,
+   "last": "2026-12-09 10:19:26"
   },
   "WIKIWATCH": {
    "count": 746,
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T10:10:22",
- "total": 60285
+ "generated_at": "2026-12-09T10:19:29",
+ "total": 60287
 }
