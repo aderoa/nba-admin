@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Adriatic League 2 KK Sloboda Uzice 100, KK Hercegovac Gajdobra 95",
+   "detected_at": "2026-12-09 11:28:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://druga.aba-liga.com/match-live/20/26/2"
+  },
+  {
+   "detail": "Eurocup JL Bourg en Bresse 77, Tofas SC 72",
+   "detected_at": "2026-12-09 11:28:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/JL-Bourg-en-Bresse-at-Tofas-SC/527288"
+  },
+  {
    "detail": "Eurocup Rostock Seawolves 93, Rigas Zelli 81",
    "detected_at": "2026-12-09 11:12:36",
    "source": "SCORES",
@@ -10389,20 +10403,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "Joe Thomasson  ~ number: - -> 32",
-   "detected_at": "2026-12-04 10:08:09",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Joe_Thomasson"
-  },
-  {
-   "detail": "Fatts Russell  ~ team: Free Agent -> Maxima Roma",
-   "detected_at": "2026-12-04 10:08:09",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Fatts_Russell"
   }
  ],
  "feeds": {
@@ -10431,8 +10431,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21265,
-   "last": "2026-12-09 11:12:36"
+   "count": 21267,
+   "last": "2026-12-09 11:28:30"
   },
   "SHEETS": {
    "count": 5372,
@@ -10451,6 +10451,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T11:27:33",
- "total": 60297
+ "generated_at": "2026-12-09T11:28:53",
+ "total": 60299
 }
