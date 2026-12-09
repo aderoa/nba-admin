@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Eurocup Umana Venezia 100, U Banca Transilvania Cluj Napoca 74",
+   "detected_at": "2026-12-09 12:57:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/U-Banca-Transilvania-Cluj-Napoca-at-Umana-Venezia/527284"
+  },
+  {
    "detail": "Eurocup Ratiopharm Ulm 91, BAXI Manresa 73",
    "detected_at": "2026-12-09 12:27:40",
    "source": "SCORES",
@@ -10396,13 +10403,6 @@
    "detected_at": "2026-12-04 13:19:44",
    "source": "SHEETS",
    "type": "CHANGED"
-  },
-  {
-   "detail": "Derrick Alston Jr.  ~ position: Power forward -> Power forward / small forward",
-   "detected_at": "2026-12-04 12:04:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Derrick_Alston_Jr."
   }
  ],
  "feeds": {
@@ -10431,8 +10431,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21269,
-   "last": "2026-12-09 12:27:40"
+   "count": 21270,
+   "last": "2026-12-09 12:57:37"
   },
   "SHEETS": {
    "count": 5372,
@@ -10451,6 +10451,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T12:49:22",
- "total": 60301
+ "generated_at": "2026-12-09T12:58:50",
+ "total": 60302
 }
