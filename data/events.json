@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Arizona State 88, Mercer 63",
+   "detected_at": "2026-12-08 21:01:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653737"
+  },
+  {
    "detail": "NCAA Texas State 57, Texas RGV 51",
    "detected_at": "2026-12-08 20:45:38",
    "source": "SCORES",
@@ -10409,12 +10416,6 @@
    "detected_at": "2026-12-04 07:18:58",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-03  Waived: Myron Amey (Gold)",
-   "detected_at": "2026-12-04 07:18:58",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
   }
  ],
  "feeds": {
@@ -10443,8 +10444,8 @@
    "last": "2026-12-08 18:26:30"
   },
   "SCORES": {
-   "count": 21215,
-   "last": "2026-12-08 20:45:38"
+   "count": 21216,
+   "last": "2026-12-08 21:01:20"
   },
   "SHEETS": {
    "count": 5372,
@@ -10463,6 +10464,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T20:58:13",
- "total": 60164
+ "generated_at": "2026-12-08T21:15:32",
+ "total": 60165
 }
