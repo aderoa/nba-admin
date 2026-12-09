@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Western Illinois 96, St Ambrose 61",
+   "detected_at": "2026-12-08 18:27:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-08/St-Ambrose-at-Western-Illinois/544484"
+  },
+  {
    "detail": "French LNB Pro B Saint Chamond Pro B 82, Levallois Sport Club 66",
    "detected_at": "2026-12-08 18:26:36",
    "source": "SCORES",
@@ -10398,13 +10405,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Grambling-State-at-Howard/544364"
-  },
-  {
-   "detail": "NCAA Southern Illinois 84, Washington State 69",
-   "detected_at": "2026-12-03 19:41:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Washington-State-at-Southern-Illinois/540174"
   }
  ],
  "feeds": {
@@ -10433,8 +10433,8 @@
    "last": "2026-12-08 18:26:30"
   },
   "SCORES": {
-   "count": 21183,
-   "last": "2026-12-08 18:26:36"
+   "count": 21184,
+   "last": "2026-12-08 18:27:36"
   },
   "SHEETS": {
    "count": 5372,
@@ -10453,6 +10453,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T18:27:03",
- "total": 60132
+ "generated_at": "2026-12-08T18:28:43",
+ "total": 60133
 }
