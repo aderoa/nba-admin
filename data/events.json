@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA East Tennessee State 88, Presbyterian 82",
+   "detected_at": "2026-12-08 18:30:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651258"
+  },
+  {
    "detail": "NCAA Western Illinois 96, St Ambrose 61",
    "detected_at": "2026-12-08 18:27:36",
    "source": "SCORES",
@@ -10398,13 +10405,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Missouri-State-at-Arkansas-State/544399"
-  },
-  {
-   "detail": "NCAA Howard 81, Grambling State 71",
-   "detected_at": "2026-12-03 19:41:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Grambling-State-at-Howard/544364"
   }
  ],
  "feeds": {
@@ -10433,8 +10433,8 @@
    "last": "2026-12-08 18:26:30"
   },
   "SCORES": {
-   "count": 21184,
-   "last": "2026-12-08 18:27:36"
+   "count": 21185,
+   "last": "2026-12-08 18:30:23"
   },
   "SHEETS": {
    "count": 5372,
@@ -10453,6 +10453,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T18:28:43",
- "total": 60133
+ "generated_at": "2026-12-08T18:30:24",
+ "total": 60134
 }
