@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "G League Sioux Falls Skyforce 132, Iowa Wolves 119",
+   "detected_at": "2026-12-08 19:44:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Salt Lake City Stars 121, Santa Cruz Warriors 102",
+   "detected_at": "2026-12-08 19:44:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Delaware State 74, Binghamton 57",
    "detected_at": "2026-12-08 19:34:27",
    "source": "SCORES",
@@ -216,13 +230,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6655325"
-  },
-  {
-   "detail": "G League Sioux Falls Skyforce 132, Iowa Wolves 119",
-   "detected_at": "2026-12-08 19:14:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "G League Grand Rapids Gold 108, Wisconsin Herd 105",
@@ -10398,13 +10405,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Idaho-State-at-Southern-Utah/534519"
-  },
-  {
-   "detail": "Uruguayan LUB ATENAS 99, BIGUA 83",
-   "detected_at": "2026-12-03 22:24:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919780/summary"
   }
  ],
  "feeds": {
@@ -10433,8 +10433,8 @@
    "last": "2026-12-08 18:26:30"
   },
   "SCORES": {
-   "count": 21202,
-   "last": "2026-12-08 19:34:27"
+   "count": 21203,
+   "last": "2026-12-08 19:44:24"
   },
   "SHEETS": {
    "count": 5372,
@@ -10453,6 +10453,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T19:36:37",
- "total": 60151
+ "generated_at": "2026-12-08T19:57:29",
+ "total": 60152
 }
