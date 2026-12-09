@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Eurocup Rostock Seawolves 93, Rigas Zelli 81",
+   "detected_at": "2026-12-09 11:12:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Rostock-Seawolves-at-Rigas-Zelli/527280"
+  },
+  {
+   "detail": "Eurocup 7Bet Lietkabelis Panevezys 95, Maxima Roma 86",
+   "detected_at": "2026-12-09 11:12:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Maxima-Roma-at-7Bet-Lietkabelis-Panevezys/527290"
+  },
+  {
    "detail": "European North Basketball League BC Spartak Pleven 81, CSO VOLUNTARI 74",
    "detected_at": "2026-12-09 10:49:34",
    "source": "SCORES",
@@ -10389,20 +10403,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Fatts_Russell"
-  },
-  {
-   "detail": "Fatts Russell  ~ league: - -> LBA EuroCup",
-   "detected_at": "2026-12-04 10:08:09",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Fatts_Russell"
-  },
-  {
-   "detail": "Fatts Russell  ~ number: - -> 1",
-   "detected_at": "2026-12-04 10:08:09",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Fatts_Russell"
   }
  ],
  "feeds": {
@@ -10431,8 +10431,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21263,
-   "last": "2026-12-09 10:49:34"
+   "count": 21265,
+   "last": "2026-12-09 11:12:36"
   },
   "SHEETS": {
    "count": 5372,
@@ -10451,6 +10451,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T11:11:23",
- "total": 60295
+ "generated_at": "2026-12-09T11:13:24",
+ "total": 60297
 }
