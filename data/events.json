@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Eurocup Siblo San Pablo Burgos 100, Aris Midea Thessaloniki 73",
+   "detected_at": "2026-12-09 13:42:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Aris-Midea-Thessaloniki-at-Siblo-San-Pablo-Burgos/527278"
+  },
+  {
    "detail": "Eurocup Maxima Roma 97, Turk Telekom 75",
    "detected_at": "2026-12-09 13:27:27",
    "source": "SCORES",
@@ -10404,12 +10411,6 @@
    "detected_at": "2026-12-04 13:22:25",
    "source": "SHEETS",
    "type": "REMOVED"
-  },
-  {
-   "detail": "PHX  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 237213074.5 -> 233746979.5, col4: 198703527.1 -> 193455031.1, col9: 779647099.4 -> 770932508.4",
-   "detected_at": "2026-12-04 13:22:25",
-   "source": "SHEETS",
-   "type": "CHANGED"
   }
  ],
  "feeds": {
@@ -10438,8 +10439,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21276,
-   "last": "2026-12-09 13:27:27"
+   "count": 21277,
+   "last": "2026-12-09 13:42:26"
   },
   "SHEETS": {
    "count": 5372,
@@ -10458,6 +10459,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T13:35:23",
- "total": 60309
+ "generated_at": "2026-12-09T13:44:19",
+ "total": 60310
 }
