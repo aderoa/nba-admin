@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Washington 87, Southern Utah 63",
+   "detected_at": "2026-12-08 22:15:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655914"
+  },
+  {
    "detail": "G League Rip City Remix 121, Coachella Valley Lakers 114",
    "detected_at": "2026-12-08 22:06:04",
    "source": "SCORES",
@@ -10413,13 +10420,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Dragan_Api%C4%87"
-  },
-  {
-   "detail": "Yam Madar  ~ league: Israeli Premier League EuroLeague -> Ligat HaAl EuroLeague",
-   "detected_at": "2026-12-04 07:26:36",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Yam_Madar"
   }
  ],
  "feeds": {
@@ -10448,8 +10448,8 @@
    "last": "2026-12-08 18:26:30"
   },
   "SCORES": {
-   "count": 21221,
-   "last": "2026-12-08 22:06:04"
+   "count": 21222,
+   "last": "2026-12-08 22:15:27"
   },
   "SHEETS": {
    "count": 5372,
@@ -10468,6 +10468,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T22:13:43",
- "total": 60170
+ "generated_at": "2026-12-08T22:22:19",
+ "total": 60171
 }
