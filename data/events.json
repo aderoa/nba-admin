@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "European North Basketball League SYNTAINICS MBC 89, BC Hipocredit 67",
+   "detected_at": "2026-12-09 15:42:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/ENBL/en/match/2910527/summary"
+  },
+  {
+   "detail": "European North Basketball League BK Liepaja 93, BC CIU 90",
+   "detected_at": "2026-12-09 15:42:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/ENBL/en/match/2910530/summary"
+  },
+  {
    "detail": "Duane Washington Jr.  ~ team: Bayern Munich -> FC Bayern Munich",
    "detected_at": "2026-12-09 15:39:25",
    "source": "WIKI",
@@ -10404,20 +10418,6 @@
    "source": "FEEDS",
    "type": "RETURN",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Dubai-at-Zalgiris/526921"
-  },
-  {
-   "detail": "Euroleague ~ RETURN Marek Blazevic → Zalgiris (from Lithuania)",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "RETURN",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Dubai-at-Zalgiris/526921"
-  },
-  {
-   "detail": "Euroleague ~ RETURN Kostas Papanikolaou → Olympiacos (from Greece)",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "RETURN",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/ASVEL-Basket-at-Olympiacos/526922"
   }
  ],
  "feeds": {
@@ -10446,8 +10446,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21280,
-   "last": "2026-12-09 15:15:34"
+   "count": 21282,
+   "last": "2026-12-09 15:42:14"
   },
   "SHEETS": {
    "count": 5372,
@@ -10466,6 +10466,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T15:40:40",
- "total": 60321
+ "generated_at": "2026-12-09T15:42:21",
+ "total": 60323
 }
