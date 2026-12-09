@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Andreas Obst  ~ 41616: team -> Bayern Munich",
+   "detected_at": "2026-12-09 15:16:05",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "FC Bayern Munich"
+  },
+  {
    "detail": "French LNB Espoirs Espoirs Dijon 93, Espoirs Roanne 73",
    "detected_at": "2026-12-09 15:15:34",
    "source": "SCORES",
@@ -10411,13 +10418,6 @@
    "source": "FEEDS",
    "type": "SIGNED",
    "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2881986/boxscore"
-  },
-  {
-   "detail": "Qatari QBL ~ RETURN Babacar Dieng → Al Rayyan (from Qatar)",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "RETURN",
-   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2881986/boxscore"
   }
  ],
  "feeds": {
@@ -10462,10 +10462,10 @@
    "last": "2026-12-09 15:15:26"
   },
   "WIKIWATCH": {
-   "count": 746,
-   "last": "2026-12-08 11:42:15"
+   "count": 747,
+   "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T15:15:57",
- "total": 60318
+ "generated_at": "2026-12-09T15:17:42",
+ "total": 60319
 }
