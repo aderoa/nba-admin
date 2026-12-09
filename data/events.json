@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Duane Washington Jr.  ~ team: Bayern Munich -> FC Bayern Munich",
+   "detected_at": "2026-12-09 15:39:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Duane_Washington_Jr."
+  },
+  {
+   "detail": "Duane Washington Jr.  ~ CAREER  + 2026–present FC Bayern Munich",
+   "detected_at": "2026-12-09 15:39:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Duane_Washington_Jr."
+  },
+  {
    "detail": "Andreas Obst  ~ 41616: team -> Bayern Munich",
    "detected_at": "2026-12-09 15:16:05",
    "source": "WIKIWATCH",
@@ -10404,20 +10418,6 @@
    "source": "FEEDS",
    "type": "RETURN",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/ASVEL-Basket-at-Olympiacos/526922"
-  },
-  {
-   "detail": "Euroleague ~ RETURN Omer Netzipoglou → Olympiacos (from Greece)",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "RETURN",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/ASVEL-Basket-at-Olympiacos/526922"
-  },
-  {
-   "detail": "Qatari QBL + Ababacar Gueye → Al Khor",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "SIGNED",
-   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2881986/boxscore"
   }
  ],
  "feeds": {
@@ -10458,14 +10458,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11006,
-   "last": "2026-12-09 15:15:26"
+   "count": 11008,
+   "last": "2026-12-09 15:39:25"
   },
   "WIKIWATCH": {
    "count": 747,
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T15:30:23",
- "total": 60319
+ "generated_at": "2026-12-09T15:39:28",
+ "total": 60321
 }
