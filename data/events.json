@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "French LNB Espoirs Espoirs Dijon 93, Espoirs Roanne 73",
+   "detected_at": "2026-12-09 15:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Espoirs-Roanne-at-Espoirs-Dijon/537645"
+  },
+  {
+   "detail": "Ziaire Williams  ~ position: Small forward / Shooting guard -> Power forward / small forward",
+   "detected_at": "2026-12-09 15:15:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Ziaire_Williams"
+  },
+  {
+   "detail": "Kevon Looney  ~ position: Center -> Power forward",
+   "detected_at": "2026-12-09 15:15:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Kevon_Looney"
+  },
+  {
+   "detail": "Andreas Obst  ~ team: Bayern Munich -> FC Bayern Munich",
+   "detected_at": "2026-12-09 15:15:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Andreas_Obst"
+  },
+  {
+   "detail": "Andreas Obst  ~ CAREER  + 2021–present FC Bayern Munich",
+   "detected_at": "2026-12-09 15:15:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Andreas_Obst"
+  },
+  {
+   "detail": "NCAA Sam Houston State 77, Denver 64",
+   "detected_at": "2026-12-09 15:15:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655770"
+  },
+  {
    "detail": "Ziaire Williams  ~ position: Power forward / Small forward -> Small forward / Shooting guard",
    "detected_at": "2026-12-09 14:28:25",
    "source": "WIKI",
@@ -10376,43 +10418,6 @@
    "source": "FEEDS",
    "type": "RETURN",
    "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2881986/boxscore"
-  },
-  {
-   "detail": "Qatari QBL ~ RETURN Abdulla Mousa → Al Rayyan (from Qatar)",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "RETURN",
-   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2881986/boxscore"
-  },
-  {
-   "detail": "NOL  + ADDED  Green, Jalen",
-   "detected_at": "2026-12-04 13:22:25",
-   "source": "SHEETS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "NOL  - REMOVED Murray, Dejounte",
-   "detected_at": "2026-12-04 13:22:25",
-   "source": "SHEETS",
-   "type": "REMOVED"
-  },
-  {
-   "detail": "NOL  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 212466870.9 -> 215932965.9, col4: 180027152.7 -> 185275648.7, col9: 524221226.6 -> 532935817.6",
-   "detected_at": "2026-12-04 13:22:25",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "NOL  CHANGED Players Under Contract  -  col3: 196221049 -> 199687144, col4: 180027152.7 -> 185275648.7",
-   "detected_at": "2026-12-04 13:22:25",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "NOL  CHANGED Full Season Contracts  -  col3: 196221049 -> 199687144, col4: 180027152.7 -> 185275648.7",
-   "detected_at": "2026-12-04 13:22:25",
-   "source": "SHEETS",
-   "type": "CHANGED"
   }
  ],
  "feeds": {
@@ -10441,8 +10446,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21278,
-   "last": "2026-12-09 14:16:48"
+   "count": 21280,
+   "last": "2026-12-09 15:15:34"
   },
   "SHEETS": {
    "count": 5372,
@@ -10453,14 +10458,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11002,
-   "last": "2026-12-09 14:28:25"
+   "count": 11006,
+   "last": "2026-12-09 15:15:26"
   },
   "WIKIWATCH": {
    "count": 746,
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T15:06:23",
- "total": 60312
+ "generated_at": "2026-12-09T15:15:57",
+ "total": 60318
 }
