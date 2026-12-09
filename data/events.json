@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League College Park Skyhawks 111, Capital City Go-Go 109",
+   "detected_at": "2026-12-09 14:16:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Eurocup Siblo San Pablo Burgos 100, Aris Midea Thessaloniki 73",
    "detected_at": "2026-12-09 13:42:26",
    "source": "SCORES",
@@ -10405,12 +10412,6 @@
    "detected_at": "2026-12-04 13:22:25",
    "source": "SHEETS",
    "type": "ADDED"
-  },
-  {
-   "detail": "PHX  - REMOVED Green, Jalen",
-   "detected_at": "2026-12-04 13:22:25",
-   "source": "SHEETS",
-   "type": "REMOVED"
   }
  ],
  "feeds": {
@@ -10439,8 +10440,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21277,
-   "last": "2026-12-09 13:42:26"
+   "count": 21278,
+   "last": "2026-12-09 14:16:48"
   },
   "SHEETS": {
    "count": 5372,
@@ -10459,6 +10460,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T14:15:26",
- "total": 60310
+ "generated_at": "2026-12-09T14:17:25",
+ "total": 60311
 }
