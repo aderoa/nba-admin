@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA Green Bay 70, Bradley 60",
+   "detected_at": "2026-12-08 19:01:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652809"
+  },
+  {
+   "detail": "G League Westchester Knicks 125, Capital City Go-Go 104",
+   "detected_at": "2026-12-08 18:50:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Raptors 905 134, Delaware Blue Coats 127",
+   "detected_at": "2026-12-08 18:50:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Rio Grande Valley Vipers 114, Memphis Hustle 110",
+   "detected_at": "2026-12-08 18:50:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "NBA BOS 111, ATL 97",
+   "detected_at": "2026-12-08 18:50:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601229"
+  },
+  {
    "detail": "NCAA East Tennessee State 88, Presbyterian 82",
    "detected_at": "2026-12-08 18:30:23",
    "source": "SCORES",
@@ -554,13 +589,6 @@
   },
   {
    "detail": "G League Coachella Valley Lakers 127, Rip City Remix 123",
-   "detected_at": "2026-12-08 10:26:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "G League Rio Grande Valley Vipers 114, Memphis Hustle 110",
    "detected_at": "2026-12-08 10:26:36",
    "source": "SCORES",
    "type": "FINAL",
@@ -9512,13 +9540,6 @@
    "url": ""
   },
   {
-   "detail": "G League Westchester Knicks 125, Capital City Go-Go 104",
-   "detected_at": "2026-12-04 07:38:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
    "detail": "G League Greensboro Swarm 99, College Park Skyhawks 88",
    "detected_at": "2026-12-04 07:38:28",
    "source": "SCORES",
@@ -9541,13 +9562,6 @@
   },
   {
    "detail": "G League Maine Celtics 126, Long Island Nets 105",
-   "detected_at": "2026-12-04 07:38:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "G League Raptors 905 134, Delaware Blue Coats 127",
    "detected_at": "2026-12-04 07:38:28",
    "source": "SCORES",
    "type": "FINAL",
@@ -10391,20 +10405,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Idaho-at-Northern-Colorado/534520"
-  },
-  {
-   "detail": "NCAA Southeast Missouri State 97, Mission U MO 70",
-   "detected_at": "2026-12-03 19:42:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Mission-U-MO-at-Southeast-Missouri-State/543315"
-  },
-  {
-   "detail": "NCAA Arkansas State 89, Missouri State 69",
-   "detected_at": "2026-12-03 19:41:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-03/Missouri-State-at-Arkansas-State/544399"
   }
  ],
  "feeds": {
@@ -10433,8 +10433,8 @@
    "last": "2026-12-08 18:26:30"
   },
   "SCORES": {
-   "count": 21185,
-   "last": "2026-12-08 18:30:23"
+   "count": 21187,
+   "last": "2026-12-08 19:01:23"
   },
   "SHEETS": {
    "count": 5372,
@@ -10453,6 +10453,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-08T18:32:35",
- "total": 60134
+ "generated_at": "2026-12-08T19:10:50",
+ "total": 60136
 }
