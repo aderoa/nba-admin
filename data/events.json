@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Sioux Falls Skyforce 139, Wisconsin Herd 110",
+   "detected_at": "2026-12-09 09:47:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA South Dakota 65, Montana 58",
    "detected_at": "2026-12-09 09:39:04",
    "source": "SCORES",
@@ -10396,13 +10403,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "G League Westchester Knicks 130, Raptors 905 117",
-   "detected_at": "2026-12-04 07:38:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10432,7 +10432,7 @@
   },
   "SCORES": {
    "count": 21256,
-   "last": "2026-12-09 09:39:04"
+   "last": "2026-12-09 09:47:17"
   },
   "SHEETS": {
    "count": 5372,
@@ -10451,6 +10451,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T09:45:28",
+ "generated_at": "2026-12-09T09:47:25",
  "total": 60285
 }
