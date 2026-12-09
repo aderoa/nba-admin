@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Eurocup Maxima Roma 97, Turk Telekom 75",
+   "detected_at": "2026-12-09 13:27:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Turk-Telekom-at-Maxima-Roma/527285"
+  },
+  {
    "detail": "Trent Frazier  ~ CAREER  + 2022–2023 FMP Beograd",
    "detected_at": "2026-12-09 13:21:25",
    "source": "WIKI",
@@ -10403,12 +10410,6 @@
    "detected_at": "2026-12-04 13:22:25",
    "source": "SHEETS",
    "type": "CHANGED"
-  },
-  {
-   "detail": "PHX  CHANGED Players Under Contract  -  col3: 190579034 -> 187112939, col4: 176213374.2 -> 170964878.2",
-   "detected_at": "2026-12-04 13:22:25",
-   "source": "SHEETS",
-   "type": "CHANGED"
   }
  ],
  "feeds": {
@@ -10437,8 +10438,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21275,
-   "last": "2026-12-09 13:15:29"
+   "count": 21276,
+   "last": "2026-12-09 13:27:27"
   },
   "SHEETS": {
    "count": 5372,
@@ -10457,6 +10458,6 @@
    "last": "2026-12-08 11:42:15"
   }
  },
- "generated_at": "2026-12-09T13:26:22",
- "total": 60308
+ "generated_at": "2026-12-09T13:28:21",
+ "total": 60309
 }
