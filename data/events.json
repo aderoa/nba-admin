@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Duquesne 66, Robert Morris 43",
+   "detected_at": "2026-12-09 19:45:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655716"
+  },
+  {
    "detail": "G League Austin Spurs 110, Memphis Hustle 106",
    "detected_at": "2026-12-09 19:41:52",
    "source": "SCORES",
@@ -10411,13 +10418,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Sheffield-Sharks-at-Leicester-Riders/535577"
-  },
-  {
-   "detail": "Super League Basketball Manchester Basketball 94, Caledonia Gladiators 82",
-   "detected_at": "2026-12-04 22:32:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Manchester-Basketball-at-Caledonia-Gladiators/535576"
   }
  ],
  "feeds": {
@@ -10446,8 +10446,8 @@
    "last": "2026-12-09 19:31:02"
   },
   "SCORES": {
-   "count": 21339,
-   "last": "2026-12-09 19:41:52"
+   "count": 21340,
+   "last": "2026-12-09 19:45:46"
   },
   "SHEETS": {
    "count": 5372,
@@ -10466,6 +10466,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T19:44:21",
- "total": 60407
+ "generated_at": "2026-12-09T19:53:26",
+ "total": 60408
 }
