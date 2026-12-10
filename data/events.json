@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Toledo 80, Eastern Michigan 67",
+   "detected_at": "2026-12-09 18:00:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650080"
+  },
+  {
+   "detail": "NCAA NJIT 63, New Haven 60",
+   "detected_at": "2026-12-09 18:00:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655902"
+  },
+  {
    "detail": "NCAA Sam Houston State 77, Denver 64",
    "detected_at": "2026-12-09 17:18:42",
    "source": "SCORES",
@@ -10404,20 +10418,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Orleans-Loiret-Basket-at-Union-La-Rochelle/537914"
-  },
-  {
-   "detail": "French LNB Pro B Hermine Nantes Atlantique 94, STB Le Havre 89",
-   "detected_at": "2026-12-04 15:55:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/STB-Le-Havre-at-Hermine-Nantes-Atlantique/537915"
-  },
-  {
-   "detail": "French LNB Pro B JA Vichy 86, Alliance Sport Alsace 79",
-   "detected_at": "2026-12-04 15:55:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Alliance-Sport-Alsace-at-JA-Vichy/537919"
   }
  ],
  "feeds": {
@@ -10446,8 +10446,8 @@
    "last": "2026-12-09 17:18:00"
   },
   "SCORES": {
-   "count": 21293,
-   "last": "2026-12-09 17:18:42"
+   "count": 21295,
+   "last": "2026-12-09 18:00:33"
   },
   "SHEETS": {
    "count": 5372,
@@ -10466,6 +10466,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T17:59:21",
- "total": 60347
+ "generated_at": "2026-12-09T18:01:21",
+ "total": 60349
 }
