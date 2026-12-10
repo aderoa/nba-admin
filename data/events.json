@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "NCAA Coastal Carolina 59, East Carolina 53",
+   "detected_at": "2026-12-09 19:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649394"
+  },
+  {
+   "detail": "NCAA Massachusetts 77, Western Michigan 74",
+   "detected_at": "2026-12-09 19:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649886"
+  },
+  {
+   "detail": "NCAA Kent State 86, Central Michigan 71",
+   "detected_at": "2026-12-09 19:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649944"
+  },
+  {
+   "detail": "NCAA Georgia Tech 71, The Citadel 62",
+   "detected_at": "2026-12-09 19:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655964"
+  },
+  {
+   "detail": "NCAA Marquette 96, New Hampshire 45",
+   "detected_at": "2026-12-09 19:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653824"
+  },
+  {
+   "detail": "NCAA Tennessee State 114, Oakwood 60",
+   "detected_at": "2026-12-09 19:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655426"
+  },
+  {
    "detail": "NCAA Tennessee Martin 83, North Alabama 67",
    "detected_at": "2026-12-09 19:00:33",
    "source": "SCORES",
@@ -10376,48 +10418,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-04/Kansas-State-at-Seton-Hall/530516"
-  },
-  {
-   "detail": "NCAA High Point 79, Wagner 46",
-   "detected_at": "2026-12-04 19:20:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-04/Wagner-at-High-Point/539771"
-  },
-  {
-   "detail": "NCAA Duke 78, Harvard 46",
-   "detected_at": "2026-12-04 19:20:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-04/Harvard-at-Duke/530517"
-  },
-  {
-   "detail": "NCAA Illinois 90, UConn 68",
-   "detected_at": "2026-12-04 19:20:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-04/UConn-at-Illinois/534522"
-  },
-  {
-   "detail": "G League College Park Skyhawks 130, Westchester Knicks 107",
-   "detected_at": "2026-12-04 19:17:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "G League Greensboro Swarm 102, Delaware Blue Coats 100",
-   "detected_at": "2026-12-04 19:17:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "G League Noblesville Boom 146, Cleveland Charge 122",
-   "detected_at": "2026-12-04 19:17:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10446,8 +10446,8 @@
    "last": "2026-12-09 18:22:12"
   },
   "SCORES": {
-   "count": 21312,
-   "last": "2026-12-09 19:00:33"
+   "count": 21318,
+   "last": "2026-12-09 19:15:34"
   },
   "SHEETS": {
    "count": 5372,
@@ -10466,6 +10466,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T19:14:22",
- "total": 60376
+ "generated_at": "2026-12-09T19:16:22",
+ "total": 60382
 }
