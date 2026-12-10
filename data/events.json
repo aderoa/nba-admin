@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Utah State 95, Brigham Young 82",
+   "detected_at": "2026-12-09 22:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650985"
+  },
+  {
    "detail": "NCAA Oregon 92, Western Oregon 59",
    "detected_at": "2026-12-09 21:49:21",
    "source": "SCORES",
@@ -10425,13 +10432,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Giorgi_Tsintsadze"
-  },
-  {
-   "detail": "Giorgi Tsintsadze  ~ number: 8 -> -",
-   "detected_at": "2026-12-05 08:37:19",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Giorgi_Tsintsadze"
   }
  ],
  "feeds": {
@@ -10460,8 +10460,8 @@
    "last": "2026-12-09 19:31:02"
   },
   "SCORES": {
-   "count": 21352,
-   "last": "2026-12-09 21:49:21"
+   "count": 21353,
+   "last": "2026-12-09 22:15:42"
   },
   "SHEETS": {
    "count": 5372,
@@ -10480,6 +10480,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T22:15:22",
- "total": 60431
+ "generated_at": "2026-12-09T22:16:44",
+ "total": 60432
 }
