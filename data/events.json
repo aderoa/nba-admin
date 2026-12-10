@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA South Florida 85, Jacksonville 82",
+   "detected_at": "2026-12-09 18:45:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654961"
+  },
+  {
    "detail": "JaVale McGee  ~ team: Shanghai Sharks -> Free agent",
    "detected_at": "2026-12-09 18:43:26",
    "source": "WIKI",
@@ -10411,13 +10418,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022601202"
-  },
-  {
-   "detail": "NCAA Brown 67, Bryant 64",
-   "detected_at": "2026-12-04 18:13:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-04/Brown-at-Bryant/532528"
   }
  ],
  "feeds": {
@@ -10446,8 +10446,8 @@
    "last": "2026-12-09 18:22:12"
   },
   "SCORES": {
-   "count": 21310,
-   "last": "2026-12-09 18:23:25"
+   "count": 21311,
+   "last": "2026-12-09 18:45:33"
   },
   "SHEETS": {
    "count": 5372,
@@ -10466,6 +10466,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T18:45:22",
- "total": 60374
+ "generated_at": "2026-12-09T18:46:41",
+ "total": 60375
 }
