@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Tristan Vukčević  ~ weight_lb: 220 -> 240",
+   "detected_at": "2026-12-10 11:00:23",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Tristan_Vuk%C4%8Devi%C4%87"
+  },
+  {
    "detail": "Andrej Magdevski  ~ team: - -> Kumanovo",
    "detected_at": "2026-12-10 10:36:24",
    "source": "WIKI",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Arizona-at-St-Johns/530520"
-  },
-  {
-   "detail": "Chinese CBA Shanxi Zhongyu 107, Fujian 102",
-   "detected_at": "2026-12-05 13:00:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Shanxi-Zhongyu-at-Fujian/544829"
   }
  ],
  "feeds": {
@@ -10457,14 +10457,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11066,
-   "last": "2026-12-10 10:36:24"
+   "count": 11067,
+   "last": "2026-12-10 11:00:23"
   },
   "WIKIWATCH": {
    "count": 747,
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-10T10:51:26",
- "total": 60531
+ "generated_at": "2026-12-10T11:00:27",
+ "total": 60532
 }
