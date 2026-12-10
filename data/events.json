@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Georgia Southern 76, Wofford 71",
+   "detected_at": "2026-12-09 17:15:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651019"
+  },
+  {
    "detail": "Amida Brimah  ~ team: Covirán Granada -> Free agent",
    "detected_at": "2026-12-09 16:49:26",
    "source": "WIKI",
@@ -10411,13 +10418,6 @@
    "source": "FEEDS",
    "type": "SIGNED",
    "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919714/summary"
-  },
-  {
-   "detail": "Uruguayan LUB + Facundo Taborda → UNION ATLETICA",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "SIGNED",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919714/summary"
   }
  ],
  "feeds": {
@@ -10446,8 +10446,8 @@
    "last": "2026-12-09 09:37:28"
   },
   "SCORES": {
-   "count": 21283,
-   "last": "2026-12-09 16:16:27"
+   "count": 21284,
+   "last": "2026-12-09 17:15:22"
   },
   "SHEETS": {
    "count": 5372,
@@ -10466,6 +10466,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T17:14:22",
- "total": 60333
+ "generated_at": "2026-12-09T17:15:42",
+ "total": 60334
 }
