@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague Paris Basketball 80, Real Madrid 75",
+   "detected_at": "2026-12-10 14:12:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-10/Real-Madrid-at-Paris-Basketball/526929"
+  },
+  {
    "detail": "Spanish ACB UCAM Murcia CB 85, Unicaja 77",
    "detected_at": "2026-12-10 14:00:33",
    "source": "SCORES",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Yale-at-Delaware/540195"
-  },
-  {
-   "detail": "NCAA Chattanooga 98, Brescia 39",
-   "detected_at": "2026-12-05 13:02:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Brescia-at-Chattanooga/540194"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 06:51:09"
   },
   "SCORES": {
-   "count": 21385,
-   "last": "2026-12-10 14:00:33"
+   "count": 21386,
+   "last": "2026-12-10 14:12:25"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T14:10:23",
- "total": 60548
+ "generated_at": "2026-12-10T14:12:35",
+ "total": 60549
 }
