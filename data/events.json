@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Facundo Campazzo  ~ height_in: 11 -> 10",
+   "detected_at": "2026-12-10 11:46:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Facundo_Campazzo"
+  },
+  {
+   "detail": "Facundo Campazzo  ~ weight_lb: 195 -> 185",
+   "detected_at": "2026-12-10 11:46:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Facundo_Campazzo"
+  },
+  {
    "detail": "Tristan Vukčević  ~ weight_lb: 220 -> 240",
    "detected_at": "2026-12-10 11:00:23",
    "source": "WIKI",
@@ -10403,20 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Nebraska-at-Creighton/530528"
-  },
-  {
-   "detail": "NCAA Michigan 91, Louisville 74",
-   "detected_at": "2026-12-05 13:01:21",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Michigan-at-Louisville/539125"
-  },
-  {
-   "detail": "NCAA St Johns 64, Arizona 62",
-   "detected_at": "2026-12-05 13:01:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Arizona-at-St-Johns/530520"
   }
  ],
  "feeds": {
@@ -10457,14 +10457,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11067,
-   "last": "2026-12-10 11:00:23"
+   "count": 11069,
+   "last": "2026-12-10 11:46:24"
   },
   "WIKIWATCH": {
    "count": 747,
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-10T11:37:24",
- "total": 60532
+ "generated_at": "2026-12-10T11:46:27",
+ "total": 60534
 }
