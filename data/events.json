@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Khalifa Diop  ~ team: Cleveland Cavaliers -> Cleveland Charge",
+   "detected_at": "2026-12-09 21:03:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Khalifa_Diop"
+  },
+  {
+   "detail": "Khalifa Diop  ~ league: NBA -> NBA G League",
+   "detected_at": "2026-12-09 21:03:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Khalifa_Diop"
+  },
+  {
+   "detail": "Khalifa Diop  ~ CAREER  + 2026–present →Cleveland Charge",
+   "detected_at": "2026-12-09 21:03:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Khalifa_Diop"
+  },
+  {
    "detail": "NCAA Duquesne 66, Robert Morris 43",
    "detected_at": "2026-12-09 20:41:09",
    "source": "SCORES",
@@ -10409,24 +10430,6 @@
    "detected_at": "2026-12-05 08:29:51",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-04  Recalled: Rasheer Fleming (Suns)",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Tre Dinkins",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Jamar Brown",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
   }
  ],
  "feeds": {
@@ -10467,14 +10470,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11028,
-   "last": "2026-12-09 20:40:26"
+   "count": 11031,
+   "last": "2026-12-09 21:03:25"
   },
   "WIKIWATCH": {
    "count": 747,
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T20:53:48",
- "total": 60421
+ "generated_at": "2026-12-09T21:03:33",
+ "total": 60424
 }
