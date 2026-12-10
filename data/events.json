@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague Hapoel Tel Aviv 110, ASVEL Basket 81",
+   "detected_at": "2026-12-10 12:42:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-10/ASVEL-Basket-at-Hapoel-Tel-Aviv/526927"
+  },
+  {
    "detail": "G League Salt Lake City Stars 124, Santa Cruz Warriors 118",
    "detected_at": "2026-12-10 12:36:56",
    "source": "SCORES",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Dayton-at-Florida-State/530522"
-  },
-  {
-   "detail": "NCAA Arizona State 59, Oklahoma 54",
-   "detected_at": "2026-12-05 13:01:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Arizona-State-at-Oklahoma/528995"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 06:51:09"
   },
   "SCORES": {
-   "count": 21380,
-   "last": "2026-12-10 12:36:56"
+   "count": 21381,
+   "last": "2026-12-10 12:42:41"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-10T12:42:28",
- "total": 60536
+ "generated_at": "2026-12-10T12:43:45",
+ "total": 60537
 }
