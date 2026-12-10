@@ -1,6 +1,118 @@
 {
  "events": [
   {
+   "detail": "NCAA Sam Houston State 77, Denver 64",
+   "detected_at": "2026-12-09 17:18:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Sam-Houston-State-at-Denver/543098"
+  },
+  {
+   "detail": "NCAA UMass Lowell 63, Sacred Heart 62",
+   "detected_at": "2026-12-09 17:18:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/UMass-Lowell-at-Sacred-Heart/542173"
+  },
+  {
+   "detail": "NCAA Tulane 78, Dillard 46",
+   "detected_at": "2026-12-09 17:18:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Dillard-at-Tulane/539132"
+  },
+  {
+   "detail": "NCAA Weber State 76, Washington State 75",
+   "detected_at": "2026-12-09 17:18:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Washington-State-at-Weber-State/543097"
+  },
+  {
+   "detail": "Basketball Champions League Europe OpenJobMetis Varese 79, Brose Baskets Bamberg 70",
+   "detected_at": "2026-12-09 17:18:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Brose-Baskets-Bamberg-at-OpenJobMetis-Varese/534186"
+  },
+  {
+   "detail": "Basketball Champions League Europe ~ RETURN Jakob Lang → Brose Baskets Bamberg (from BBC Coburg)",
+   "detected_at": "2026-12-09 17:18:00",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Basketball Champions League Europe KK Spartak Subotica 75, Hapoel Unet Holon 69",
+   "detected_at": "2026-12-09 17:17:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/KK-Spartak-Subotica-at-Hapoel-Unet-Holon/534187"
+  },
+  {
+   "detail": "Basketball Champions League Europe ~ MOVED Stanley Whittaker → Hapoel Unet Holon (from CB Girona)",
+   "detected_at": "2026-12-09 17:17:55",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Basketball Champions League Europe Nanterre 92 84, Sabah BC 81",
+   "detected_at": "2026-12-09 17:17:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Sabah-BC-at-Nanterre-92/534189"
+  },
+  {
+   "detail": "Basketball Champions League Europe ~ MOVED Hassani Gravett → Sabah BC (from Acqua San Bernardo Cantu)",
+   "detected_at": "2026-12-09 17:17:49",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Basketball Champions League Europe Lietuvos Rytas 84, Trabzonspor 81",
+   "detected_at": "2026-12-09 17:17:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Lietuvos-Rytas-at-Trabzonspor/534188"
+  },
+  {
+   "detail": "FIBA Europe Cup ASP Promitheas Patras 91, Batumi RSU 75",
+   "detected_at": "2026-12-09 17:17:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/ASP-Promitheas-Patras-at-Batumi-RSU/545057"
+  },
+  {
+   "detail": "FIBA Europe Cup Kolossos Rodou BC 99, Sporting Clube de Portugal 71",
+   "detected_at": "2026-12-09 17:17:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Sporting-Clube-de-Portugal-at-Kolossos-Rodou-BC/545050"
+  },
+  {
+   "detail": "Chinese CBA Xinjiang Guanghui 88, Guangzhou Loong Lions 77",
+   "detected_at": "2026-12-09 17:17:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Xinjiang-Guanghui-at-Guangzhou-Loong-Lions/545199"
+  },
+  {
+   "detail": "Chinese CBA + Jiahui Lv → Guangzhou Loong Lions",
+   "detected_at": "2026-12-09 17:17:29",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA Beijing BeiKong 98, Fujian 75",
+   "detected_at": "2026-12-09 17:17:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Fujian-at-Beijing-BeiKong/545198"
+  },
+  {
    "detail": "NCAA Georgia Southern 76, Wofford 71",
    "detected_at": "2026-12-09 17:15:22",
    "source": "SCORES",
@@ -148,13 +260,6 @@
    "url": "https://en.wikipedia.org/wiki/Andreas_Obst"
   },
   {
-   "detail": "NCAA Sam Houston State 77, Denver 64",
-   "detected_at": "2026-12-09 15:15:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655770"
-  },
-  {
    "detail": "Ziaire Williams  ~ position: Power forward / Small forward -> Small forward / Shooting guard",
    "detected_at": "2026-12-09 14:28:25",
    "source": "WIKI",
@@ -195,13 +300,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Casademont-Zaragoza-at-MoraBanc-Andorra/533506"
-  },
-  {
-   "detail": "NCAA Weber State 76, Washington State 75",
-   "detected_at": "2026-12-09 13:15:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654640"
   },
   {
    "detail": "Adriatic League 2 KK Podgorica 97, TFT Skopje 71",
@@ -335,13 +433,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Johnny_Furphy"
-  },
-  {
-   "detail": "NCAA UMass Lowell 63, Sacred Heart 62",
-   "detected_at": "2026-12-09 10:15:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654875"
   },
   {
    "detail": "G League Sioux Falls Skyforce 139, Wisconsin Herd 110",
@@ -10327,97 +10418,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Alliance-Sport-Alsace-at-JA-Vichy/537919"
-  },
-  {
-   "detail": "Spanish Liga U Real Madrid Liga U 77, Girona Liga U 68",
-   "detected_at": "2026-12-04 15:55:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Real-Madrid-Liga-U-at-Girona-Liga-U/541984"
-  },
-  {
-   "detail": "BNXT League Proximus Spirou Charleroi 107, Kortrijk Spurs 102",
-   "detected_at": "2026-12-04 15:55:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Proximus-Spirou-Charleroi-at-Kortrijk-Spurs/527989"
-  },
-  {
-   "detail": "Spanish Liga U UCAM Murcia Liga U 85, Bilbao Liga U 75",
-   "detected_at": "2026-12-04 15:55:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/UCAM-Murcia-Liga-U-at-Bilbao-Liga-U/541987"
-  },
-  {
-   "detail": "Spanish Liga U Casademont Zaragoza Liga U 81, CB Canarias Liga U 64",
-   "detected_at": "2026-12-04 15:55:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Casademont-Zaragoza-Liga-U-at-CB-Canarias-Liga-U/541985"
-  },
-  {
-   "detail": "Bulgarian NBL BC Rilski Sportist 90, BC Balkan 76",
-   "detected_at": "2026-12-04 15:55:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/BC-Rilski-Sportist-at-BC-Balkan/539907"
-  },
-  {
-   "detail": "Finnish Korisliiga Helsinki Seagulls 79, Kouvot 73",
-   "detected_at": "2026-12-04 15:55:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Helsinki-Seagulls-at-Kouvot/537404"
-  },
-  {
-   "detail": "Spanish Liga U BAXI Manresa Liga U 85, Lleida Liga U 64",
-   "detected_at": "2026-12-04 15:54:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Lleida-Liga-U-at-BAXI-Manresa-Liga-U/541986"
-  },
-  {
-   "detail": "Australian NBL Melbourne 107, New Zealand 99",
-   "detected_at": "2026-12-04 15:54:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Melbourne-at-New-Zealand/524451"
-  },
-  {
-   "detail": "Icelandic Premier League KR 99, Keflavik 73",
-   "detected_at": "2026-12-04 15:38:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Icelandic Premier League Valur 92, IR 91",
-   "detected_at": "2026-12-04 15:38:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Uruguayan LUB + Ezequiel Bell → UNION ATLETICA",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "SIGNED",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919714/summary"
-  },
-  {
-   "detail": "Uruguayan LUB + Michael Henry → UNION ATLETICA",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "SIGNED",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919714/summary"
-  },
-  {
-   "detail": "Uruguayan LUB + Deshone Hicks → UNION ATLETICA",
-   "detected_at": "2026-12-04 15:23:24",
-   "source": "FEEDS",
-   "type": "SIGNED",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919714/summary"
   }
  ],
  "feeds": {
@@ -10442,12 +10442,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12361,
-   "last": "2026-12-09 09:37:28"
+   "count": 12365,
+   "last": "2026-12-09 17:18:00"
   },
   "SCORES": {
-   "count": 21284,
-   "last": "2026-12-09 17:15:22"
+   "count": 21293,
+   "last": "2026-12-09 17:18:42"
   },
   "SHEETS": {
    "count": 5372,
@@ -10466,6 +10466,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T17:15:42",
- "total": 60334
+ "generated_at": "2026-12-09T17:18:48",
+ "total": 60347
 }
