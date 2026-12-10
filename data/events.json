@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague Baskonia 107, Zalgiris 93",
+   "detected_at": "2026-12-10 12:12:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-10/Baskonia-at-Zalgiris/526926"
+  },
+  {
    "detail": "Euroleague Fenerbahce Beko 86, Anadolu Efes 79",
    "detected_at": "2026-12-10 11:57:32",
    "source": "SCORES",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Arizona-State-at-Oklahoma/528995"
-  },
-  {
-   "detail": "NCAA Baylor 90, Memphis 76",
-   "detected_at": "2026-12-05 13:01:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Memphis-at-Baylor/530519"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 06:51:09"
   },
   "SCORES": {
-   "count": 21379,
-   "last": "2026-12-10 11:57:32"
+   "count": 21380,
+   "last": "2026-12-10 12:12:33"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-10T12:11:45",
- "total": 60535
+ "generated_at": "2026-12-10T12:13:27",
+ "total": 60536
 }
