@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Pepperdine 75, Prairie View AM 68",
+   "detected_at": "2026-12-09 20:30:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656163"
+  },
+  {
    "detail": "Jalen Bridges  ~ weight_lb: 221 -> 225",
    "detected_at": "2026-12-09 20:16:25",
    "source": "WIKI",
@@ -10412,12 +10419,6 @@
    "detected_at": "2026-12-05 08:29:51",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-04  Acquired: Ruben Nembhard Jr (Capitanes)",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10446,8 +10447,8 @@
    "last": "2026-12-09 19:31:02"
   },
   "SCORES": {
-   "count": 21343,
-   "last": "2026-12-09 20:15:34"
+   "count": 21344,
+   "last": "2026-12-09 20:30:42"
   },
   "SHEETS": {
    "count": 5372,
@@ -10466,6 +10467,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T20:29:45",
- "total": 60412
+ "generated_at": "2026-12-09T20:31:26",
+ "total": 60413
 }
