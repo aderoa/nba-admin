@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Salt Lake City Stars 124, Santa Cruz Warriors 118",
+   "detected_at": "2026-12-10 12:36:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Euroleague Baskonia 107, Zalgiris 93",
    "detected_at": "2026-12-10 12:12:33",
    "source": "SCORES",
@@ -918,13 +925,6 @@
   },
   {
    "detail": "G League Austin Spurs 110, Memphis Hustle 106",
-   "detected_at": "2026-12-09 19:41:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "G League Salt Lake City Stars 124, Santa Cruz Warriors 118",
    "detected_at": "2026-12-09 19:41:52",
    "source": "SCORES",
    "type": "FINAL",
@@ -10446,7 +10446,7 @@
   },
   "SCORES": {
    "count": 21380,
-   "last": "2026-12-10 12:12:33"
+   "last": "2026-12-10 12:36:56"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-10T12:36:24",
+ "generated_at": "2026-12-10T12:38:25",
  "total": 60536
 }
