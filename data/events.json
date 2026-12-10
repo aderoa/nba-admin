@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "NCAA Duquesne 66, Robert Morris 43",
+   "detected_at": "2026-12-09 20:41:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Duquesne-at-Robert-Morris/541153"
+  },
+  {
+   "detail": "FIBA Europe Cup Mykonos 83, Lokomotiv Plovdiv 75",
+   "detected_at": "2026-12-09 20:40:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Mykonos-at-Lokomotiv-Plovdiv/545054"
+  },
+  {
+   "detail": "FIBA Europe Cup VEF Riga 83, CSM Oradea 82",
+   "detected_at": "2026-12-09 20:40:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/CSM-Oradea-at-VEF-Riga/545053"
+  },
+  {
+   "detail": "Marcus Garrett  ~ height_in: 6 -> 5",
+   "detected_at": "2026-12-09 20:40:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Marcus_Garrett"
+  },
+  {
+   "detail": "Marcus Garrett  ~ weight_lb: 196 -> 205",
+   "detected_at": "2026-12-09 20:40:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Marcus_Garrett"
+  },
+  {
+   "detail": "John Poulakidas  ~ team: San Diego Clippers -> Cleveland Charge",
+   "detected_at": "2026-12-09 20:40:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/John_Poulakidas"
+  },
+  {
+   "detail": "John Poulakidas  ~ number: 25 -> -",
+   "detected_at": "2026-12-09 20:40:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/John_Poulakidas"
+  },
+  {
+   "detail": "John Poulakidas  ~ CAREER  + 2026 San Diego Clippers",
+   "detected_at": "2026-12-09 20:40:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/John_Poulakidas"
+  },
+  {
+   "detail": "John Poulakidas  ~ CAREER  + 2026–present Cleveland Charge",
+   "detected_at": "2026-12-09 20:40:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/John_Poulakidas"
+  },
+  {
    "detail": "NCAA Pepperdine 75, Prairie View AM 68",
    "detected_at": "2026-12-09 20:30:42",
    "source": "SCORES",
@@ -34,13 +97,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6662030"
-  },
-  {
-   "detail": "NCAA Duquesne 66, Robert Morris 43",
-   "detected_at": "2026-12-09 19:45:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655716"
   },
   {
    "detail": "G League Austin Spurs 110, Memphis Hustle 106",
@@ -10371,54 +10427,6 @@
    "detected_at": "2026-12-05 08:29:51",
    "source": "GLEAGUE",
    "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Carter Whitt",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Yusuf Mohamed",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Jordan Derkack",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Jemel Jones",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Don Mchenry",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Manny Camper",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Waivers Cleared: Olisa Akonobi",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-04  Assigned: Bogoljub Markovic (Herd)",
-   "detected_at": "2026-12-05 08:29:51",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10447,8 +10455,8 @@
    "last": "2026-12-09 19:31:02"
   },
   "SCORES": {
-   "count": 21344,
-   "last": "2026-12-09 20:30:42"
+   "count": 21346,
+   "last": "2026-12-09 20:41:09"
   },
   "SHEETS": {
    "count": 5372,
@@ -10459,14 +10467,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11022,
-   "last": "2026-12-09 20:16:25"
+   "count": 11028,
+   "last": "2026-12-09 20:40:26"
   },
   "WIKIWATCH": {
    "count": 747,
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T20:31:26",
- "total": 60413
+ "generated_at": "2026-12-09T20:41:16",
+ "total": 60421
 }
