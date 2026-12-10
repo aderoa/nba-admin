@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "Jalen Bridges  ~ weight_lb: 221 -> 225",
+   "detected_at": "2026-12-09 20:16:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jalen_Bridges"
+  },
+  {
+   "detail": "NCAA Michigan State 76, Maryland 66",
+   "detected_at": "2026-12-09 20:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652134"
+  },
+  {
+   "detail": "NCAA California Baptist 80, Utah 77",
+   "detected_at": "2026-12-09 20:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6648941"
+  },
+  {
+   "detail": "NCAA Boston College 80, Northeastern 58",
+   "detected_at": "2026-12-09 20:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6662030"
+  },
+  {
    "detail": "NCAA Duquesne 66, Robert Morris 43",
    "detected_at": "2026-12-09 19:45:46",
    "source": "SCORES",
@@ -10390,34 +10418,6 @@
    "detected_at": "2026-12-05 08:29:51",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "G League Motor City Cruise 134, Sioux Falls Skyforce 128",
-   "detected_at": "2026-12-04 22:38:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "NCAA Norfolk State 70, Florida AM 59",
-   "detected_at": "2026-12-04 22:32:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-04/Norfolk-State-at-Florida-AM/543072"
-  },
-  {
-   "detail": "NCAA Hawaii 61, Loyola Marymount 56",
-   "detected_at": "2026-12-04 22:32:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-04/Hawaii-at-Loyola-Marymount/538025"
-  },
-  {
-   "detail": "Super League Basketball Leicester Riders 86, Sheffield Sharks 74",
-   "detected_at": "2026-12-04 22:32:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-04/Sheffield-Sharks-at-Leicester-Riders/535577"
   }
  ],
  "feeds": {
@@ -10446,8 +10446,8 @@
    "last": "2026-12-09 19:31:02"
   },
   "SCORES": {
-   "count": 21340,
-   "last": "2026-12-09 19:45:46"
+   "count": 21343,
+   "last": "2026-12-09 20:15:34"
   },
   "SHEETS": {
    "count": 5372,
@@ -10458,14 +10458,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11021,
-   "last": "2026-12-09 18:43:26"
+   "count": 11022,
+   "last": "2026-12-09 20:16:25"
   },
   "WIKIWATCH": {
    "count": 747,
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T20:08:22",
- "total": 60408
+ "generated_at": "2026-12-09T20:16:28",
+ "total": 60412
 }
