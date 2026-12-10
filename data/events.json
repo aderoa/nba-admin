@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA Oregon 92, Western Oregon 59",
+   "detected_at": "2026-12-09 21:49:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Western-Oregon-at-Oregon/546721"
+  },
+  {
+   "detail": "NCAA Boston College 80, Northeastern 58",
+   "detected_at": "2026-12-09 21:49:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Northeastern-at-Boston-College/530539"
+  },
+  {
+   "detail": "NCAA Michigan State 76, Maryland 66",
+   "detected_at": "2026-12-09 21:49:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Michigan-State-at-Maryland/541151"
+  },
+  {
+   "detail": "Jahmyl Telfort  ~ weight_lb: 220 -> 225",
+   "detected_at": "2026-12-09 21:48:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jahmyl_Telfort"
+  },
+  {
    "detail": "NCAA Nevada 78, Loyola Marymount 68",
    "detected_at": "2026-12-09 21:30:43",
    "source": "SCORES",
@@ -134,25 +162,11 @@
    "url": "https://en.wikipedia.org/wiki/Jalen_Bridges"
   },
   {
-   "detail": "NCAA Michigan State 76, Maryland 66",
-   "detected_at": "2026-12-09 20:15:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652134"
-  },
-  {
    "detail": "NCAA California Baptist 80, Utah 77",
    "detected_at": "2026-12-09 20:15:34",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6648941"
-  },
-  {
-   "detail": "NCAA Boston College 80, Northeastern 58",
-   "detected_at": "2026-12-09 20:15:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6662030"
   },
   {
    "detail": "G League Austin Spurs 110, Memphis Hustle 106",
@@ -10418,20 +10432,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Giorgi_Tsintsadze"
-  },
-  {
-   "detail": "Giorgi Tsintsadze  ~ career_end: - -> 2026",
-   "detected_at": "2026-12-05 08:37:19",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Giorgi_Tsintsadze"
-  },
-  {
-   "detail": "Giorgi Tsintsadze  ~ CAREER  + 2022-2026 BC TSU Tbilisi",
-   "detected_at": "2026-12-05 08:37:19",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Giorgi_Tsintsadze"
   }
  ],
  "feeds": {
@@ -10460,8 +10460,8 @@
    "last": "2026-12-09 19:31:02"
   },
   "SCORES": {
-   "count": 21351,
-   "last": "2026-12-09 21:30:43"
+   "count": 21352,
+   "last": "2026-12-09 21:49:21"
   },
   "SHEETS": {
    "count": 5372,
@@ -10472,14 +10472,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11031,
-   "last": "2026-12-09 21:03:25"
+   "count": 11032,
+   "last": "2026-12-09 21:48:25"
   },
   "WIKIWATCH": {
    "count": 747,
    "last": "2026-12-09 15:16:05"
   }
  },
- "generated_at": "2026-12-09T21:39:30",
- "total": 60429
+ "generated_at": "2026-12-09T21:49:32",
+ "total": 60431
 }
