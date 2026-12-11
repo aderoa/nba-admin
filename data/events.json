@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA McNeese State 83, Southern Mississippi 68",
+   "detected_at": "2026-12-10 19:15:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654110"
+  },
+  {
    "detail": "NBA NYK 114, CHA 103",
    "detected_at": "2026-12-10 19:00:18",
    "source": "SCORES",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Orange-Academy-Ratiopharm-at-Nurnberg-Falcons-BC/528173"
-  },
-  {
-   "detail": "German Pro B TSG Reutlingen Ravens 82, Bayer Giants Leverkusen 68",
-   "detected_at": "2026-12-05 14:05:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/TSG-Reutlingen-Ravens-at-Bayer-Giants-Leverkusen/525747"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 18:35:45"
   },
   "SCORES": {
-   "count": 21405,
-   "last": "2026-12-10 19:00:18"
+   "count": 21406,
+   "last": "2026-12-10 19:15:32"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T19:14:23",
- "total": 60571
+ "generated_at": "2026-12-10T19:23:24",
+ "total": 60572
 }
