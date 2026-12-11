@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Denver 81, Texas San Antonio 73",
+   "detected_at": "2026-12-11 11:15:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655773"
+  },
+  {
    "detail": "Basketball Champions League Americas Penarol 91, Ferrocarril Oeste Buenos Aires 81",
    "detected_at": "2026-12-11 10:35:18",
    "source": "SCORES",
@@ -10391,13 +10398,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "Yuki Kawamura  ~ number: 11 -> 17",
-   "detected_at": "2026-12-05 20:55:42",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Yuki_Kawamura"
   }
  ],
  "feeds": {
@@ -10426,8 +10426,8 @@
    "last": "2026-12-11 10:35:15"
   },
   "SCORES": {
-   "count": 21453,
-   "last": "2026-12-11 10:35:18"
+   "count": 21454,
+   "last": "2026-12-11 11:15:24"
   },
   "SHEETS": {
    "count": 5372,
@@ -10446,6 +10446,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T11:10:25",
- "total": 60707
+ "generated_at": "2026-12-11T11:18:29",
+ "total": 60708
 }
