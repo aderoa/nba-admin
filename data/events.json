@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Vermont 84, Merrimack College 74",
+   "detected_at": "2026-12-10 18:00:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653517"
+  },
+  {
+   "detail": "NCAA Delaware 84, William Mary 69",
+   "detected_at": "2026-12-10 18:00:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653227"
+  },
+  {
    "detail": "NCAA Portland 88, Lamar 79",
    "detected_at": "2026-12-10 16:20:58",
    "source": "SCORES",
@@ -10403,20 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Northern-Kentucky-at-Detroit-Mercy/539120"
-  },
-  {
-   "detail": "NCAA Youngstown State 69, Robert Morris 59",
-   "detected_at": "2026-12-05 13:03:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Youngstown-State-at-Robert-Morris/539118"
-  },
-  {
-   "detail": "NCAA Western Carolina 69, The Citadel 48",
-   "detected_at": "2026-12-05 13:03:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/The-Citadel-at-Western-Carolina/533642"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 06:51:09"
   },
   "SCORES": {
-   "count": 21388,
-   "last": "2026-12-10 16:20:58"
+   "count": 21390,
+   "last": "2026-12-10 18:00:29"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T17:59:42",
- "total": 60551
+ "generated_at": "2026-12-10T18:00:41",
+ "total": 60553
 }
