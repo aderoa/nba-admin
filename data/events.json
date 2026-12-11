@@ -1,6 +1,76 @@
 {
  "events": [
   {
+   "detail": "FIBA Europe Cup Nancy Basket 89, Nitra Blue Wings 83",
+   "detected_at": "2026-12-11 11:42:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Nancy-Basket-at-Nitra-Blue-Wings/545062"
+  },
+  {
+   "detail": "FIBA Europe Cup ~ RETURN Kany N'Kouka → Nancy Basket (from Espoirs Nancy)",
+   "detected_at": "2026-12-11 11:42:16",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "FIBA Europe Cup BK Levicki Patrioti Levice 93, NHSZ Szolnoki Olajbanyasz 92",
+   "detected_at": "2026-12-11 11:42:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/BK-Levicki-Patrioti-Levice-at-NHSZ-Szolnoki-Olajbanyasz/545060"
+  },
+  {
+   "detail": "FIBA Europe Cup KB Trepca Mitrovice 73, BK Opava 70",
+   "detected_at": "2026-12-11 11:42:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/KB-Trepca-Mitrovice-at-BK-Opava/545058"
+  },
+  {
+   "detail": "Chinese CBA Guangdong Dongguan 98, Xinjiang Guanghui 89",
+   "detected_at": "2026-12-11 11:41:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Xinjiang-Guanghui-at-Guangdong-Dongguan/545227"
+  },
+  {
+   "detail": "Chinese CBA Shenzhen 86, Sichuan Blue Whales 62",
+   "detected_at": "2026-12-11 11:41:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Shenzhen-at-Sichuan-Blue-Whales/545225"
+  },
+  {
+   "detail": "Chinese CBA + Pengzhuo Geng → Shenzhen",
+   "detected_at": "2026-12-11 11:41:48",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA Beijing BeiKong 110, Zhejiang Guangsha 79",
+   "detected_at": "2026-12-11 11:41:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Beijing-BeiKong-at-Zhejiang-Guangsha/545226"
+  },
+  {
+   "detail": "Chinese CBA Shanghai Dongfang 90, Shandong 85",
+   "detected_at": "2026-12-11 11:41:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Shanghai-Dongfang-at-Shandong/545224"
+  },
+  {
+   "detail": "Chinese CBA Guangzhou Loong Lions 84, Qingdao 82",
+   "detected_at": "2026-12-11 11:41:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Qingdao-at-Guangzhou-Loong-Lions/545221"
+  },
+  {
    "detail": "Tunisian Pro A Club Africain 76, CS Sfaxien 67",
    "detected_at": "2026-12-11 11:19:24",
    "source": "SCORES",
@@ -10328,76 +10398,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Zlatorog-at-ECE-Triglav/537274"
-  },
-  {
-   "detail": "Slovenian SKL + Marko Cumic → Zlatorog",
-   "detected_at": "2026-12-05 20:59:58",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Serbian KLS KK Nis 83, KK Dynamic 59",
-   "detected_at": "2026-12-05 20:59:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/KK-Dynamic-at-KK-Nis/545606"
-  },
-  {
-   "detail": "Serbian KLS KK Tamis 95, KK Vojvodina Novi Sad 87",
-   "detected_at": "2026-12-05 20:59:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/KK-Vojvodina-Novi-Sad-at-KK-Tamis/545608"
-  },
-  {
-   "detail": "Serbian KLS + Justin Amadi → KK Tamis",
-   "detected_at": "2026-12-05 20:59:47",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Serbian KLS KK Metalac Valjevo 77, Borac Zemun 76",
-   "detected_at": "2026-12-05 20:59:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/KK-Metalac-Valjevo-at-Borac-Zemun/545609"
-  },
-  {
-   "detail": "Serbian KLS KK Sloga 80, KK Mladost Admiral Zemun 79",
-   "detected_at": "2026-12-05 20:59:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/KK-Mladost-Admiral-Zemun-at-KK-Sloga/545610"
-  },
-  {
-   "detail": "Serbian KLS Zlatibor Cajetina 79, OKK Beograd 76",
-   "detected_at": "2026-12-05 20:59:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/OKK-Beograd-at-Zlatibor-Cajetina/545612"
-  },
-  {
-   "detail": "VTB United League Dynamo Vladivostok 88, Samara 63",
-   "detected_at": "2026-12-05 20:59:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Samara-at-Dynamo-Vladivostok/533337"
-  },
-  {
-   "detail": "Spanish Segunda FEB Club Baloncesto Toledo Basketball 106, CB Getafe 59",
-   "detected_at": "2026-12-05 20:59:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Club-Baloncesto-Toledo-Basketball-at-CB-Getafe/527649"
-  },
-  {
-   "detail": "Spanish Segunda FEB Clinica Ponferrada SDP 62, Culturaly Y Deportiva Leonesa 61",
-   "detected_at": "2026-12-05 20:59:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Culturaly-Y-Deportiva-Leonesa-at-Clinica-Ponferrada-SDP/527648"
   }
  ],
  "feeds": {
@@ -10422,12 +10422,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12436,
-   "last": "2026-12-11 10:35:15"
+   "count": 12438,
+   "last": "2026-12-11 11:42:16"
   },
   "SCORES": {
-   "count": 21460,
-   "last": "2026-12-11 11:19:24"
+   "count": 21468,
+   "last": "2026-12-11 11:42:20"
   },
   "SHEETS": {
    "count": 5372,
@@ -10446,6 +10446,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T11:32:30",
- "total": 60714
+ "generated_at": "2026-12-11T11:42:44",
+ "total": 60724
 }
