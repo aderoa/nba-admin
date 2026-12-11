@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA California 77, Southeastern Louisiana 62",
+   "detected_at": "2026-12-10 21:42:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/Southeastern-Louisiana-at-California/538537"
+  },
+  {
+   "detail": "South Korean KBL Jeonju KCC Egis 86, Seoul Samsung Thunders 78",
+   "detected_at": "2026-12-10 21:42:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Jeonju-KCC-Egis-at-Seoul-Samsung-Thunders/531822"
+  },
+  {
+   "detail": "South Korean KBL + Jueon Shim → Seoul Samsung Thunders",
+   "detected_at": "2026-12-10 21:42:27",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "South Korean KBL + Seo-Won Kim → Seoul Samsung Thunders",
+   "detected_at": "2026-12-10 21:42:27",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "Trey Murphy III  ~ team: New Orleans Pelicans -> Brooklyn Nets",
    "detected_at": "2026-12-10 21:38:26",
    "source": "WIKI",
@@ -13,13 +41,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Trey_Murphy_III"
-  },
-  {
-   "detail": "NCAA California 77, Southeastern Louisiana 62",
-   "detected_at": "2026-12-10 21:01:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650406"
   },
   {
    "detail": "NCAA Utah Tech 110, Justice 79",
@@ -10396,27 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Fraport-Skyliners-Juniors-at-TV-1862-Langen/525749"
-  },
-  {
-   "detail": "German Pro A SBB Baskets Wolmirstedt 84, Artland Dragons 80",
-   "detected_at": "2026-12-05 14:09:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/SBB-Baskets-Wolmirstedt-at-Artland-Dragons/528176"
-  },
-  {
-   "detail": "German Pro B EN Baskets Schwelm 91, SG Braunschweig 75",
-   "detected_at": "2026-12-05 14:09:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/SG-Braunschweig-at-EN-Baskets-Schwelm/525574"
-  },
-  {
-   "detail": "German Pro B ~ RETURN Liam Zwanbun → SG Braunschweig (from U18 Prolific Prep NextGen)",
-   "detected_at": "2026-12-05 14:09:40",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10441,12 +10441,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12403,
-   "last": "2026-12-10 18:35:45"
+   "count": 12405,
+   "last": "2026-12-10 21:42:27"
   },
   "SCORES": {
-   "count": 21419,
-   "last": "2026-12-10 21:01:04"
+   "count": 21420,
+   "last": "2026-12-10 21:42:51"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T21:40:26",
- "total": 60587
+ "generated_at": "2026-12-10T21:42:58",
+ "total": 60590
 }
