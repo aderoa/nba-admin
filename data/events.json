@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DAL 129, POR 95",
+   "detected_at": "2026-12-10 20:07:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601228"
+  },
+  {
    "detail": "NBA TOR 130, MIL 119",
    "detected_at": "2026-12-10 19:44:20",
    "source": "SCORES",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Goztepe-at-Fenerbache-Koleji-2nd-Team/534828"
-  },
-  {
-   "detail": "Turkish TBL Kahramanmaras Kipas Istiklal 106, Sigortamnet iLab Bakiroy 104",
-   "detected_at": "2026-12-05 14:05:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Sigortamnet-iLab-Bakiroy-at-Kahramanmaras-Kipas-Istiklal/534826"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 18:35:45"
   },
   "SCORES": {
-   "count": 21413,
-   "last": "2026-12-10 19:44:20"
+   "count": 21414,
+   "last": "2026-12-10 20:07:39"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T20:01:27",
- "total": 60579
+ "generated_at": "2026-12-10T20:09:23",
+ "total": 60580
 }
