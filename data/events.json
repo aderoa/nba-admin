@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NBA NYK 114, CHA 103",
+   "detected_at": "2026-12-10 19:00:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601216"
+  },
+  {
+   "detail": "NBA MIA 139, CLE 89",
+   "detected_at": "2026-12-10 19:00:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601220"
+  },
+  {
+   "detail": "G League Sioux Falls Skyforce 133, Noblesville Boom 127",
+   "detected_at": "2026-12-10 19:00:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NBA CHI 106, ORL 101",
    "detected_at": "2026-12-10 18:44:28",
    "source": "SCORES",
@@ -13,13 +34,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022601218"
-  },
-  {
-   "detail": "G League Sioux Falls Skyforce 133, Noblesville Boom 127",
-   "detected_at": "2026-12-10 18:44:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "Lebanese Division A Antonine 108, Atlas Ferzol 83",
@@ -10403,20 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/TSG-Reutlingen-Ravens-at-Bayer-Giants-Leverkusen/525747"
-  },
-  {
-   "detail": "German Pro A MLP Academics Heidelberg 102, Eisbaren Bremerhaven 78",
-   "detected_at": "2026-12-05 14:05:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Eisbaren-Bremerhaven-at-MLP-Academics-Heidelberg/528172"
-  },
-  {
-   "detail": "German Pro A Bozic Estriche Knights Kirchheim 87, Rhein Stars Koeln 65",
-   "detected_at": "2026-12-05 14:04:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Rhein-Stars-Koeln-at-Bozic-Estriche-Knights-Kirchheim/528179"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 18:35:45"
   },
   "SCORES": {
-   "count": 21403,
-   "last": "2026-12-10 18:44:28"
+   "count": 21405,
+   "last": "2026-12-10 19:00:18"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T18:59:28",
- "total": 60569
+ "generated_at": "2026-12-10T19:00:41",
+ "total": 60571
 }
