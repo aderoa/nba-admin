@@ -1,6 +1,30 @@
 {
  "events": [
   {
+   "detail": "SAC  CHANGED Plumlee, Mason  -  col4: - -> 3333333.3333333335, col5: - -> 3333333.3333333335, col9: 2139724 -> 8806390.667",
+   "detected_at": "2026-12-11 12:10:21",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col4: 126872732.3 -> 130206065.7, col5: 48830113.33 -> 52163446.67, col9: 471485482.6 -> 478152149.3",
+   "detected_at": "2026-12-11 12:10:21",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Players Under Contract  -  col4: 123539399 -> 126872732.3, col5: 45496780 -> 48830113.33",
+   "detected_at": "2026-12-11 12:10:21",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Rest of Season Contracts  -  col4: 0 -> 3333333.333, col5: 0 -> 3333333.333",
+   "detected_at": "2026-12-11 12:10:21",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "BKN  + ADDED  Poole, Jordan",
    "detected_at": "2026-12-11 11:57:38",
    "source": "SHEETS",
@@ -10313,34 +10337,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "Portuguese LPB Queluz Sintra 90, Vitoria Alves Guimaraes 79",
-   "detected_at": "2026-12-06 01:08:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Queluz-Sintra-at-Vitoria-Alves-Guimaraes/534867"
-  },
-  {
-   "detail": "Portuguese LPB FC Porto Ferpinta 90, Sporting Clube de Portugal 83",
-   "detected_at": "2026-12-06 01:08:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/FC-Porto-Ferpinta-at-Sporting-Clube-de-Portugal/534866"
-  },
-  {
-   "detail": "Portuguese LPB CAB Madeira 91, Portimonense 60",
-   "detected_at": "2026-12-06 01:08:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/CAB-Madeira-at-Portimonense/534865"
-  },
-  {
-   "detail": "Spanish Primera FEB Basquet Menorca 78, Coto Cordoba CB 66",
-   "detected_at": "2026-12-06 01:08:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Coto-Cordoba-CB-at-Basquet-Menorca/532945"
   }
  ],
  "feeds": {
@@ -10373,8 +10369,8 @@
    "last": "2026-12-11 11:42:20"
   },
   "SHEETS": {
-   "count": 5429,
-   "last": "2026-12-11 11:57:38"
+   "count": 5433,
+   "last": "2026-12-11 12:10:21"
   },
   "TRANSACTIONS": {
    "count": 731,
@@ -10389,6 +10385,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T12:08:22",
- "total": 60781
+ "generated_at": "2026-12-11T12:10:32",
+ "total": 60785
 }
