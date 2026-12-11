@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Stockton Kings 130, Valley Suns 127",
+   "detected_at": "2026-12-10 22:06:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Yiftach Ziv  ~ CAREER  + 2015 → Elitzur Ramle",
    "detected_at": "2026-12-10 22:02:26",
    "source": "WIKI",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/BG-Gottingen-at-HAKRO-Merlins-Crailsheim/528178"
-  },
-  {
-   "detail": "German Pro A ~ MOVED Gianni Otto → HAKRO Merlins Crailsheim (from HARKO Merlins Crailsheim)",
-   "detected_at": "2026-12-05 14:10:06",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 21:42:27"
   },
   "SCORES": {
-   "count": 21420,
-   "last": "2026-12-10 21:42:51"
+   "count": 21421,
+   "last": "2026-12-10 22:06:02"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T22:05:22",
- "total": 60591
+ "generated_at": "2026-12-10T22:07:22",
+ "total": 60592
 }
