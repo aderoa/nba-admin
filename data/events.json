@@ -1,6 +1,54 @@
 {
  "events": [
   {
+   "detail": "BKN  + ADDED  Poole, Jordan",
+   "detected_at": "2026-12-11 11:50:19",
+   "source": "SHEETS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "BKN  - REMOVED Randle, Julius",
+   "detected_at": "2026-12-11 11:50:19",
+   "source": "SHEETS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "BKN  CHANGED Sharpe, Day'Ron  -  col10: - -> Murphy, Trey, col11: - -> 1 - FULL SEASON, col12: - -> 27000000.0, col13: - -> 29000000.0, col14: - -> 31000000.0",
+   "detected_at": "2026-12-11 11:50:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "BKN  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 162505778.5 -> 129172444.5, col4: 118832828 -> 83030360, col9: 345903740.9 -> 276767938.9",
+   "detected_at": "2026-12-11 11:50:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "BKN  CHANGED Players Under Contract  -  col3: 160056357.5 -> 126723023.5, col4: 118832828 -> 83030360",
+   "detected_at": "2026-12-11 11:50:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "BKN  CHANGED Full Season Contracts  -  col3: 160056357.5 -> 126723023.5, col4: 118832828 -> 83030360",
+   "detected_at": "2026-12-11 11:50:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "NOL  CHANGED Green, Jalen  -  col10: - -> Randle, Julius, col11: - -> 1 - FULL SEASON, col12: - -> 33333334.0, col13: - -> 35802468.0",
+   "detected_at": "2026-12-11 11:50:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "NOL  CHANGED Murphy, Trey  -  col10: - -> Mann, Terance, col11: - -> 1 - FULL SEASON, col12: - -> 15500000.0, col13: - -> 16000000.0",
+   "detected_at": "2026-12-11 11:50:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "FIBA Europe Cup Nancy Basket 89, Nitra Blue Wings 83",
    "detected_at": "2026-12-11 11:42:20",
    "source": "SCORES",
@@ -10342,62 +10390,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Bilbao-Basket-at-Monbus-Obradoiro/533494"
-  },
-  {
-   "detail": "Spanish ACB ~ MOVED Maksim Salash → Monbus Obradoiro (from Maroussi BC)",
-   "detected_at": "2026-12-05 21:00:33",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Adriatic League Liga ABA KK Partizan 102, Ilirija 71",
-   "detected_at": "2026-12-05 21:00:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/KK-Partizan-at-Ilirija/537483"
-  },
-  {
-   "detail": "Adriatic League Liga ABA BC Siroki 89, FMP Beograd 76",
-   "detected_at": "2026-12-05 21:00:20",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/FMP-Beograd-at-BC-Siroki/537477"
-  },
-  {
-   "detail": "Adriatic League Liga ABA Buducnost Voli Podgorica 85, Krka Novo Mesto 68",
-   "detected_at": "2026-12-05 21:00:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Krka-Novo-Mesto-at-Buducnost-Voli-Podgorica/537476"
-  },
-  {
-   "detail": "Adriatic League Liga ABA ~ MOVED Nathaniel Mason → Buducnost Voli Podgorica (from Zenit Saint Petersburg)",
-   "detected_at": "2026-12-05 21:00:11",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Slovenian SKL Sencur Gorenjska Gradbena Druzba Kranj 107, Rogaska Crystal 82",
-   "detected_at": "2026-12-05 21:00:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Rogaska-Crystal-at-Sencur-Gorenjska-Gradbena-Druzba-Kranj/537277"
-  },
-  {
-   "detail": "Slovenian SKL + Nace Frelih → Sencur Gorenjska Gradbena Druzba Kranj",
-   "detected_at": "2026-12-05 21:00:05",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Slovenian SKL ECE Triglav 78, Zlatorog 50",
-   "detected_at": "2026-12-05 21:00:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Zlatorog-at-ECE-Triglav/537274"
   }
  ],
  "feeds": {
@@ -10430,8 +10422,8 @@
    "last": "2026-12-11 11:42:20"
   },
   "SHEETS": {
-   "count": 5372,
-   "last": "2026-12-04 13:22:25"
+   "count": 5380,
+   "last": "2026-12-11 11:50:19"
   },
   "TRANSACTIONS": {
    "count": 731,
@@ -10446,6 +10438,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T11:48:22",
- "total": 60724
+ "generated_at": "2026-12-11T11:50:27",
+ "total": 60732
 }
