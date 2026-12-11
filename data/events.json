@@ -1,6 +1,24 @@
 {
  "events": [
   {
+   "detail": "SAC  CHANGED Plumlee, Mason  -  col3: 564398.8333 -> 646088.1382, col9: 564398.8333 -> 646088.1382",
+   "detected_at": "2026-12-11 12:16:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 215354408.2 -> 215436097.5, col9: 469910157.4 -> 469991846.7",
+   "detected_at": "2026-12-11 12:16:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Waived Contracts  -  col3: 3897732.167 -> 3979421.471",
+   "detected_at": "2026-12-11 12:16:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "SAC  CHANGED Plumlee, Mason  -  col3: 2139724.0 -> 564398.8333, col9: 2139724 -> 564398.8333",
    "detected_at": "2026-12-11 12:13:38",
    "source": "SHEETS",
@@ -10306,27 +10324,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Washington-at-Utah/546462"
-  },
-  {
-   "detail": "NCAA South Alabama 75, Texas San Antonio 65",
-   "detected_at": "2026-12-06 01:10:22",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Texas-San-Antonio-at-South-Alabama/544756"
-  },
-  {
-   "detail": "NCAA Coastal Carolina 88, Winthrop 80",
-   "detected_at": "2026-12-06 01:10:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Winthrop-at-Coastal-Carolina/543079"
-  },
-  {
-   "detail": "NCAA Northern Illinois 84, Milwaukee 66",
-   "detected_at": "2026-12-06 01:10:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Milwaukee-at-Northern-Illinois/539122"
   }
  ],
  "feeds": {
@@ -10359,8 +10356,8 @@
    "last": "2026-12-11 11:42:20"
   },
   "SHEETS": {
-   "count": 5443,
-   "last": "2026-12-11 12:13:38"
+   "count": 5446,
+   "last": "2026-12-11 12:16:19"
   },
   "TRANSACTIONS": {
    "count": 731,
@@ -10375,6 +10372,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T12:13:45",
- "total": 60795
+ "generated_at": "2026-12-11T12:16:26",
+ "total": 60798
 }
