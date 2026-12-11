@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA BKN 121, NOP 116",
+   "detected_at": "2026-12-10 19:33:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601219"
+  },
+  {
    "detail": "NCAA Loyola IL 71, Howard 61",
    "detected_at": "2026-12-10 19:30:36",
    "source": "SCORES",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Euroins-Cherno-More-at-BC-Beroe-Stara-Zagora/539910"
-  },
-  {
-   "detail": "Finnish Korisliiga Kipina 102, Tapiolan Honka 98",
-   "detected_at": "2026-12-05 14:05:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Tapiolan-Honka-at-Kipina/537407"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 18:35:45"
   },
   "SCORES": {
-   "count": 21407,
-   "last": "2026-12-10 19:30:36"
+   "count": 21408,
+   "last": "2026-12-10 19:33:03"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T19:31:25",
- "total": 60573
+ "generated_at": "2026-12-10T19:33:23",
+ "total": 60574
 }
