@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "Michael Porter Jr.  ~ team: Brooklyn Nets -> New Orlean Pelicans",
+   "detected_at": "2026-12-10 22:26:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Michael_Porter_Jr."
+  },
+  {
+   "detail": "Jordan Poole  ~ team: New Orleans Pelicans -> Brooklyn Nets",
+   "detected_at": "2026-12-10 22:26:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Poole"
+  },
+  {
+   "detail": "Jordan Poole  ~ number: 3 -> ?",
+   "detected_at": "2026-12-10 22:26:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Poole"
+  },
+  {
+   "detail": "Jordan Poole  ~ CAREER  + –2026 New Orleans Pelicans",
+   "detected_at": "2026-12-10 22:26:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Poole"
+  },
+  {
+   "detail": "Jordan Poole  ~ CAREER  + –present Brooklyn Nets",
+   "detected_at": "2026-12-10 22:26:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Poole"
+  },
+  {
+   "detail": "Jalen Harris  ~ team: Free Agent -> SG Apes",
+   "detected_at": "2026-12-10 22:26:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jalen_Harris"
+  },
+  {
+   "detail": "Jalen Harris  ~ league: - -> The League",
+   "detected_at": "2026-12-10 22:26:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jalen_Harris"
+  },
+  {
+   "detail": "Jalen Harris  ~ CAREER  + 2026–present SG Apes",
+   "detected_at": "2026-12-10 22:26:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jalen_Harris"
+  },
+  {
    "detail": "G League Stockton Kings 130, Valley Suns 127",
    "detected_at": "2026-12-10 22:06:02",
    "source": "SCORES",
@@ -10361,62 +10417,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "French LNB Pro B ADA Blois Basket 110, Fos Sur Mer Byers 84",
-   "detected_at": "2026-12-05 14:10:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Fos-Sur-Mer-Byers-at-ADA-Blois-Basket/537920"
-  },
-  {
-   "detail": "French Jeep Elite Le Mans Sarthe Basket 100, Chorale Roanne Basket 77",
-   "detected_at": "2026-12-05 14:10:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Chorale-Roanne-Basket-at-Le-Mans-Sarthe-Basket/538637"
-  },
-  {
-   "detail": "French Jeep Elite ~ MOVED Adrien Moerman → Chorale Roanne Basket (from Fribourg Olympic)",
-   "detected_at": "2026-12-05 14:10:30",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "French Jeep Elite ~ RETURN Tyler Beracou → Le Mans Sarthe Basket (from Espoirs Le Mans)",
-   "detected_at": "2026-12-05 14:10:30",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "French Jeep Elite ~ RETURN Madiba Diaby-Cisse → Le Mans Sarthe Basket (from Espoirs Le Mans)",
-   "detected_at": "2026-12-05 14:10:30",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "French LNB Espoirs Espoirs Cholet 82, Espoirs Limoges 73",
-   "detected_at": "2026-12-05 14:10:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Espoirs-Cholet-at-Espoirs-Limoges/537652"
-  },
-  {
-   "detail": "French LNB Espoirs Espoirs Gravelines Dunkerque 82, Espoirs Chalon Saone 57",
-   "detected_at": "2026-12-05 14:10:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Espoirs-Chalon-Saone-at-Espoirs-Gravelines-Dunkerque/537651"
-  },
-  {
-   "detail": "German Pro A HAKRO Merlins Crailsheim 91, BG Gottingen 72",
-   "detected_at": "2026-12-05 14:10:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/BG-Gottingen-at-HAKRO-Merlins-Crailsheim/528178"
   }
  ],
  "feeds": {
@@ -10457,14 +10457,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11078,
-   "last": "2026-12-10 22:02:26"
+   "count": 11086,
+   "last": "2026-12-10 22:26:25"
   },
   "WIKIWATCH": {
    "count": 748,
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T22:16:48",
- "total": 60592
+ "generated_at": "2026-12-10T22:26:28",
+ "total": 60600
 }
