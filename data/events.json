@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Austin Peay 76, Air Force 68",
+   "detected_at": "2026-12-10 20:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650002"
+  },
+  {
+   "detail": "NCAA Cal State Fullerton 81, Idaho State 51",
+   "detected_at": "2026-12-10 20:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649133"
+  },
+  {
    "detail": "NBA DAL 129, POR 95",
    "detected_at": "2026-12-10 20:07:39",
    "source": "SCORES",
@@ -10403,20 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Giessen-46ers-at-BBC-Bayreuth/528174"
-  },
-  {
-   "detail": "Turkish TBL Demir Insaat Buyukcekmece 82, Cedi Osman Spor Kulubu 66",
-   "detected_at": "2026-12-05 14:06:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Demir-Insaat-Buyukcekmece-at-Cedi-Osman-Spor-Kulubu/534830"
-  },
-  {
-   "detail": "Turkish TBL Fenerbache Koleji 2nd Team 81, Goztepe 77",
-   "detected_at": "2026-12-05 14:06:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Goztepe-at-Fenerbache-Koleji-2nd-Team/534828"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 18:35:45"
   },
   "SCORES": {
-   "count": 21414,
-   "last": "2026-12-10 20:07:39"
+   "count": 21416,
+   "last": "2026-12-10 20:15:41"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T20:14:46",
- "total": 60580
+ "generated_at": "2026-12-10T20:17:28",
+ "total": 60582
 }
