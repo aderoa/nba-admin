@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Portland 88, Lamar 79",
+   "detected_at": "2026-12-10 16:20:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/Lamar-at-Portland/538039"
+  },
+  {
+   "detail": "German Pro A BBC Bayreuth 72, SBB Baskets Wolmirstedt 66",
+   "detected_at": "2026-12-10 16:20:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-10/BBC-Bayreuth-at-SBB-Baskets-Wolmirstedt/528181"
+  },
+  {
    "detail": "Euroleague Paris Basketball 80, Real Madrid 75",
    "detected_at": "2026-12-10 14:12:25",
    "source": "SCORES",
@@ -10403,20 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/The-Citadel-at-Western-Carolina/533642"
-  },
-  {
-   "detail": "NCAA Queens University 86, Gardner Webb 75",
-   "detected_at": "2026-12-05 13:03:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Queens-University-at-Gardner-Webb/532531"
-  },
-  {
-   "detail": "NCAA Delaware 76, Yale 58",
-   "detected_at": "2026-12-05 13:02:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Yale-at-Delaware/540195"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 06:51:09"
   },
   "SCORES": {
-   "count": 21386,
-   "last": "2026-12-10 14:12:25"
+   "count": 21388,
+   "last": "2026-12-10 16:20:58"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T16:11:22",
- "total": 60549
+ "generated_at": "2026-12-10T16:21:05",
+ "total": 60551
 }
