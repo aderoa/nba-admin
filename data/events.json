@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Terance Mann  ~ number: - -> 3",
+   "detected_at": "2026-12-11 13:13:00",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Terance_Mann"
+  },
+  {
+   "detail": "Michael Porter Jr.  ~ number: - -> 5",
+   "detected_at": "2026-12-11 13:13:00",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Michael_Porter_Jr."
+  },
+  {
+   "detail": "Jordan Poole  ~ number: - -> 12",
+   "detected_at": "2026-12-11 13:13:00",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Poole"
+  },
+  {
+   "detail": "Trey Murphy III  ~ number: - -> 7",
+   "detected_at": "2026-12-11 13:13:00",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Trey_Murphy_III"
+  },
+  {
+   "detail": "Euroleague Panathinaikos 83, Olympiacos 76",
+   "detected_at": "2026-12-11 13:12:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Olympiacos-at-Panathinaikos/526931"
+  },
+  {
    "detail": "Otis Livingston II  ~ number: 11 -> 00",
    "detected_at": "2026-12-11 12:28:25",
    "source": "WIKI",
@@ -10289,41 +10324,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League BC Kalev Cramo 99, BK Liepaja 70",
-   "detected_at": "2026-12-06 02:17:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/BK-Liepaja-at-BC-Kalev-Cramo/540741"
-  },
-  {
-   "detail": "Kosovo FBK KB Trepca Mitrovice 97, Vellaznimi Gjakove 67",
-   "detected_at": "2026-12-06 02:17:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/KB-Trepca-Mitrovice-at-Vellaznimi-Gjakove/535927"
-  },
-  {
-   "detail": "Kosovo FBK + Wayne Arnold → Vellaznimi Gjakove",
-   "detected_at": "2026-12-06 02:17:34",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Kosovo FBK ~ MOVED Johnny Hughes III → Vellaznimi Gjakove (from Slavia Kosice)",
-   "detected_at": "2026-12-06 02:17:34",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "NCAA UNC Wilmington 87, Valparaiso 77",
-   "detected_at": "2026-12-06 01:10:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Valparaiso-at-UNC-Wilmington/543754"
   }
  ],
  "feeds": {
@@ -10352,8 +10352,8 @@
    "last": "2026-12-11 11:42:16"
   },
   "SCORES": {
-   "count": 21468,
-   "last": "2026-12-11 11:42:20"
+   "count": 21469,
+   "last": "2026-12-11 13:12:52"
   },
   "SHEETS": {
    "count": 5446,
@@ -10364,14 +10364,14 @@
    "last": "2026-12-11 10:24:24"
   },
   "WIKI": {
-   "count": 11112,
-   "last": "2026-12-11 12:28:25"
+   "count": 11116,
+   "last": "2026-12-11 13:13:00"
   },
   "WIKIWATCH": {
    "count": 748,
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T13:05:24",
- "total": 60799
+ "generated_at": "2026-12-11T13:13:09",
+ "total": 60804
 }
