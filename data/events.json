@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA California 77, Southeastern Louisiana 62",
+   "detected_at": "2026-12-10 21:01:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650406"
+  },
+  {
    "detail": "NCAA Utah Tech 110, Justice 79",
    "detected_at": "2026-12-10 20:40:38",
    "source": "SCORES",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Dragons-Rhoendorf-at-TSV-Oberhaching-Tropics/525748"
-  },
-  {
-   "detail": "German Pro B SC Itzehoe Eagles 85, SSV lok Bernau Alba 73",
-   "detected_at": "2026-12-05 14:06:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/SC-Itzehoe-Eagles-at-SSV-lok-Bernau-Alba/525571"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 18:35:45"
   },
   "SCORES": {
-   "count": 21418,
-   "last": "2026-12-10 20:40:38"
+   "count": 21419,
+   "last": "2026-12-10 21:01:04"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T21:00:47",
- "total": 60584
+ "generated_at": "2026-12-10T21:02:46",
+ "total": 60585
 }
