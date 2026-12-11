@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "SAC  CHANGED Plumlee, Mason  -  TEAM SALARY CAP REPORT\n       -  SACRAMENTO KINGS: 2 - REST OF SEASON -> 7 - WAIVED, col4: 3333333.3333333335 -> -, col5: 3333333.3333333335 -> -, col9: 8806390.667 -> 2139724",
+   "detected_at": "2026-12-11 12:12:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col4: 130206065.7 -> 126872732.3, col5: 52163446.67 -> 48830113.33, col9: 478152149.3 -> 471485482.6",
+   "detected_at": "2026-12-11 12:12:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Players Under Contract  -  col3: 194793947 -> 192654223, col4: 126872732.3 -> 123539399, col5: 48830113.33 -> 45496780",
+   "detected_at": "2026-12-11 12:12:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Rest of Season Contracts  -  col3: 4110523 -> 1970799, col4: 3333333.333 -> 0, col5: 3333333.333 -> 0",
+   "detected_at": "2026-12-11 12:12:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Waived Contracts  -  col3: 3333333.333 -> 5473057.333",
+   "detected_at": "2026-12-11 12:12:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Avg, Salary (Mean) (ALL Compensation Obligations)  -  col6: 15 -> 14",
+   "detected_at": "2026-12-11 12:12:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Avg, Salary (Mean) (No 10-Day K's)  -  col6: 0 -> 1",
+   "detected_at": "2026-12-11 12:12:20",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "SAC  CHANGED Plumlee, Mason  -  col4: - -> 3333333.3333333335, col5: - -> 3333333.3333333335, col9: 2139724 -> 8806390.667",
    "detected_at": "2026-12-11 12:10:21",
    "source": "SHEETS",
@@ -10288,55 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/New-Mexico-State-at-New-Mexico/542570"
-  },
-  {
-   "detail": "NCAA Michigan State 77, Drake 67",
-   "detected_at": "2026-12-06 01:09:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Drake-at-Michigan-State/543075"
-  },
-  {
-   "detail": "Brazilian NBB Minas 96, Sao Jose Unimed Vinac 66",
-   "detected_at": "2026-12-06 01:09:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Sao-Jose-Unimed-Vinac-at-Minas/545346"
-  },
-  {
-   "detail": "Brazilian NBB Franca 90, Pato Basquete 69",
-   "detected_at": "2026-12-06 01:09:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Franca-at-Pato-Basquete/545345"
-  },
-  {
-   "detail": "Brazilian NBB ~ MOVED Shaquille Johnson → Franca (from Lobos Plateados)",
-   "detected_at": "2026-12-06 01:09:05",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Brazilian NBB + Ryan Gustavo Cardoso Leite → Pato Basquete",
-   "detected_at": "2026-12-06 01:09:05",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Argentinian Liga A Club Athletico Platense 75, Racing de Chivilcoy 72",
-   "detected_at": "2026-12-06 01:09:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Racing-de-Chivilcoy-at-Club-Athletico-Platense/545768"
-  },
-  {
-   "detail": "Argentinian Liga A ~ MOVED Charles Mitchell → Club Athletico Platense (from Gambusinos)",
-   "detected_at": "2026-12-06 01:09:00",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10369,8 +10362,8 @@
    "last": "2026-12-11 11:42:20"
   },
   "SHEETS": {
-   "count": 5433,
-   "last": "2026-12-11 12:10:21"
+   "count": 5440,
+   "last": "2026-12-11 12:12:20"
   },
   "TRANSACTIONS": {
    "count": 731,
@@ -10385,6 +10378,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T12:10:32",
- "total": 60785
+ "generated_at": "2026-12-11T12:12:27",
+ "total": 60792
 }
