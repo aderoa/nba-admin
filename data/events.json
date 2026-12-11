@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Osceola Magic 100, Texas Legends 96",
+   "detected_at": "2026-12-11 13:36:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Spanish ACB CB Girona 101, Siblo San Pablo Burgos 99",
    "detected_at": "2026-12-11 13:30:59",
    "source": "SCORES",
@@ -10317,13 +10324,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/TNT-Towers-at-Gimle-BBK/531764"
-  },
-  {
-   "detail": "Norwegian BLNO Tromso Storm 100, Nidaros Jets 83",
-   "detected_at": "2026-12-06 02:17:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Nidaros-Jets-at-Tromso-Storm/531762"
   }
  ],
  "feeds": {
@@ -10353,7 +10353,7 @@
   },
   "SCORES": {
    "count": 21470,
-   "last": "2026-12-11 13:30:59"
+   "last": "2026-12-11 13:36:57"
   },
   "SHEETS": {
    "count": 5446,
@@ -10372,6 +10372,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T13:36:32",
+ "generated_at": "2026-12-11T13:37:47",
  "total": 60805
 }
