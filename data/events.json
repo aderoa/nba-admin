@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague KK Partizan 83, Barca 76",
+   "detected_at": "2026-12-11 13:57:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Barca-at-KK-Partizan/526934"
+  },
+  {
    "detail": "Euroleague Virtus Bologna 100, Maccabi FOX Tel Aviv 87",
    "detected_at": "2026-12-11 13:42:39",
    "source": "SCORES",
@@ -10317,13 +10324,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Norwegian BLNO Centrum Tigers 88, Baerum Basket 71",
-   "detected_at": "2026-12-06 02:18:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Baerum-Basket-at-Centrum-Tigers/531763"
   }
  ],
  "feeds": {
@@ -10352,8 +10352,8 @@
    "last": "2026-12-11 11:42:16"
   },
   "SCORES": {
-   "count": 21471,
-   "last": "2026-12-11 13:42:39"
+   "count": 21472,
+   "last": "2026-12-11 13:57:24"
   },
   "SHEETS": {
    "count": 5446,
@@ -10372,6 +10372,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T13:50:29",
- "total": 60806
+ "generated_at": "2026-12-11T13:59:47",
+ "total": 60807
 }
