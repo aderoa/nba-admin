@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA TOR 130, MIL 119",
+   "detected_at": "2026-12-10 19:44:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022601221"
+  },
+  {
    "detail": "NCAA St Thomas 82, UNC Asheville 75",
    "detected_at": "2026-12-10 19:38:30",
    "source": "SCORES",
@@ -10410,13 +10417,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Sigortamnet-iLab-Bakiroy-at-Kahramanmaras-Kipas-Istiklal/534826"
-  },
-  {
-   "detail": "Turkish BSL Merkezefendi Belediyesi Denizli Basket 96, Bursaspor 94",
-   "detected_at": "2026-12-05 14:05:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Bursaspor-at-Merkezefendi-Belediyesi-Denizli-Basket/542240"
   }
  ],
  "feeds": {
@@ -10445,8 +10445,8 @@
    "last": "2026-12-10 18:35:45"
   },
   "SCORES": {
-   "count": 21412,
-   "last": "2026-12-10 19:38:30"
+   "count": 21413,
+   "last": "2026-12-10 19:44:20"
   },
   "SHEETS": {
    "count": 5372,
@@ -10465,6 +10465,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T19:38:40",
- "total": 60578
+ "generated_at": "2026-12-10T19:47:31",
+ "total": 60579
 }
