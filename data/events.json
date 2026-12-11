@@ -1,6 +1,24 @@
 {
  "events": [
   {
+   "detail": "SAC  CHANGED Plumlee, Mason  -  col3: 2139724.0 -> 564398.8333, col9: 2139724 -> 564398.8333",
+   "detected_at": "2026-12-11 12:13:38",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 216929733.3 -> 215354408.2, col9: 471485482.6 -> 469910157.4",
+   "detected_at": "2026-12-11 12:13:38",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "SAC  CHANGED Waived Contracts  -  col3: 5473057.333 -> 3897732.167",
+   "detected_at": "2026-12-11 12:13:38",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "SAC  CHANGED Plumlee, Mason  -  TEAM SALARY CAP REPORT\n       -  SACRAMENTO KINGS: 2 - REST OF SEASON -> 7 - WAIVED, col4: 3333333.3333333335 -> -, col5: 3333333.3333333335 -> -, col9: 8806390.667 -> 2139724",
    "detected_at": "2026-12-11 12:12:20",
    "source": "SHEETS",
@@ -10309,27 +10327,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Milwaukee-at-Northern-Illinois/539122"
-  },
-  {
-   "detail": "NCAA Ohio 91, Central Michigan 77",
-   "detected_at": "2026-12-06 01:10:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Ohio-at-Central-Michigan/532007"
-  },
-  {
-   "detail": "NCAA Fresno State 87, Southern 69",
-   "detected_at": "2026-12-06 01:09:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/Southern-at-Fresno-State/544343"
-  },
-  {
-   "detail": "NCAA New Mexico 72, New Mexico State 64",
-   "detected_at": "2026-12-06 01:09:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-05/New-Mexico-State-at-New-Mexico/542570"
   }
  ],
  "feeds": {
@@ -10362,8 +10359,8 @@
    "last": "2026-12-11 11:42:20"
   },
   "SHEETS": {
-   "count": 5440,
-   "last": "2026-12-11 12:12:20"
+   "count": 5443,
+   "last": "2026-12-11 12:13:38"
   },
   "TRANSACTIONS": {
    "count": 731,
@@ -10378,6 +10375,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T12:12:27",
- "total": 60792
+ "generated_at": "2026-12-11T12:13:45",
+ "total": 60795
 }
