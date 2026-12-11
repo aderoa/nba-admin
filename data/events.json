@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Trey Murphy III  ~ team: New Orleans Pelicans -> Brooklyn Nets",
+   "detected_at": "2026-12-10 21:38:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Trey_Murphy_III"
+  },
+  {
+   "detail": "Trey Murphy III  ~ CAREER  + Brooklyn Nets",
+   "detected_at": "2026-12-10 21:38:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Trey_Murphy_III"
+  },
+  {
    "detail": "NCAA California 77, Southeastern Louisiana 62",
    "detected_at": "2026-12-10 21:01:04",
    "source": "SCORES",
@@ -10403,20 +10417,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "German Pro B Baskets Juniors TSG Westerstede 82, Art Giants Dusseldorf 76",
-   "detected_at": "2026-12-05 14:06:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Baskets-Juniors-TSG-Westerstede-at-Art-Giants-Dusseldorf/525573"
-  },
-  {
-   "detail": "German Pro B TSV Oberhaching Tropics 88, Dragons Rhoendorf 80",
-   "detected_at": "2026-12-05 14:06:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Dragons-Rhoendorf-at-TSV-Oberhaching-Tropics/525748"
   }
  ],
  "feeds": {
@@ -10457,14 +10457,14 @@
    "last": "2026-12-08 14:21:27"
   },
   "WIKI": {
-   "count": 11075,
-   "last": "2026-12-10 13:40:24"
+   "count": 11077,
+   "last": "2026-12-10 21:38:26"
   },
   "WIKIWATCH": {
    "count": 748,
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-10T21:29:24",
- "total": 60585
+ "generated_at": "2026-12-10T21:38:30",
+ "total": 60587
 }
