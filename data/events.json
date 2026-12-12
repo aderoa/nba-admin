@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Spanish ACB Real Madrid 126, Rio Breogan 104",
+   "detected_at": "2026-12-12 14:00:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Real-Madrid-at-Rio-Breogan/533511"
+  },
+  {
+   "detail": "NCAA Illinois Chicago 74, Milwaukee 68",
+   "detected_at": "2026-12-12 14:00:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651788"
+  },
+  {
    "detail": "G League Wisconsin Herd 128, Motor City Cruise 125",
    "detected_at": "2026-12-12 13:47:36",
    "source": "SCORES",
@@ -10311,20 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/KK-Madzari-at-KK-Kumanovo/545410"
-  },
-  {
-   "detail": "Macedonian Superleague + Karlo Dimevski → KK Madzari",
-   "detected_at": "2026-12-06 12:30:35",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Bosnian BiH Liga KK Slavija 76, Borac Nektar 70",
-   "detected_at": "2026-12-06 12:30:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/KK-Slavija-at-Borac-Nektar/540973"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 13:07:32"
   },
   "SCORES": {
-   "count": 21592,
-   "last": "2026-12-12 13:47:36"
+   "count": 21594,
+   "last": "2026-12-12 14:00:42"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T13:58:46",
- "total": 61045
+ "generated_at": "2026-12-12T14:01:29",
+ "total": 61047
 }
