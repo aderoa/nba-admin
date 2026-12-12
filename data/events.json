@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA UC Irvine 89, Northern Iowa 79",
+   "detected_at": "2026-12-11 21:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652304"
+  },
+  {
+   "detail": "NCAA Oregon State 117, Lamar 90",
+   "detected_at": "2026-12-11 21:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654743"
+  },
+  {
+   "detail": "NCAA San Diego State 81, Montana State 60",
+   "detected_at": "2026-12-11 21:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652071"
+  },
+  {
    "detail": "NCAA North Alabama 118, Cumberland TN 71",
    "detected_at": "2026-12-11 20:29:15",
    "source": "SCORES",
@@ -10311,27 +10332,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Tyson_Carter"
-  },
-  {
-   "detail": "Tyson Carter  ~ league: KLS ABA League EuroLeague -> Serbian SuperLeagie ABA League EuroLeague",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Tyson_Carter"
-  },
-  {
-   "detail": "Tyson Carter  ~ position: Shooting guard -> Shooting guard / point guard",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Tyson_Carter"
-  },
-  {
-   "detail": "Tyson Carter  ~ CAREER  + 2022–2025 Unicaja Málaga",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Tyson_Carter"
   }
  ],
  "feeds": {
@@ -10360,8 +10360,8 @@
    "last": "2026-12-11 18:11:46"
   },
   "SCORES": {
-   "count": 21522,
-   "last": "2026-12-11 20:29:15"
+   "count": 21525,
+   "last": "2026-12-11 21:15:48"
   },
   "SHEETS": {
    "count": 5446,
@@ -10380,6 +10380,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T21:14:52",
- "total": 60880
+ "generated_at": "2026-12-11T21:17:37",
+ "total": 60883
 }
