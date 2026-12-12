@@ -1,6 +1,664 @@
 {
  "events": [
   {
+   "detail": "NCAA San Diego 87, Prairie View AM 66",
+   "detected_at": "2026-12-12 08:34:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Prairie-View-AM-at-San-Diego/538040"
+  },
+  {
+   "detail": "Croatian A-1 Liga KK Zadar 85, KK Cibona 82",
+   "detected_at": "2026-12-12 08:34:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-10/KK-Zadar-at-KK-Cibona/539591"
+  },
+  {
+   "detail": "Austrian A Bundesliga Kufstein Towers 85, BC Hallmann Vienna 67",
+   "detected_at": "2026-12-12 08:34:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-10/Kufstein-Towers-at-BC-Hallmann-Vienna/534181"
+  },
+  {
+   "detail": "Austrian A Bundesliga ~ RETURN Kwemtochuckwu Asuzu → BC Hallmann Vienna (from Vienna U19)",
+   "detected_at": "2026-12-12 08:34:04",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Brazilian NBB Corinthians 89, Bauru 83",
+   "detected_at": "2026-12-12 08:33:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Bauru-at-Corinthians/545384"
+  },
+  {
+   "detail": "Brazilian NBB ~ MOVED Lucas Robinson → Bauru (from Mineros de Zacatecas)",
+   "detected_at": "2026-12-12 08:33:55",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Basketball Champions League Americas Quimsa 95, Aguada 66",
+   "detected_at": "2026-12-12 08:33:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Aguada-at-Quimsa/546729"
+  },
+  {
+   "detail": "Basketball Champions League Americas Minas 76, Ferrocarril Oeste Buenos Aires 75",
+   "detected_at": "2026-12-12 08:33:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Minas-at-Ferrocarril-Oeste-Buenos-Aires/546730"
+  },
+  {
+   "detail": "Spanish Primera FEB Palencia Baloncesto 97, Gipuzkoa Basket 46",
+   "detected_at": "2026-12-12 08:33:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Gipuzkoa-Basket-at-Palencia-Baloncesto/532949"
+  },
+  {
+   "detail": "Euroleague KK Partizan 83, Barca 76",
+   "detected_at": "2026-12-12 08:33:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Barca-at-KK-Partizan/526934"
+  },
+  {
+   "detail": "Euroleague Virtus Bologna 100, Maccabi FOX Tel Aviv 87",
+   "detected_at": "2026-12-12 08:33:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Maccabi-FOX-Tel-Aviv-at-Virtus-Bologna/526932"
+  },
+  {
+   "detail": "Euroleague Panathinaikos 83, Olympiacos 76",
+   "detected_at": "2026-12-12 08:33:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Olympiacos-at-Panathinaikos/526931"
+  },
+  {
+   "detail": "Serbian KLS KK Vojvodina Novi Sad 89, Borac Zemun 86",
+   "detected_at": "2026-12-12 08:33:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Borac-Zemun-at-KK-Vojvodina-Novi-Sad/545660"
+  },
+  {
+   "detail": "Hungarian NBIA SZTE Szedeak 69, Sopron KC 65",
+   "detected_at": "2026-12-12 08:33:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Sopron-KC-at-SZTE-Szedeak/535435"
+  },
+  {
+   "detail": "Hungarian NBIA KTE Duna Aszfalt 119, Egis Kormend 114",
+   "detected_at": "2026-12-12 08:33:01",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Egis-Kormend-at-KTE-Duna-Aszfalt/535437"
+  },
+  {
+   "detail": "Serbian KLS KK Sloboda Uzice 73, KK Dynamic 65",
+   "detected_at": "2026-12-12 08:32:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/KK-Sloboda-Uzice-at-KK-Dynamic/545662"
+  },
+  {
+   "detail": "Serbian KLS KK Sloga 84, KK Metalac Valjevo 83",
+   "detected_at": "2026-12-12 08:32:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/KK-Sloga-at-KK-Metalac-Valjevo/545659"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Urania Milano 72, Pasta Reggia JuveCaserta 64",
+   "detected_at": "2026-12-12 08:32:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Urania-Milano-at-Pasta-Reggia-JuveCaserta/529925"
+  },
+  {
+   "detail": "Danish Basketligaen Bakken Bears 95, Copenhagen Basketball 65",
+   "detected_at": "2026-12-12 08:32:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Bakken-Bears-at-Copenhagen-Basketball/531734"
+  },
+  {
+   "detail": "Danish Basketligaen + Atin Wright → Bakken Bears",
+   "detected_at": "2026-12-12 08:32:32",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Polish OBL Arriva Polski Cukier Torun 83, Icon Sea Czarni Slupsk 71",
+   "detected_at": "2026-12-12 08:32:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Icon-Sea-Czarni-Slupsk-at-Arriva-Polski-Cukier-Torun/531918"
+  },
+  {
+   "detail": "Polish OBL + Maksymilian Wilczek → Arriva Polski Cukier Torun",
+   "detected_at": "2026-12-12 08:32:25",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Spanish ACB BAXI Manresa 97, Lenovo Tenerife 91",
+   "detected_at": "2026-12-12 08:32:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/BAXI-Manresa-at-Lenovo-Tenerife/533510"
+  },
+  {
+   "detail": "Spanish ACB CB Girona 101, Siblo San Pablo Burgos 99",
+   "detected_at": "2026-12-12 08:32:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Siblo-San-Pablo-Burgos-at-CB-Girona/533509"
+  },
+  {
+   "detail": "Spanish Liga U Obradoiro Liga U 79, Lleida Liga U 68",
+   "detected_at": "2026-12-12 08:32:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Obradoiro-Liga-U-at-Lleida-Liga-U/541999"
+  },
+  {
+   "detail": "Spanish Liga U ~ RETURN Alexis Pou Blinnikov → Lleida Liga U (from Forca Lleida CE)",
+   "detected_at": "2026-12-12 08:32:06",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Spanish Liga U Joventut Liga U 103, Unicaja Liga U 69",
+   "detected_at": "2026-12-12 08:32:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Joventut-Liga-U-at-Unicaja-Liga-U/542000"
+  },
+  {
+   "detail": "Norwegian BLNO Gimle BBK 111, Nidaros Jets 80",
+   "detected_at": "2026-12-12 08:31:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Gimle-BBK-at-Nidaros-Jets/531767"
+  },
+  {
+   "detail": "Euroleague Dubai 103, Besiktas Icrypex 82",
+   "detected_at": "2026-12-12 08:31:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Besiktas-Icrypex-at-Dubai/526930"
+  },
+  {
+   "detail": "Spanish Liga U UCAM Murcia Liga U 69, BAXI Manresa Liga U 66",
+   "detected_at": "2026-12-12 08:31:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/UCAM-Murcia-Liga-U-at-BAXI-Manresa-Liga-U/541998"
+  },
+  {
+   "detail": "Georgian Super Liga Iverioni 102, VSA Telavi 74",
+   "detected_at": "2026-12-12 08:31:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Iverioni-at-VSA-Telavi/544032"
+  },
+  {
+   "detail": "Georgian Super Liga + Nugzar Butkhuzi → Iverioni",
+   "detected_at": "2026-12-12 08:31:28",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Georgian Super Liga + Giorgi Adamia → Iverioni",
+   "detected_at": "2026-12-12 08:31:28",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Japanese B.League Shinshu Brave Warriors 76, Osaka Evessa 72",
+   "detected_at": "2026-12-12 08:31:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Osaka-Evessa-at-Shinshu-Brave-Warriors/524902"
+  },
+  {
+   "detail": "Japanese B.League Ryukyu Golden Kings 106, Shimane Susanoo Magic 101",
+   "detected_at": "2026-12-12 08:31:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Ryukyu-Golden-Kings-at-Shimane-Susanoo-Magic/524904"
+  },
+  {
+   "detail": "Japanese B.League + Hiromu Kitagawa → Shimane Susanoo Magic",
+   "detected_at": "2026-12-12 08:31:14",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Japanese B.League Kyoto Hannaryz 92, Kobe Storks 82",
+   "detected_at": "2026-12-12 08:31:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Kobe-Storks-at-Kyoto-Hannaryz/524905"
+  },
+  {
+   "detail": "Australian NBL Melbourne 109, Tasmania 86",
+   "detected_at": "2026-12-12 08:31:01",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Tasmania-at-Melbourne/524461"
+  },
+  {
+   "detail": "Australian NBL Brisbane 107, Cairns 104",
+   "detected_at": "2026-12-12 08:30:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Brisbane-at-Cairns/524460"
+  },
+  {
+   "detail": "Reece Beekman  ~ team: Free agent -> Capital City Go-Go",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Reece_Beekman"
+  },
+  {
+   "detail": "Reece Beekman  ~ league: - -> NBA G League",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Reece_Beekman"
+  },
+  {
+   "detail": "Reece Beekman  ~ number: - -> 26",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Reece_Beekman"
+  },
+  {
+   "detail": "Reece Beekman  ~ CAREER  + 2026–present Capital City Go-Go",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Reece_Beekman"
+  },
+  {
+   "detail": "Killian Hayes  ~ position: Point guard -> Point guard / shooting guard",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Killian_Hayes"
+  },
+  {
+   "detail": "Killian Hayes  ~ CAREER  + 2025 Long Island Nets",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Killian_Hayes"
+  },
+  {
+   "detail": "Danny Wolf  ~ position: Power forward -> Power forward / center",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Danny_Wolf"
+  },
+  {
+   "detail": "Nathan Mensah  ~ team: San Diego Clippers -> Shanghai Sharks",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Nathan_Mensah"
+  },
+  {
+   "detail": "Nathan Mensah  ~ league: NBA G League -> CBA",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Nathan_Mensah"
+  },
+  {
+   "detail": "Nathan Mensah  ~ number: 16 -> -",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Nathan_Mensah"
+  },
+  {
+   "detail": "Nathan Mensah  ~ CAREER  + 2026 San Diego Clippers",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Nathan_Mensah"
+  },
+  {
+   "detail": "Nathan Mensah  ~ CAREER  + 2026–present Shanghai Sharks",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Nathan_Mensah"
+  },
+  {
+   "detail": "Mac McClung  ~ team: Bàsquet Girona -> Free Agent",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Mac_McClung"
+  },
+  {
+   "detail": "Mac McClung  ~ league: Liga ACB FIBA Europe Cup -> -",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Mac_McClung"
+  },
+  {
+   "detail": "Mac McClung  ~ number: 0 -> -",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Mac_McClung"
+  },
+  {
+   "detail": "Mac McClung  ~ CAREER  + 2026 Girona",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Mac_McClung"
+  },
+  {
+   "detail": "Jazian Gortman  ~ weight_lb: 184 -> 180",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jazian_Gortman"
+  },
+  {
+   "detail": "Jeff Ayres  ~ team: Indomables de Ciudad Juárez -> Free agent",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Ayres"
+  },
+  {
+   "detail": "Jeff Ayres  ~ league: Liga de Básquetbol Estatal de Chihuahua -> -",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Ayres"
+  },
+  {
+   "detail": "Jeff Ayres  ~ number: 12 -> -",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Ayres"
+  },
+  {
+   "detail": "Jeff Ayres  ~ height_in: 9 -> 10",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Ayres"
+  },
+  {
+   "detail": "Jeff Ayres  ~ CAREER  + 2025 Indomables de Ciudad Juárez",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Ayres"
+  },
+  {
+   "detail": "Zach Edey  ~ position: Centre -> Center",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Zach_Edey"
+  },
+  {
+   "detail": "Trevor Keels  ~ height_in: 3 -> 4",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Trevor_Keels"
+  },
+  {
+   "detail": "Trevor Keels  ~ weight_lb: 215 -> 224",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Trevor_Keels"
+  },
+  {
+   "detail": "Skal Labissière  ~ height_in: 10 -> 11",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Skal_Labissi%C3%A8re"
+  },
+  {
+   "detail": "Skal Labissière  ~ weight_lb: 235 -> 240",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Skal_Labissi%C3%A8re"
+  },
+  {
+   "detail": "Ognjen Jaramaz  ~ CAREER  + 2013–2018 Mega Vizura",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Ognjen_Jaramaz"
+  },
+  {
+   "detail": "Devon van Oostrum  ~ number: 7 -> 71",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Devon_van_Oostrum"
+  },
+  {
+   "detail": "Bastien Vautier  ~ CAREER  + 2022–2023 Lille Métropole",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Bastien_Vautier"
+  },
+  {
+   "detail": "Bastien Vautier  ~ CAREER  + 2025–2026 ASVEL",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Bastien_Vautier"
+  },
+  {
+   "detail": "Aleksa Radanov  ~ position: Small forward -> Power forward / small forward",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Aleksa_Radanov"
+  },
+  {
+   "detail": "Ahmet Can Duran  ~ team: Konya BB -> Göztepe",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
+  },
+  {
+   "detail": "Ahmet Can Duran  ~ league: - -> TBL",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
+  },
+  {
+   "detail": "Ahmet Can Duran  ~ career_start: 2014 -> 2016",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
+  },
+  {
+   "detail": "Ahmet Can Duran  ~ CAREER  + 2016–2018 Fenerbahçe",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
+  },
+  {
+   "detail": "Ahmet Can Duran  ~ CAREER  + 2018–2019 iLab Basketbol",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
+  },
+  {
+   "detail": "Ahmet Can Duran  ~ CAREER  + 2022–2023 Fenerbahçe Koleji",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
+  },
+  {
+   "detail": "Ahmet Can Duran  ~ CAREER  + 2024–2026 Konyaspor",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
+  },
+  {
+   "detail": "Ahmet Can Duran  ~ CAREER  + 2026–present Göztepe",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
+  },
+  {
+   "detail": "Brandis Raley-Ross  ~ team: Saigon Heat -> Dewa United Banten Elite",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Brandis_Raley-Ross"
+  },
+  {
+   "detail": "Brandis Raley-Ross  ~ league: VBA -> -",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Brandis_Raley-Ross"
+  },
+  {
+   "detail": "Brandis Raley-Ross  ~ number: 1 -> -",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Brandis_Raley-Ross"
+  },
+  {
+   "detail": "Brandis Raley-Ross  ~ CAREER  + 2026 Saigon Heat",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Brandis_Raley-Ross"
+  },
+  {
+   "detail": "Brandis Raley-Ross  ~ CAREER  + 2026–present Dewa United Banten Elite",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Brandis_Raley-Ross"
+  },
+  {
+   "detail": "Baba Miller  ~ team: Los Angeles Clippers -> San Diego Clippers",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Baba_Miller"
+  },
+  {
+   "detail": "Baba Miller  ~ league: NBA -> NBA G League",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Baba_Miller"
+  },
+  {
+   "detail": "Baba Miller  ~ CAREER  + 2026–present →San Diego Clippers",
+   "detected_at": "2026-12-12 08:30:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Baba_Miller"
+  },
+  {
+   "detail": "Adriatic League Liga ABA BC Igokea 78, Krka Novo Mesto 75",
+   "detected_at": "2026-12-12 08:24:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Krka-Novo-Mesto-at-BC-Igokea/537485"
+  },
+  {
+   "detail": "2026-12-11  Assigned: Moussa Cisse (Legends)",
+   "detected_at": "2026-12-12 08:22:59",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-11  Buyout: Nathan Mensah (Clippers)",
+   "detected_at": "2026-12-12 08:22:59",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-11  Waivers Cleared: Tae Dozier",
+   "detected_at": "2026-12-12 08:22:59",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-11  Assigned: Baba Miller (Clippers)",
+   "detected_at": "2026-12-12 08:22:59",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-11  Assigned: Bogoljub Markovic (Herd)",
+   "detected_at": "2026-12-12 08:22:59",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-11  Assigned: Kasparas Jakucionis (Herd)",
+   "detected_at": "2026-12-12 08:22:59",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-11  Recalled: Justin Edwards (Blue Coats)",
+   "detected_at": "2026-12-12 08:22:59",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
    "detail": "NCAA UC Irvine 89, Northern Iowa 79",
    "detected_at": "2026-12-11 22:47:43",
    "source": "SCORES",
@@ -631,13 +1289,6 @@
    "url": "https://en.wikipedia.org/wiki/Gabriel_Lundberg"
   },
   {
-   "detail": "Spanish ACB BAXI Manresa 97, Lenovo Tenerife 91",
-   "detected_at": "2026-12-11 14:15:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/BAXI-Manresa-at-Lenovo-Tenerife/533510"
-  },
-  {
    "detail": "2026-27 Veteran Signings  - REMOVED Mason Plumlee Sacramento Kings",
    "detected_at": "2026-12-11 14:01:16",
    "source": "DOCS",
@@ -680,32 +1331,11 @@
    "type": "ADDED"
   },
   {
-   "detail": "Euroleague KK Partizan 83, Barca 76",
-   "detected_at": "2026-12-11 13:57:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Barca-at-KK-Partizan/526934"
-  },
-  {
-   "detail": "Euroleague Virtus Bologna 100, Maccabi FOX Tel Aviv 87",
-   "detected_at": "2026-12-11 13:42:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Maccabi-FOX-Tel-Aviv-at-Virtus-Bologna/526932"
-  },
-  {
    "detail": "G League Osceola Magic 100, Texas Legends 96",
    "detected_at": "2026-12-11 13:36:57",
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "Spanish ACB CB Girona 101, Siblo San Pablo Burgos 99",
-   "detected_at": "2026-12-11 13:30:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Siblo-San-Pablo-Burgos-at-CB-Girona/533509"
   },
   {
    "detail": "Terance Mann  ~ number: - -> 3",
@@ -734,13 +1364,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Trey_Murphy_III"
-  },
-  {
-   "detail": "Euroleague Panathinaikos 83, Olympiacos 76",
-   "detected_at": "2026-12-11 13:12:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Olympiacos-at-Panathinaikos/526931"
   },
   {
    "detail": "Otis Livingston II  ~ number: 11 -> 00",
@@ -2118,13 +2741,6 @@
    "detected_at": "2026-12-11 10:24:24",
    "source": "TRANSACTIONS",
    "type": "Trade"
-  },
-  {
-   "detail": "Euroleague Dubai 103, Besiktas Icrypex 82",
-   "detected_at": "2026-12-11 10:23:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Besiktas-Icrypex-at-Dubai/526930"
   },
   {
    "detail": "Michael Porter Jr.  ~ team: Brooklyn Nets -> New Orlean Pelicans",
@@ -9709,629 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Neptunas-at-Siauliai/532752"
-  },
-  {
-   "detail": "Georgian Super Liga Kutaisi 106, Mega Tbilisi 88",
-   "detected_at": "2026-12-06 12:18:20",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Mega-Tbilisi-at-Kutaisi/544029"
-  },
-  {
-   "detail": "Chinese CBA Shandong 101, Jilin Northeast 99",
-   "detected_at": "2026-12-06 12:18:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Jilin-Northeast-at-Shandong/545073"
-  },
-  {
-   "detail": "Patty Mills  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Patty_Mills"
-  },
-  {
-   "detail": "Patty Mills  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Patty_Mills"
-  },
-  {
-   "detail": "Dalano Banton  ~ team: Dallas mavericks -> Texas Legends",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Dalano_Banton"
-  },
-  {
-   "detail": "Dalano Banton  ~ league: Mavericks NBA -> NBA G League",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Dalano_Banton"
-  },
-  {
-   "detail": "Armoni Brooks  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Armoni_Brooks"
-  },
-  {
-   "detail": "TyTy Washington Jr.  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/TyTy_Washington_Jr."
-  },
-  {
-   "detail": "TyTy Washington Jr.  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/TyTy_Washington_Jr."
-  },
-  {
-   "detail": "Yves Pons  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
-  },
-  {
-   "detail": "Yves Pons  ~ CAREER  + 2022–2023 ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
-  },
-  {
-   "detail": "Yves Pons  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2007–2014 ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2014–2015 Barcelona",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2018 Barcelona",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2019–2020 ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2023–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Thomas Heurtel  ~ league: Greek Basketball League -> GBL BCL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Thomas_Heurtel"
-  },
-  {
-   "detail": "Thomas Heurtel  ~ CAREER  + 2009–2011 LDLC ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Thomas_Heurtel"
-  },
-  {
-   "detail": "Thomas Heurtel  ~ CAREER  + 2021 LDLC ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Thomas_Heurtel"
-  },
-  {
-   "detail": "Thomas Heurtel  ~ CAREER  + 2025 Coruña",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Thomas_Heurtel"
-  },
-  {
-   "detail": "Thomas Heurtel  ~ CAREER  + 2025–2026 LDLC ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Thomas_Heurtel"
-  },
-  {
-   "detail": "Juhann Begarin  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Juhann_Begarin"
-  },
-  {
-   "detail": "Bodian Massa  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "Bodian Massa  ~ CAREER  + 2017–2022 Fos Provence Basket",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "Bodian Massa  ~ CAREER  + 2018–2019 →Saint-Chamond Basket",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "Bodian Massa  ~ CAREER  + 2024–2025 Bàsquet Manresa",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "Bodian Massa  ~ CAREER  + 2025–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "David Lighty  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/David_Lighty"
-  },
-  {
-   "detail": "David Lighty  ~ CAREER  + 2014–2016 ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/David_Lighty"
-  },
-  {
-   "detail": "David Lighty  ~ CAREER  + 2017–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/David_Lighty"
-  },
-  {
-   "detail": "Nick Weiler-Babb  ~ CAREER  + 2020–2025 Bayern Munich",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nick_Weiler-Babb"
-  },
-  {
-   "detail": "Nick Weiler-Babb  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nick_Weiler-Babb"
-  },
-  {
-   "detail": "Kyle Allman Jr.  ~ position: Point guard / shooting guard -> Shooting guard / point guard",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Kyle_Allman_Jr."
-  },
-  {
-   "detail": "Both Gach  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Both_Gach"
-  },
-  {
-   "detail": "Both Gach  ~ position: Small forward / power forward -> Small forward",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Both_Gach"
-  },
-  {
-   "detail": "Both Gach  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Both_Gach"
-  },
-  {
-   "detail": "Nate Sestina  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Nate_Sestina"
-  },
-  {
-   "detail": "Nate Sestina  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nate_Sestina"
-  },
-  {
-   "detail": "Hugo Besson  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Hugo Besson  ~ CAREER  + 2024 Varese",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Hugo Besson  ~ CAREER  + 2024–2025 Manisa",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Hugo Besson  ~ CAREER  + 2025–2026 Tofaş",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Hugo Besson  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:17:51",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "NBA MEM 102, POR 88",
-   "detected_at": "2026-12-06 11:49:21",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601204"
-  },
-  {
-   "detail": "Patty Mills  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 11:22:42",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Patty_Mills"
-  },
-  {
-   "detail": "Patty Mills  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 11:22:42",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Patty_Mills"
-  },
-  {
-   "detail": "Armoni Brooks  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 11:22:42",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Armoni_Brooks"
-  },
-  {
-   "detail": "Juhann Begarin  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 11:22:42",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Juhann_Begarin"
-  },
-  {
-   "detail": "Juhann Begarin  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 11:22:42",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Juhann_Begarin"
-  },
-  {
-   "detail": "Nick Weiler-Babb  ~ CAREER  + 2020–2025 FC Bayern Munich",
-   "detected_at": "2026-12-06 11:22:42",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nick_Weiler-Babb"
-  },
-  {
-   "detail": "Nick Weiler-Babb  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 11:22:42",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nick_Weiler-Babb"
-  },
-  {
-   "detail": "Myles Cale  ~ CAREER  + 2026 LDLC ASVEL",
-   "detected_at": "2026-12-06 11:22:42",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Myles_Cale"
-  },
-  {
-   "detail": "Taiwanese TPBL Hsinchu Toplus Lioneers 87, New Taipei CTBC DEA 78",
-   "detected_at": "2026-12-06 11:03:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://tpbl.basketball/schedule/27567"
-  },
-  {
-   "detail": "Tremont Waters  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Tremont_Waters"
-  },
-  {
-   "detail": "Tremont Waters  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Tremont_Waters"
-  },
-  {
-   "detail": "TyTy Washington Jr.  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/TyTy_Washington_Jr."
-  },
-  {
-   "detail": "TyTy Washington Jr.  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/TyTy_Washington_Jr."
-  },
-  {
-   "detail": "Yves Pons  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
-  },
-  {
-   "detail": "Yves Pons  ~ CAREER  + 2022–2023 LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
-  },
-  {
-   "detail": "Yves Pons  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
-  },
-  {
-   "detail": "Joel Bolomboy  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Joel_Bolomboy"
-  },
-  {
-   "detail": "Joel Bolomboy  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Joel_Bolomboy"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2007–2014 LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2014–2015 FC Barcelona",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2018 FC Barcelona",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2019–2020 LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Edwin Jackson (basketball)  ~ CAREER  + 2023–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
-  },
-  {
-   "detail": "Bodian Massa  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "Bodian Massa  ~ CAREER  + 2017–2022 Fos Provence",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "Bodian Massa  ~ CAREER  + 2018–2019 →Saint-Chamond",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "Bodian Massa  ~ CAREER  + 2024–2025 Manresa",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "Bodian Massa  ~ CAREER  + 2025–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bodian_Massa"
-  },
-  {
-   "detail": "David Lighty  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/David_Lighty"
-  },
-  {
-   "detail": "David Lighty  ~ CAREER  + 2014–2016 LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/David_Lighty"
-  },
-  {
-   "detail": "David Lighty  ~ CAREER  + 2017–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/David_Lighty"
-  },
-  {
-   "detail": "Nate Sestina  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Nate_Sestina"
-  },
-  {
-   "detail": "Nate Sestina  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nate_Sestina"
-  },
-  {
-   "detail": "Hugo Besson  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Hugo Besson  ~ CAREER  + 2024 OpenjobMetis Varese",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Hugo Besson  ~ CAREER  + 2024–2025 Glint Manisa",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Hugo Besson  ~ CAREER  + 2025–2026 Tofaş Bursa",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Hugo Besson  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:44:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Hugo_Besson"
-  },
-  {
-   "detail": "Both Gach  ~ team: ASVEL -> LDLC ASVEL",
-   "detected_at": "2026-12-06 10:17:54",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Both_Gach"
-  },
-  {
-   "detail": "Both Gach  ~ CAREER  + 2026–present LDLC ASVEL",
-   "detected_at": "2026-12-06 10:17:54",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Both_Gach"
-  },
-  {
-   "detail": "Jordan Nwora  ~ 76982: team -> Crvena zvezda",
-   "detected_at": "2026-12-06 10:00:55",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Crvena zvezda Meridianbet"
-  },
-  {
-   "detail": "Jordan Nwora  ~ 76982: league -> KLS ABA League EuroLeague",
-   "detected_at": "2026-12-06 10:00:55",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Serbian SuperLeague ABA League EuroLeague"
   }
  ],
  "feeds": {
@@ -10344,8 +10337,8 @@
    "last": "2026-12-04 15:23:24"
   },
   "GLEAGUE": {
-   "count": 1495,
-   "last": "2026-12-11 10:24:32"
+   "count": 1502,
+   "last": "2026-12-12 08:22:59"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10356,12 +10349,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12445,
-   "last": "2026-12-11 22:46:43"
+   "count": 12453,
+   "last": "2026-12-12 08:34:04"
   },
   "SCORES": {
-   "count": 21539,
-   "last": "2026-12-11 22:47:43"
+   "count": 21565,
+   "last": "2026-12-12 08:34:51"
   },
   "SHEETS": {
    "count": 5446,
@@ -10372,14 +10365,14 @@
    "last": "2026-12-11 10:24:24"
   },
   "WIKI": {
-   "count": 11132,
-   "last": "2026-12-11 22:22:26"
+   "count": 11180,
+   "last": "2026-12-12 08:30:43"
   },
   "WIKIWATCH": {
    "count": 748,
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T23:12:47",
- "total": 60904
+ "generated_at": "2026-12-12T08:34:59",
+ "total": 60993
 }
