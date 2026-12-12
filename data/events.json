@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Adam Flagler  ~ number: 14 -> 11",
+   "detected_at": "2026-12-11 18:34:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Adam_Flagler"
+  },
+  {
+   "detail": "NCAA Northern Kentucky 82, South Carolina State 76",
+   "detected_at": "2026-12-11 18:30:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654493"
+  },
+  {
    "detail": "NCAA Denver 81, Texas San Antonio 73",
    "detected_at": "2026-12-11 18:12:27",
    "source": "SCORES",
@@ -10313,18 +10327,6 @@
    "detected_at": "2026-12-06 09:44:41",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-05  Assigned: Nique Clifford (Blue)",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-05  Acquired from Player Pool: Cameron Parker (Hustle)",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10353,8 +10355,8 @@
    "last": "2026-12-11 18:11:46"
   },
   "SCORES": {
-   "count": 21497,
-   "last": "2026-12-11 18:12:27"
+   "count": 21498,
+   "last": "2026-12-11 18:30:32"
   },
   "SHEETS": {
    "count": 5446,
@@ -10365,14 +10367,14 @@
    "last": "2026-12-11 10:24:24"
   },
   "WIKI": {
-   "count": 11123,
-   "last": "2026-12-11 17:03:29"
+   "count": 11124,
+   "last": "2026-12-11 18:34:24"
   },
   "WIKIWATCH": {
    "count": 748,
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T18:25:43",
- "total": 60852
+ "generated_at": "2026-12-11T18:34:26",
+ "total": 60854
 }
