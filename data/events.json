@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Zion Williamson  ~ weight_lb: 277 -> 271",
+   "detected_at": "2026-12-12 10:04:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Zion_Williamson"
+  },
+  {
    "detail": "Bruno Fitipaldo  ~ league: Liga ACB -> Liga ACB EuroCup",
    "detected_at": "2026-12-12 09:40:10",
    "source": "WIKI",
@@ -10318,13 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Sokol-Srsni-Pisek-at-BK-JIP-Pardubice/527509"
-  },
-  {
-   "detail": "Czech NBL BK Opava 93, SLUNETA Usti nad Labem 85",
-   "detected_at": "2026-12-06 12:20:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/SLUNETA-Usti-nad-Labem-at-BK-Opava/527513"
   }
  ],
  "feeds": {
@@ -10365,14 +10365,14 @@
    "last": "2026-12-11 10:24:24"
   },
   "WIKI": {
-   "count": 11187,
-   "last": "2026-12-12 09:40:10"
+   "count": 11188,
+   "last": "2026-12-12 10:04:26"
   },
   "WIKIWATCH": {
    "count": 752,
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T09:54:54",
- "total": 61003
+ "generated_at": "2026-12-12T10:04:36",
+ "total": 61004
 }
