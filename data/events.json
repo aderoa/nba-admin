@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Notre Dame 88, Ohio State 85",
+   "detected_at": "2026-12-12 13:45:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652986"
+  },
+  {
    "detail": "Trey Murphy III  ~ position: Small forward / power forward -> Small forward",
    "detected_at": "2026-12-12 13:31:25",
    "source": "WIKI",
@@ -10318,13 +10325,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Bosnian BiH Liga + Kristijan Ateljevic → Borac Nektar",
-   "detected_at": "2026-12-06 12:30:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 13:07:32"
   },
   "SCORES": {
-   "count": 21590,
-   "last": "2026-12-12 13:30:48"
+   "count": 21591,
+   "last": "2026-12-12 13:45:34"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T13:44:27",
- "total": 61043
+ "generated_at": "2026-12-12T13:46:28",
+ "total": 61044
 }
