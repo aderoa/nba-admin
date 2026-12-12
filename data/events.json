@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Wisconsin Herd 128, Motor City Cruise 125",
+   "detected_at": "2026-12-12 13:47:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Notre Dame 88, Ohio State 85",
    "detected_at": "2026-12-12 13:45:34",
    "source": "SCORES",
@@ -10318,13 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/KK-Slavija-at-Borac-Nektar/540973"
-  },
-  {
-   "detail": "Bosnian BiH Liga + Pavle Djurdjevic → KK Slavija",
-   "detected_at": "2026-12-06 12:30:30",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 13:07:32"
   },
   "SCORES": {
-   "count": 21591,
-   "last": "2026-12-12 13:45:34"
+   "count": 21592,
+   "last": "2026-12-12 13:47:36"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T13:46:28",
- "total": 61044
+ "generated_at": "2026-12-12T13:55:31",
+ "total": 61045
 }
