@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Taiwanese TPBL New Taipei CTBC DEA 112, Taoyuan Taiwan Beer Leopards 105",
+   "detected_at": "2026-12-12 14:30:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://tpbl.basketball/schedule/27568"
+  },
+  {
+   "detail": "Taiwanese TPBL New Taipei Kings 111, Formosa Dreamers 103",
+   "detected_at": "2026-12-12 14:30:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://tpbl.basketball/schedule/27569"
+  },
+  {
    "detail": "NCAA Lindenwood 67, Northern Illinois 61",
    "detected_at": "2026-12-12 14:21:53",
    "source": "SCORES",
@@ -10311,20 +10325,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "1"
-  },
-  {
-   "detail": "Tremont Waters  ~ team: LDLC ASVEL -> ASVEL",
-   "detected_at": "2026-12-06 12:45:19",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Tremont_Waters"
-  },
-  {
-   "detail": "Tremont Waters  ~ CAREER  + 2026–present ASVEL",
-   "detected_at": "2026-12-06 12:45:19",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Tremont_Waters"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 13:07:32"
   },
   "SCORES": {
-   "count": 21613,
-   "last": "2026-12-12 14:21:53"
+   "count": 21615,
+   "last": "2026-12-12 14:30:20"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T14:27:48",
- "total": 61066
+ "generated_at": "2026-12-12T14:30:27",
+ "total": 61068
 }
