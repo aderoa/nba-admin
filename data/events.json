@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA North Alabama 118, Cumberland TN 71",
+   "detected_at": "2026-12-11 20:29:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Cumberland-TN-at-North-Alabama/544646"
+  },
+  {
    "detail": "NCAA Grand Canyon 84, Memphis 78",
    "detected_at": "2026-12-11 20:00:38",
    "source": "SCORES",
@@ -10325,13 +10332,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Tyson_Carter"
-  },
-  {
-   "detail": "Chris Jones (basketball, born 1993)  ~ league: KLS ABA League EuroLeague -> Serbian SuperLeague ABA League EuroLeague",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Chris_Jones_(basketball,_born_1993)"
   }
  ],
  "feeds": {
@@ -10360,8 +10360,8 @@
    "last": "2026-12-11 18:11:46"
   },
   "SCORES": {
-   "count": 21521,
-   "last": "2026-12-11 20:00:38"
+   "count": 21522,
+   "last": "2026-12-11 20:29:15"
   },
   "SHEETS": {
    "count": 5446,
@@ -10380,6 +10380,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T20:19:34",
- "total": 60879
+ "generated_at": "2026-12-11T20:29:32",
+ "total": 60880
 }
