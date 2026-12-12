@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA UC Irvine 89, Northern Iowa 79",
+   "detected_at": "2026-12-11 22:47:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Northern-Iowa-at-UC-Irvine/543871"
+  },
+  {
+   "detail": "NCAA San Diego State 81, Montana State 60",
+   "detected_at": "2026-12-11 22:47:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Montana-State-at-San-Diego-State/543105"
+  },
+  {
+   "detail": "French NM1 Vendee Challans Basket 100, Union Basket Chartres Masculin 62",
+   "detected_at": "2026-12-11 22:46:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Union-Basket-Chartres-Masculin-at-Vendee-Challans-Basket/535882"
+  },
+  {
+   "detail": "French NM1 + Allan Mendy → Union Basket Chartres Masculin",
+   "detected_at": "2026-12-11 22:46:43",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "Super League Basketball Leicester Riders 80, Surrey 89ers 77",
    "detected_at": "2026-12-11 22:46:17",
    "source": "SCORES",
@@ -160,20 +188,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Ray_McCallum_Jr."
-  },
-  {
-   "detail": "NCAA UC Irvine 89, Northern Iowa 79",
-   "detected_at": "2026-12-11 21:15:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652304"
-  },
-  {
-   "detail": "NCAA San Diego State 81, Montana State 60",
-   "detected_at": "2026-12-11 21:15:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652071"
   },
   {
    "detail": "NCAA North Alabama 118, Cumberland TN 71",
@@ -10318,20 +10332,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "Serbian SuperLeague ABA League EuroLeague"
-  },
-  {
-   "detail": "Chinese CBA Zhejiang Guangsha 95, Nanjing Tongxi Monkey King 93",
-   "detected_at": "2026-12-06 09:56:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Nanjing-Tongxi-Monkey-King-at-Zhejiang-Guangsha/545074"
-  },
-  {
-   "detail": "Japanese B.League Chiba Jets 113, Ibaraki Robots 109",
-   "detected_at": "2026-12-06 09:54:20",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Ibaraki-Robots-at-Chiba-Jets/524883"
   }
  ],
  "feeds": {
@@ -10356,12 +10356,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12444,
-   "last": "2026-12-11 18:11:46"
+   "count": 12445,
+   "last": "2026-12-11 22:46:43"
   },
   "SCORES": {
-   "count": 21538,
-   "last": "2026-12-11 22:46:17"
+   "count": 21539,
+   "last": "2026-12-11 22:47:43"
   },
   "SHEETS": {
    "count": 5446,
@@ -10380,6 +10380,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T22:46:35",
- "total": 60902
+ "generated_at": "2026-12-11T22:50:35",
+ "total": 60904
 }
