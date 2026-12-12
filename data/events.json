@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Grand Canyon 84, Memphis 78",
+   "detected_at": "2026-12-11 20:00:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654070"
+  },
+  {
    "detail": "G League College Park Skyhawks 141, Capital City Go-Go 110",
    "detected_at": "2026-12-11 19:50:07",
    "source": "SCORES",
@@ -10325,13 +10332,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Chris_Jones_(basketball,_born_1993)"
-  },
-  {
-   "detail": "Nick Weiler-Babb  ~ league: KLS ABA League EuroLeague -> Serbian SuperLeague ABA League EuroLeague",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Nick_Weiler-Babb"
   }
  ],
  "feeds": {
@@ -10360,8 +10360,8 @@
    "last": "2026-12-11 18:11:46"
   },
   "SCORES": {
-   "count": 21520,
-   "last": "2026-12-11 19:50:07"
+   "count": 21521,
+   "last": "2026-12-11 20:00:38"
   },
   "SHEETS": {
    "count": 5446,
@@ -10380,6 +10380,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T19:55:54",
- "total": 60878
+ "generated_at": "2026-12-11T20:05:42",
+ "total": 60879
 }
