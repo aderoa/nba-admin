@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "NCAA Denver 81, Texas San Antonio 73",
+   "detected_at": "2026-12-11 18:12:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Denver-at-Texas-San-Antonio/543106"
+  },
+  {
+   "detail": "NCAA Liberty 118, Kentucky Christian 47",
+   "detected_at": "2026-12-11 18:12:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Kentucky-Christian-at-Liberty/543760"
+  },
+  {
+   "detail": "NCAA Evansville 105, Brescia 62",
+   "detected_at": "2026-12-11 18:12:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Brescia-at-Evansville/543873"
+  },
+  {
+   "detail": "French NM1 Les Sables Vendee Basket 73, Pays de Fougeres 70",
+   "detected_at": "2026-12-11 18:11:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Pays-de-Fougeres-at-Les-Sables-Vendee-Basket/535881"
+  },
+  {
+   "detail": "French NM1 + Brandon Averette → Les Sables Vendee Basket",
+   "detected_at": "2026-12-11 18:11:46",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 Union Rennes Basket 99, Toulouse Basket Club 69",
+   "detected_at": "2026-12-11 18:11:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Toulouse-Basket-Club-at-Union-Rennes-Basket/535880"
+  },
+  {
+   "detail": "French NM1 JSA Bordeaux Basket 78, Etoile Angers Basket 64",
+   "detected_at": "2026-12-11 18:11:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/JSA-Bordeaux-Basket-at-Etoile-Angers-Basket/535878"
+  },
+  {
+   "detail": "Cypriot Division A Proteas EKA AEL 83, Frederick Achilleas Kaimakliou 61",
+   "detected_at": "2026-12-11 18:11:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Proteas-EKA-AEL-at-Frederick-Achilleas-Kaimakliou/542076"
+  },
+  {
+   "detail": "Cypriot Division A + Giorgos Mouskis → Proteas EKA AEL",
+   "detected_at": "2026-12-11 18:11:21",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "NCAA Columbia 88, Army West Point 82",
    "detected_at": "2026-12-11 18:00:25",
    "source": "SCORES",
@@ -877,13 +940,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://drive.google.com/file/d/1fRX7CfdPVQtU4gwpEvsYvV2szfJTAvE8/view"
-  },
-  {
-   "detail": "NCAA Denver 81, Texas San Antonio 73",
-   "detected_at": "2026-12-11 11:15:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655773"
   },
   {
    "detail": "Basketball Champions League Americas Penarol 91, Ferrocarril Oeste Buenos Aires 81",
@@ -10269,54 +10325,6 @@
    "detected_at": "2026-12-06 09:44:41",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-05  Buyout: Chris Livingston (Go Go)",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-05  Waivers Cleared: Myron Amey",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-05  Waivers Cleared: Kebba Njie",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-05  Acquired from Player Pool: Kebba Njie (Legends)",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-05  Recalled: Nique Clifford (Blue)",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-05  Waived: Kebba Njie (Legends)",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-05  Waivers Cleared: Kebba Njie",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-06  Assigned: Johnny Furphy (Boom)",
-   "detected_at": "2026-12-06 09:44:41",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10341,12 +10349,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12442,
-   "last": "2026-12-11 16:03:58"
+   "count": 12444,
+   "last": "2026-12-11 18:11:46"
   },
   "SCORES": {
-   "count": 21491,
-   "last": "2026-12-11 18:00:25"
+   "count": 21497,
+   "last": "2026-12-11 18:12:27"
   },
   "SHEETS": {
    "count": 5446,
@@ -10365,6 +10373,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T18:03:42",
- "total": 60844
+ "generated_at": "2026-12-11T18:12:36",
+ "total": 60852
 }
