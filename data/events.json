@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA George Washington 77, Boston College 74",
+   "detected_at": "2026-12-12 11:30:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653599"
+  },
+  {
    "detail": "NCAA Villanova 60, Wisconsin 52",
    "detected_at": "2026-12-12 11:15:29",
    "source": "SCORES",
@@ -10318,13 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Lietuvos-Rytas-II-at-Kretingos-Kretinga/546505"
-  },
-  {
-   "detail": "Romanian Divizia A SCM Mozzart Bet Timisoara 104, CS Rapid Bucuresti 99",
-   "detected_at": "2026-12-06 12:21:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/SCM-Mozzart-Bet-Timisoara-at-CS-Rapid-Bucuresti/539028"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 08:34:04"
   },
   "SCORES": {
-   "count": 21567,
-   "last": "2026-12-12 11:15:29"
+   "count": 21568,
+   "last": "2026-12-12 11:30:30"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T11:28:28",
- "total": 61007
+ "generated_at": "2026-12-12T11:36:30",
+ "total": 61008
 }
