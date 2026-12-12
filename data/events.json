@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Columbia 88, Army West Point 82",
+   "detected_at": "2026-12-11 18:00:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649671"
+  },
+  {
    "detail": "Steffon Bradford  ~ position: Power forward / center -> -",
    "detected_at": "2026-12-11 17:03:29",
    "source": "WIKI",
@@ -10310,13 +10317,6 @@
    "detected_at": "2026-12-06 09:44:41",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "Taiwanese TPBL Kaohsiung Aquas 109, Formosa Dreamers 107",
-   "detected_at": "2026-12-06 02:29:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://tpbl.basketball/schedule/27566"
   }
  ],
  "feeds": {
@@ -10345,8 +10345,8 @@
    "last": "2026-12-11 16:03:58"
   },
   "SCORES": {
-   "count": 21490,
-   "last": "2026-12-11 16:04:11"
+   "count": 21491,
+   "last": "2026-12-11 18:00:25"
   },
   "SHEETS": {
    "count": 5446,
@@ -10365,6 +10365,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T17:59:23",
- "total": 60843
+ "generated_at": "2026-12-11T18:00:44",
+ "total": 60844
 }
