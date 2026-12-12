@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "NCAA Temple 72, St Bonaventure 68",
+   "detected_at": "2026-12-12 13:15:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656237"
+  },
+  {
+   "detail": "NCAA Southern Methodist 85, Minnesota 84",
+   "detected_at": "2026-12-12 13:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651157"
+  },
+  {
+   "detail": "NCAA Western Michigan 75, Toledo 66",
+   "detected_at": "2026-12-12 13:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649888"
+  },
+  {
+   "detail": "NCAA Tulane 79, Rhode Island 65",
+   "detected_at": "2026-12-12 13:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650915"
+  },
+  {
+   "detail": "NCAA Buffalo 73, Fort Wayne 45",
+   "detected_at": "2026-12-12 13:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651833"
+  },
+  {
+   "detail": "NCAA Stony Brook 77, La Salle 51",
+   "detected_at": "2026-12-12 13:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652020"
+  },
+  {
+   "detail": "NCAA Stonehill 72, UMass Lowell 66",
+   "detected_at": "2026-12-12 13:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652380"
+  },
+  {
+   "detail": "NCAA Vanderbilt 109, West Georgia 59",
+   "detected_at": "2026-12-12 13:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654468"
+  },
+  {
+   "detail": "NCAA Michigan State 83, Merrimack College 55",
+   "detected_at": "2026-12-12 13:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654981"
+  },
+  {
    "detail": "NCAA Dartmouth 87, New Hampshire 75",
    "detected_at": "2026-12-12 13:09:36",
    "source": "SCORES",
@@ -10262,69 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Tbilisi-State-University-at-Iverioni/544030"
-  },
-  {
-   "detail": "Georgian Super Liga + Mor Seck → Tbilisi State University",
-   "detected_at": "2026-12-06 12:30:17",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Lithuanian NKL Neptuans Akvaservis Klaipeda 90, Kauno LKKA Atletas 81",
-   "detected_at": "2026-12-06 12:30:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Kauno-LKKA-Atletas-at-Neptuans-Akvaservis-Klaipeda/546508"
-  },
-  {
-   "detail": "Lithuanian NKL Silute 82, Mazeikiai 77",
-   "detected_at": "2026-12-06 12:30:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Silute-at-Mazeikiai/546510"
-  },
-  {
-   "detail": "Romanian Divizia A BC CSU Sibiu 93, CSM Steaua Bucuresti 89",
-   "detected_at": "2026-12-06 12:30:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/CSM-Steaua-Bucuresti-at-BC-CSU-Sibiu/539026"
-  },
-  {
-   "detail": "Romanian Divizia A CSO Voluntari 105, SCM CSU Craiova 89",
-   "detected_at": "2026-12-06 12:29:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/CSO-Voluntari-at-SCM-CSU-Craiova/539029"
-  },
-  {
-   "detail": "Lithuanian NKL Telsiai 94, Jurbarko Jurbarkas Karys 85",
-   "detected_at": "2026-12-06 12:29:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Jurbarko-Jurbarkas-Karys-at-Telsiai/546511"
-  },
-  {
-   "detail": "Lithuanian NKL + Mintautas Bulanovas → Jurbarko Jurbarkas Karys",
-   "detected_at": "2026-12-06 12:29:46",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Czech NBL USK Praha 99, BK Loko Interconex Plzen 79",
-   "detected_at": "2026-12-06 12:29:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/BK-Loko-Interconex-Plzen-at-USK-Praha/527514"
-  },
-  {
-   "detail": "French Basketball Cup Le Mans Sarthe Basket 103, Nancy Basket 79",
-   "detected_at": "2026-12-06 12:29:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-02/Nancy-Basket-at-Le-Mans-Sarthe-Basket/546722"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 13:07:32"
   },
   "SCORES": {
-   "count": 21580,
-   "last": "2026-12-12 13:09:36"
+   "count": 21589,
+   "last": "2026-12-12 13:15:37"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T13:14:46",
- "total": 61031
+ "generated_at": "2026-12-12T13:16:46",
+ "total": 61040
 }
