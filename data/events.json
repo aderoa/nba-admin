@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Alabama 90, St Johns 83",
+   "detected_at": "2026-12-12 15:00:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651426"
+  },
+  {
    "detail": "NCAA Oral Roberts 68, Louisiana 67",
    "detected_at": "2026-12-12 14:46:12",
    "source": "SCORES",
@@ -10318,13 +10325,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "Phoenix Suns"
-  },
-  {
-   "detail": "Dejounte Murray  ~ 73136: number -> 5",
-   "detected_at": "2026-12-06 12:52:19",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "4"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 13:07:32"
   },
   "SCORES": {
-   "count": 21616,
-   "last": "2026-12-12 14:46:12"
+   "count": 21617,
+   "last": "2026-12-12 15:00:55"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T14:54:35",
- "total": 61073
+ "generated_at": "2026-12-12T15:03:33",
+ "total": 61074
 }
