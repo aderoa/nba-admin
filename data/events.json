@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Oral Roberts 68, Louisiana 67",
+   "detected_at": "2026-12-12 14:46:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649203"
+  },
+  {
    "detail": "Aleksa Radanov  ~ team: Free agent -> Satria Muda Bandung",
    "detected_at": "2026-12-12 14:40:26",
    "source": "WIKI",
@@ -10318,13 +10325,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "4"
-  },
-  {
-   "detail": "Deni Avdija  ~ 116938: position -> Small forward",
-   "detected_at": "2026-12-06 12:52:19",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Small forward / shooting guard"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 13:07:32"
   },
   "SCORES": {
-   "count": 21615,
-   "last": "2026-12-12 14:30:20"
+   "count": 21616,
+   "last": "2026-12-12 14:46:12"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T14:43:48",
- "total": 61072
+ "generated_at": "2026-12-12T14:46:32",
+ "total": 61073
 }
