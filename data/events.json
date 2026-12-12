@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "NCAA Northern Kentucky 82, South Carolina State 76",
+   "detected_at": "2026-12-11 19:21:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/South-Carolina-State-at-Northern-Kentucky/543104"
+  },
+  {
+   "detail": "NCAA Drake 85, North Carolina Central 67",
+   "detected_at": "2026-12-11 19:21:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/North-Carolina-Central-at-Drake/543872"
+  },
+  {
+   "detail": "NCAA NC State 80, UNC Greensboro 49",
+   "detected_at": "2026-12-11 19:21:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/UNC-Greensboro-at-NC-State/539135"
+  },
+  {
+   "detail": "NCAA Columbia 88, Army West Point 82",
+   "detected_at": "2026-12-11 19:21:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Army-West-Point-at-Columbia/533645"
+  },
+  {
+   "detail": "NCAA Tennessee State 70, Western Illinois 56",
+   "detected_at": "2026-12-11 19:21:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Tennessee-State-at-Western-Illinois/533390"
+  },
+  {
+   "detail": "Ángel Delgado  ~ number: - -> 31",
+   "detected_at": "2026-12-11 19:20:27",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/%C3%81ngel_Delgado"
+  },
+  {
+   "detail": "NCAA Purdue 90, Tennessee 63",
+   "detected_at": "2026-12-11 19:15:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653106"
+  },
+  {
    "detail": "Uruguayan LUB HEBRAICA Y MACABI 99, LARRAÑAGA 78",
    "detected_at": "2026-12-11 19:03:05",
    "source": "SCORES",
@@ -85,13 +134,6 @@
    "url": "https://en.wikipedia.org/wiki/Adam_Flagler"
   },
   {
-   "detail": "NCAA Northern Kentucky 82, South Carolina State 76",
-   "detected_at": "2026-12-11 18:30:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654493"
-  },
-  {
    "detail": "NCAA Denver 81, Texas San Antonio 73",
    "detected_at": "2026-12-11 18:12:27",
    "source": "SCORES",
@@ -153,13 +195,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "NCAA Columbia 88, Army West Point 82",
-   "detected_at": "2026-12-11 18:00:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649671"
   },
   {
    "detail": "Steffon Bradford  ~ position: Power forward / center -> -",
@@ -10297,41 +10332,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Jalen_Adams"
-  },
-  {
-   "detail": "Jalen Adams  ~ number: 4 -> -",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jalen_Adams"
-  },
-  {
-   "detail": "Jalen Adams  ~ CAREER  + 2026 Sichuan Blue Whales",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Jalen_Adams"
-  },
-  {
-   "detail": "Jalen Adams  ~ CAREER  + 2026–present Joventut Badalona",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Jalen_Adams"
-  },
-  {
-   "detail": "Ognjen Dobrić  ~ team: Crvena zvezda -> Crvena zvezda Meridianbet",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Ognjen_Dobri%C4%87"
-  },
-  {
-   "detail": "Ognjen Dobrić  ~ league: KLS ABA League EuroLeague -> Serbian SuperLeague ABA League EuroLeague",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Ognjen_Dobri%C4%87"
   }
  ],
  "feeds": {
@@ -10360,8 +10360,8 @@
    "last": "2026-12-11 18:11:46"
   },
   "SCORES": {
-   "count": 21508,
-   "last": "2026-12-11 19:03:05"
+   "count": 21512,
+   "last": "2026-12-11 19:21:46"
   },
   "SHEETS": {
    "count": 5446,
@@ -10372,14 +10372,14 @@
    "last": "2026-12-11 10:24:24"
   },
   "WIKI": {
-   "count": 11125,
-   "last": "2026-12-11 18:56:28"
+   "count": 11126,
+   "last": "2026-12-11 19:20:27"
   },
   "WIKIWATCH": {
    "count": 748,
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T19:11:28",
- "total": 60865
+ "generated_at": "2026-12-11T19:21:59",
+ "total": 60870
 }
