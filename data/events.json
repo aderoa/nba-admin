@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Kansas State 75, Wichita State 69",
+   "detected_at": "2026-12-11 19:30:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651620"
+  },
+  {
    "detail": "NCAA Northern Kentucky 82, South Carolina State 76",
    "detected_at": "2026-12-11 19:21:46",
    "source": "SCORES",
@@ -10325,13 +10332,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Jalen_Adams"
-  },
-  {
-   "detail": "Jalen Adams  ~ league: CBA -> Liga ACB Champions League",
-   "detected_at": "2026-12-06 09:51:57",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jalen_Adams"
   }
  ],
  "feeds": {
@@ -10360,8 +10360,8 @@
    "last": "2026-12-11 18:11:46"
   },
   "SCORES": {
-   "count": 21512,
-   "last": "2026-12-11 19:21:46"
+   "count": 21513,
+   "last": "2026-12-11 19:30:54"
   },
   "SHEETS": {
    "count": 5446,
@@ -10380,6 +10380,6 @@
    "last": "2026-12-10 13:18:05"
   }
  },
- "generated_at": "2026-12-11T19:29:48",
- "total": 60870
+ "generated_at": "2026-12-11T19:32:30",
+ "total": 60871
 }
