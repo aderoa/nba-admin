@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Dartmouth 87, New Hampshire 75",
+   "detected_at": "2026-12-12 12:00:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650288"
+  },
+  {
+   "detail": "NCAA Wagner 62, UMBC 51",
+   "detected_at": "2026-12-12 12:00:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656345"
+  },
+  {
    "detail": "NCAA George Washington 77, Boston College 74",
    "detected_at": "2026-12-12 11:30:30",
    "source": "SCORES",
@@ -10311,20 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Olimpas-Palangos-at-Omega-Tauras-Kauno/546504"
-  },
-  {
-   "detail": "Lithuanian NKL Vilkaviskio Perlas 87, Marijampole Suduva Arvi 83",
-   "detected_at": "2026-12-06 12:23:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Marijampole-Suduva-Arvi-at-Vilkaviskio-Perlas/546502"
-  },
-  {
-   "detail": "Lithuanian NKL Kretingos Kretinga 86, Lietuvos Rytas II 71",
-   "detected_at": "2026-12-06 12:23:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Lietuvos-Rytas-II-at-Kretingos-Kretinga/546505"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 08:34:04"
   },
   "SCORES": {
-   "count": 21568,
-   "last": "2026-12-12 11:30:30"
+   "count": 21570,
+   "last": "2026-12-12 12:00:27"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T11:59:04",
- "total": 61008
+ "generated_at": "2026-12-12T12:00:51",
+ "total": 61010
 }
