@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "G League Long Island Nets 117, Capital City Go-Go 115",
+   "detected_at": "2026-12-12 15:47:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "NCAA TCU 69, Clemson 53",
+   "detected_at": "2026-12-12 15:45:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650687"
+  },
+  {
+   "detail": "NCAA Southeast Missouri State 67, UMKC 66",
+   "detected_at": "2026-12-12 15:45:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656279"
+  },
+  {
    "detail": "BNXT League Okapi Aalstar 93, Rotterdam City Basketball 85",
    "detected_at": "2026-12-12 15:29:30",
    "source": "SCORES",
@@ -10304,27 +10325,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "Point guard"
-  },
-  {
-   "detail": "Micah Peavy  ~ 117378: league -> -",
-   "detected_at": "2026-12-06 12:53:14",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "NBA"
-  },
-  {
-   "detail": "Micah Peavy  ~ 117378: number -> -",
-   "detected_at": "2026-12-06 12:53:14",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "16"
-  },
-  {
-   "detail": "Moritz Wagner  ~ 75563: position -> Center / power forward",
-   "detected_at": "2026-12-06 12:53:10",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Center"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 15:29:03"
   },
   "SCORES": {
-   "count": 21632,
-   "last": "2026-12-12 15:29:30"
+   "count": 21634,
+   "last": "2026-12-12 15:47:05"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T15:42:48",
- "total": 61091
+ "generated_at": "2026-12-12T15:51:31",
+ "total": 61093
 }
