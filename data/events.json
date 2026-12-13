@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA Portland State 104, George Fox 53",
+   "detected_at": "2026-12-12 20:09:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/George-Fox-at-Portland-State/543117"
+  },
+  {
+   "detail": "NCAA Syracuse 91, Mercyhurst 51",
+   "detected_at": "2026-12-12 20:09:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Mercyhurst-at-Syracuse/530548"
+  },
+  {
+   "detail": "NCAA Troy 84, Mississippi University 74",
+   "detected_at": "2026-12-12 20:09:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Mississippi-University-at-Troy/544647"
+  },
+  {
+   "detail": "NCAA Michigan 90, Northwestern 74",
+   "detected_at": "2026-12-12 20:08:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Northwestern-at-Michigan/541156"
+  },
+  {
+   "detail": "NCAA San Francisco 64, Fresno State 52",
+   "detected_at": "2026-12-12 20:08:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/San-Francisco-at-Fresno-State/540232"
+  },
+  {
+   "detail": "NCAA Seton Hall 67, Rutgers 64",
+   "detected_at": "2026-12-12 20:08:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Seton-Hall-at-Rutgers/540237"
+  },
+  {
+   "detail": "NCAA TCU 69, Clemson 53",
+   "detected_at": "2026-12-12 20:08:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Clemson-at-TCU/538538"
+  },
+  {
+   "detail": "NCAA Brigham Young 98, Cal State Fullerton 57",
+   "detected_at": "2026-12-12 20:08:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Cal-State-Fullerton-at-Brigham-Young/539791"
+  },
+  {
    "detail": "South Korean KBL Changwon LG Sakers 94, Ulsan Mobis Phoebus 81",
    "detected_at": "2026-12-12 20:07:03",
    "source": "SCORES",
@@ -869,34 +925,6 @@
    "url": "https://www.ncaa.com/game/6652712"
   },
   {
-   "detail": "NCAA Brigham Young 98, Cal State Fullerton 57",
-   "detected_at": "2026-12-12 16:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649135"
-  },
-  {
-   "detail": "NCAA Michigan 90, Northwestern 74",
-   "detected_at": "2026-12-12 16:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654041"
-  },
-  {
-   "detail": "NCAA Seton Hall 67, Rutgers 64",
-   "detected_at": "2026-12-12 16:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655495"
-  },
-  {
-   "detail": "NCAA San Francisco 64, Fresno State 52",
-   "detected_at": "2026-12-12 16:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656297"
-  },
-  {
    "detail": "NCAA UNC Wilmington 78, Georgia Southern 68",
    "detected_at": "2026-12-12 16:15:42",
    "source": "SCORES",
@@ -904,25 +932,11 @@
    "url": "https://www.ncaa.com/game/6650585"
   },
   {
-   "detail": "NCAA Syracuse 91, Mercyhurst 51",
-   "detected_at": "2026-12-12 16:00:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654452"
-  },
-  {
    "detail": "G League Long Island Nets 117, Capital City Go-Go 115",
    "detected_at": "2026-12-12 15:47:05",
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "NCAA TCU 69, Clemson 53",
-   "detected_at": "2026-12-12 15:45:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650687"
   },
   {
    "detail": "NCAA Southeast Missouri State 67, UMKC 66",
@@ -10311,20 +10325,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "German Pro B SC Rist Wedel 75, Hertener Loewen Basketball 65",
-   "detected_at": "2026-12-06 21:09:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Hertener-Loewen-Basketball-at-SC-Rist-Wedel/525572"
-  },
-  {
-   "detail": "German Pro B + Mohamed Sillah → Hertener Loewen Basketball",
-   "detected_at": "2026-12-06 21:09:25",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 18:57:50"
   },
   "SCORES": {
-   "count": 21728,
-   "last": "2026-12-12 20:07:03"
+   "count": 21730,
+   "last": "2026-12-12 20:09:17"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T20:07:26",
- "total": 61214
+ "generated_at": "2026-12-12T20:11:33",
+ "total": 61216
 }
