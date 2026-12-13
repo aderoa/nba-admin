@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Creighton 73, Gonzaga 69",
+   "detected_at": "2026-12-12 21:31:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650222"
+  },
+  {
    "detail": "G League Rip City Remix 123, San Diego Clippers 119",
    "detected_at": "2026-12-12 21:21:18",
    "source": "SCORES",
@@ -10318,13 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/OpenJobMetis-Varese-at-Acqua-San-Bernardo-Cantu/529628"
-  },
-  {
-   "detail": "Italian Lega Basket Serie A ~ MOVED Kendal Coleman → Acqua San Bernardo Cantu (from ASP Promitheas Patras)",
-   "detected_at": "2026-12-06 21:11:11",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 18:57:50"
   },
   "SCORES": {
-   "count": 21742,
-   "last": "2026-12-12 21:21:18"
+   "count": 21743,
+   "last": "2026-12-12 21:31:17"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T21:26:43",
- "total": 61228
+ "generated_at": "2026-12-12T21:35:14",
+ "total": 61229
 }
