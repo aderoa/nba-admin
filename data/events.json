@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Utah 100, Abilene Christian 96",
+   "detected_at": "2026-12-13 14:45:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650346"
+  },
+  {
    "detail": "G League Wisconsin Herd 127, Motor City Cruise 122",
    "detected_at": "2026-12-13 14:16:47",
    "source": "SCORES",
@@ -10323,13 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://druga.aba-liga.com/match-live/13/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 KK Hercegovac Gajdobra 107, TFT Skopje 82",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/12/26/2"
   }
  ],
  "feeds": {
@@ -10358,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21875,
-   "last": "2026-12-13 14:16:47"
+   "count": 21876,
+   "last": "2026-12-13 14:45:45"
   },
   "SHEETS": {
    "count": 5446,
@@ -10378,6 +10378,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T14:45:34",
- "total": 61402
+ "generated_at": "2026-12-13T14:47:34",
+ "total": 61403
 }
