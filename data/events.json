@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "G League Wisconsin Herd 127, Motor City Cruise 122",
+   "detected_at": "2026-12-13 14:16:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Long Island Nets 107, Raptors 905 103",
+   "detected_at": "2026-12-13 14:16:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "NCAA Charlotte 102, Johnson C Smith 51",
+   "detected_at": "2026-12-13 14:14:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655924"
+  },
+  {
+   "detail": "NCAA West Virginia 89, Coppin State 47",
+   "detected_at": "2026-12-13 14:14:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652466"
+  },
+  {
+   "detail": "NCAA Grambling State 81, New Orleans 80",
+   "detected_at": "2026-12-13 14:14:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652946"
+  },
+  {
    "detail": "G League College Park Skyhawks 111, Capital City Go-Go 109",
    "detected_at": "2026-12-13 13:34:53",
    "source": "SCORES",
@@ -10295,41 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://druga.aba-liga.com/match-live/12/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 KK Dubrava Zagreb 90, Zlatibor Cajetina 76",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/24/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 Sencur Gorenjska Gradbena Druzba Kranj 89, Borac Zemun 68",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/17/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 KK Vojvodina Novi Sad 91, KK Mornar 71",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/18/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 ABS Primorje 1945 84, Basket Zivinice 61",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/23/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 MZT Skopje Aerodrom 84, ECE Triglav 54",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/21/26/2"
   }
  ],
  "feeds": {
@@ -10358,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21870,
-   "last": "2026-12-13 13:34:53"
+   "count": 21875,
+   "last": "2026-12-13 14:16:47"
   },
   "SHEETS": {
    "count": 5446,
@@ -10378,6 +10378,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T14:02:46",
- "total": 61397
+ "generated_at": "2026-12-13T14:21:33",
+ "total": 61402
 }
