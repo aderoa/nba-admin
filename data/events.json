@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA Virginia 92, Western Carolina 54",
+   "detected_at": "2026-12-13 12:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649552"
+  },
+  {
+   "detail": "NCAA Florida Gulf Coast 87, Alcorn State 76",
+   "detected_at": "2026-12-13 12:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652246"
+  },
+  {
+   "detail": "NCAA Navy 76, West Florida 73",
+   "detected_at": "2026-12-13 12:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649338"
+  },
+  {
+   "detail": "NCAA Virginia Tech 86, Radford 48",
+   "detected_at": "2026-12-13 12:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653481"
+  },
+  {
+   "detail": "NCAA Appalachian State 89, East Carolina 62",
+   "detected_at": "2026-12-13 12:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654365"
+  },
+  {
    "detail": "Spanish ACB Barca 112, Siblo San Pablo Burgos 82",
    "detected_at": "2026-12-13 12:00:52",
    "source": "SCORES",
@@ -10295,41 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://druga.aba-liga.com/match-live/5/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 KK Hercegovac Gajdobra 76, KK Podgorica 64",
-   "detected_at": "2026-12-07 17:28:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/3/26/2"
-  },
-  {
-   "detail": "Josh Hart  ~ position: Shooting guard / small forward -> Shooting guard",
-   "detected_at": "2026-12-07 17:27:42",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Josh_Hart"
-  },
-  {
-   "detail": "OG Anunoby  ~ position: Small forward / Power forward -> Small forward / power forward",
-   "detected_at": "2026-12-07 17:27:42",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/OG_Anunoby"
-  },
-  {
-   "detail": "Grant Williams (basketball)  ~ position: Power Forward/Small Forward -> Power forward",
-   "detected_at": "2026-12-07 17:03:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Grant_Williams_(basketball)"
-  },
-  {
-   "detail": "Otis Livingston II  ~ number: - -> 11",
-   "detected_at": "2026-12-07 17:03:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Otis_Livingston_II"
   }
  ],
  "feeds": {
@@ -10358,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21860,
-   "last": "2026-12-13 12:00:52"
+   "count": 21865,
+   "last": "2026-12-13 12:15:53"
   },
   "SHEETS": {
    "count": 5446,
@@ -10378,6 +10378,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T12:14:54",
- "total": 61387
+ "generated_at": "2026-12-13T12:16:48",
+ "total": 61392
 }
