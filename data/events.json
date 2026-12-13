@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Spanish ACB Barca 112, Siblo San Pablo Burgos 82",
+   "detected_at": "2026-12-13 12:00:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Barca-at-Siblo-San-Pablo-Burgos/533519"
+  },
+  {
    "detail": "Spanish ACB Valencia Basket 106, BAXI Manresa 76",
    "detected_at": "2026-12-13 11:15:47",
    "source": "SCORES",
@@ -10323,12 +10330,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Otis_Livingston_II"
-  },
-  {
-   "detail": "2026-12-07  Sacramento Kings waived forward Mason Plumlee.",
-   "detected_at": "2026-12-07 14:53:18",
-   "source": "TRANSACTIONS",
-   "type": "Waive"
   }
  ],
  "feeds": {
@@ -10357,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21859,
-   "last": "2026-12-13 11:15:47"
+   "count": 21860,
+   "last": "2026-12-13 12:00:52"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10378,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T12:00:28",
- "total": 61386
+ "generated_at": "2026-12-13T12:01:43",
+ "total": 61387
 }
