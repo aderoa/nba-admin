@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA New Mexico 92, Saint Marys 91",
+   "detected_at": "2026-12-12 18:30:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653471"
+  },
+  {
+   "detail": "NCAA Nebraska 83, Missouri 75",
+   "detected_at": "2026-12-12 18:30:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650053"
+  },
+  {
    "detail": "NCAA Marquette 73, Mississippi State 59",
    "detected_at": "2026-12-12 18:15:47",
    "source": "SCORES",
@@ -10311,20 +10325,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "Belarusian BPL ~ RETURN Nikita Leoshin → Tsmoki Minsk 2 (from Tsmoki Minsk III)",
-   "detected_at": "2026-12-06 18:51:28",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Belarusian BPL ~ RETURN Anton Poznyak → Tsmoki Minsk 2 (from Tsmoki Minsk III)",
-   "detected_at": "2026-12-06 18:51:28",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 17:49:02"
   },
   "SCORES": {
-   "count": 21692,
-   "last": "2026-12-12 18:15:47"
+   "count": 21694,
+   "last": "2026-12-12 18:30:46"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T18:24:25",
- "total": 61167
+ "generated_at": "2026-12-12T18:32:30",
+ "total": 61169
 }
