@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Montana 61, Cal Poly 60",
+   "detected_at": "2026-12-12 16:45:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655940"
+  },
+  {
    "detail": "NCAA Georgia State 85, Texas Southern 80",
    "detected_at": "2026-12-12 16:41:36",
    "source": "SCORES",
@@ -10318,13 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Louisiana-at-Tulane/539128"
-  },
-  {
-   "detail": "NCAA Saint Louis 98, Southeast Missouri State 73",
-   "detected_at": "2026-12-06 16:44:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Southeast-Missouri-State-at-Saint-Louis/532365"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 16:39:31"
   },
   "SCORES": {
-   "count": 21667,
-   "last": "2026-12-12 16:41:36"
+   "count": 21668,
+   "last": "2026-12-12 16:45:50"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T16:44:47",
- "total": 61128
+ "generated_at": "2026-12-12T16:46:59",
+ "total": 61129
 }
