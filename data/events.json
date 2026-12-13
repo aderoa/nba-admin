@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Richmond 87, Elon 68",
+   "detected_at": "2026-12-12 17:01:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653557"
+  },
+  {
    "detail": "NCAA Montana 61, Cal Poly 60",
    "detected_at": "2026-12-12 16:45:50",
    "source": "SCORES",
@@ -10318,13 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/North-Alabama-at-Charlotte/543084"
-  },
-  {
-   "detail": "NCAA Louisiana 78, Tulane 73",
-   "detected_at": "2026-12-06 16:44:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Louisiana-at-Tulane/539128"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 16:39:31"
   },
   "SCORES": {
-   "count": 21668,
-   "last": "2026-12-12 16:45:50"
+   "count": 21669,
+   "last": "2026-12-12 17:01:05"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T16:59:57",
- "total": 61129
+ "generated_at": "2026-12-12T17:01:50",
+ "total": 61130
 }
