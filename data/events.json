@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Syracuse 91, Mercyhurst 51",
+   "detected_at": "2026-12-12 16:00:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654452"
+  },
+  {
    "detail": "G League Long Island Nets 117, Capital City Go-Go 115",
    "detected_at": "2026-12-12 15:47:05",
    "source": "SCORES",
@@ -10318,13 +10325,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "Center"
-  },
-  {
-   "detail": "Malachi Smith  ~ 140069: position -> Shooting guard",
-   "detected_at": "2026-12-06 12:53:14",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Point guard"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 15:29:03"
   },
   "SCORES": {
-   "count": 21634,
-   "last": "2026-12-12 15:47:05"
+   "count": 21635,
+   "last": "2026-12-12 16:00:40"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T15:59:27",
- "total": 61093
+ "generated_at": "2026-12-12T16:01:25",
+ "total": 61094
 }
