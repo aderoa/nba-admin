@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA Presbyterian 73, Samford 57",
+   "detected_at": "2026-12-12 19:15:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655557"
+  },
+  {
+   "detail": "NCAA Duquesne 85, Canisius 67",
+   "detected_at": "2026-12-12 19:15:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650511"
+  },
+  {
+   "detail": "NCAA Loyola IL 69, IU Indy 66",
+   "detected_at": "2026-12-12 19:15:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652625"
+  },
+  {
+   "detail": "NCAA Southern Illinois 99, Little Rock 93",
+   "detected_at": "2026-12-12 19:15:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655469"
+  },
+  {
    "detail": "NCAA UC Santa Barbara 60, Yale 51",
    "detected_at": "2026-12-12 19:00:48",
    "source": "SCORES",
@@ -10297,34 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Sanen-Neophoenix-at-Link-Tochigi-Brex/524893"
-  },
-  {
-   "detail": "Japanese B.League Nagasaki Velca 91, Levanga Hokkaido 89",
-   "detected_at": "2026-12-06 21:08:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Levanga-Hokkaido-at-Nagasaki-Velca/524894"
-  },
-  {
-   "detail": "Japanese B.League Hitachi Sun Rockers 94, Aishin Sea Horses 83",
-   "detected_at": "2026-12-06 21:08:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Aishin-Sea-Horses-at-Hitachi-Sun-Rockers/524895"
-  },
-  {
-   "detail": "Japanese B.League ~ MOVED DeJon Jarreau → Hitachi Sun Rockers (from Toyota Alvark)",
-   "detected_at": "2026-12-06 21:08:02",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "D'Angelo Russell  ~ CAREER  + 2026 Shanghai Sharks",
-   "detected_at": "2026-12-06 19:36:40",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/D'Angelo_Russell"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 18:57:50"
   },
   "SCORES": {
-   "count": 21710,
-   "last": "2026-12-12 19:00:48"
+   "count": 21714,
+   "last": "2026-12-12 19:15:51"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T19:07:51",
- "total": 61196
+ "generated_at": "2026-12-12T19:17:30",
+ "total": 61200
 }
