@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA Marquette 73, Mississippi State 59",
+   "detected_at": "2026-12-12 18:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653825"
+  },
+  {
+   "detail": "NCAA Western Kentucky 89, UAB 68",
+   "detected_at": "2026-12-12 18:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652426"
+  },
+  {
+   "detail": "NCAA Iona 69, Colgate 48",
+   "detected_at": "2026-12-12 18:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653284"
+  },
+  {
+   "detail": "NCAA Marshall 115, Kentucky Christian 70",
+   "detected_at": "2026-12-12 18:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654661"
+  },
+  {
+   "detail": "NCAA Siena 104, Albany 72",
+   "detected_at": "2026-12-12 18:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654858"
+  },
+  {
    "detail": "NBA MEM 136, MIL 103",
    "detected_at": "2026-12-12 17:49:25",
    "source": "SCORES",
@@ -10290,41 +10325,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "Belarusian BPL ~ RETURN Nazar Zhdanyuk → Tsmoki Minsk 2 (from Tsmoki Minsk III)",
-   "detected_at": "2026-12-06 18:51:28",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Belarusian BPL ~ RETURN Artem Smargun → Tsmoki Minsk 2 (from Tsmoki Minsk III)",
-   "detected_at": "2026-12-06 18:51:28",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Belarusian BPL Tsmoki Minsk 111, Brest Region 62",
-   "detected_at": "2026-12-06 18:51:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Brest-Region-at-Tsmoki-Minsk/544967"
-  },
-  {
-   "detail": "Belarusian BPL ~ RETURN Alexander Oliferuk → Brest Region (from Brest Region II)",
-   "detected_at": "2026-12-06 18:51:22",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Belarusian BPL ~ RETURN Dmitry Kontsevich → Brest Region (from Brest Region II)",
-   "detected_at": "2026-12-06 18:51:22",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 17:49:02"
   },
   "SCORES": {
-   "count": 21687,
-   "last": "2026-12-12 17:49:25"
+   "count": 21692,
+   "last": "2026-12-12 18:15:47"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T18:15:46",
- "total": 61162
+ "generated_at": "2026-12-12T18:18:30",
+ "total": 61167
 }
