@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Eastern Kentucky 105, Lipscomb 103",
+   "detected_at": "2026-12-13 15:45:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654382"
+  },
+  {
    "detail": "NBA OKC 116, TOR 110",
    "detected_at": "2026-12-13 15:37:52",
    "source": "SCORES",
@@ -10323,13 +10330,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Renaldo_Balkman"
-  },
-  {
-   "detail": "K. J. McDaniels  ~ CAREER  + 2015–2016 → Rio Grande Valley Vipers",
-   "detected_at": "2026-12-07 19:29:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/K._J._McDaniels"
   }
  ],
  "feeds": {
@@ -10358,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21887,
-   "last": "2026-12-13 15:37:52"
+   "count": 21888,
+   "last": "2026-12-13 15:45:44"
   },
   "SHEETS": {
    "count": 5446,
@@ -10378,6 +10378,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T15:44:24",
- "total": 61414
+ "generated_at": "2026-12-13T15:52:33",
+ "total": 61415
 }
