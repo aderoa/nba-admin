@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Utah State 127, Winthrop 72",
+   "detected_at": "2026-12-12 21:00:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656104"
+  },
+  {
    "detail": "NCAA UConn 84, Kansas 77",
    "detected_at": "2026-12-12 20:15:51",
    "source": "SCORES",
@@ -10318,13 +10325,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Spanish Primera FEB Baloncesto Fuenlabrada 78, FIBWI Palma 70",
-   "detected_at": "2026-12-06 21:09:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Baloncesto-Fuenlabrada-at-FIBWI-Palma/532946"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 18:57:50"
   },
   "SCORES": {
-   "count": 21732,
-   "last": "2026-12-12 20:15:51"
+   "count": 21733,
+   "last": "2026-12-12 21:00:49"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T20:59:29",
- "total": 61218
+ "generated_at": "2026-12-12T21:01:33",
+ "total": 61219
 }
