@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "NCAA Hampton 86, Norfolk State 73",
+   "detected_at": "2026-12-12 16:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652712"
+  },
+  {
+   "detail": "NCAA Brigham Young 98, Cal State Fullerton 57",
+   "detected_at": "2026-12-12 16:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649135"
+  },
+  {
+   "detail": "NCAA Michigan 90, Northwestern 74",
+   "detected_at": "2026-12-12 16:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654041"
+  },
+  {
+   "detail": "NCAA Seton Hall 67, Rutgers 64",
+   "detected_at": "2026-12-12 16:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655495"
+  },
+  {
+   "detail": "NCAA San Francisco 64, Fresno State 52",
+   "detected_at": "2026-12-12 16:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656297"
+  },
+  {
+   "detail": "NCAA UNC Wilmington 78, Georgia Southern 68",
+   "detected_at": "2026-12-12 16:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650585"
+  },
+  {
    "detail": "NCAA Syracuse 91, Mercyhurst 51",
    "detected_at": "2026-12-12 16:00:40",
    "source": "SCORES",
@@ -10283,48 +10325,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "Forward"
-  },
-  {
-   "detail": "Peyton Watson  ~ 133038: position -> Shooting guard",
-   "detected_at": "2026-12-06 12:53:26",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Small forward / shooting guard"
-  },
-  {
-   "detail": "Ryan Rollins  ~ 169177: position -> Point guard / shooting guard",
-   "detected_at": "2026-12-06 12:53:26",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Point guard"
-  },
-  {
-   "detail": "Norman Powell  ~ 24195: position -> Shooting guard",
-   "detected_at": "2026-12-06 12:53:14",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Shooting guard / Small Forward"
-  },
-  {
-   "detail": "OG Anunoby  ~ 84076: position -> Small forward / shooting guard",
-   "detected_at": "2026-12-06 12:53:14",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Small Forward / Power Forward"
-  },
-  {
-   "detail": "Micah Potter  ~ 88765: team -> Los Angeles Lakers",
-   "detected_at": "2026-12-06 12:53:14",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Portland Trail Blazers"
-  },
-  {
-   "detail": "Micah Potter  ~ 88765: position -> Center / power forward",
-   "detected_at": "2026-12-06 12:53:14",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Center"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 15:29:03"
   },
   "SCORES": {
-   "count": 21635,
-   "last": "2026-12-12 16:00:40"
+   "count": 21641,
+   "last": "2026-12-12 16:15:42"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T16:14:48",
- "total": 61094
+ "generated_at": "2026-12-12T16:16:47",
+ "total": 61100
 }
