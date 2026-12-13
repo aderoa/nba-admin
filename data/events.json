@@ -1,6 +1,223 @@
 {
  "events": [
   {
+   "detail": "NBA MEM 136, MIL 103",
+   "detected_at": "2026-12-12 17:49:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600341"
+  },
+  {
+   "detail": "G League Cleveland Charge 122, Windy City Bulls 94",
+   "detected_at": "2026-12-12 17:49:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "South Korean KBL Seoul SK 87, Jeonju KCC Egis 81",
+   "detected_at": "2026-12-12 17:49:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Jeonju-KCC-Egis-at-Seoul-SK/531824"
+  },
+  {
+   "detail": "South Korean KBL + Haesol Lee → Jeonju KCC Egis",
+   "detected_at": "2026-12-12 17:49:02",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "South Korean KBL + Chan You Ko → Seoul SK",
+   "detected_at": "2026-12-12 17:49:02",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Argentinian Liga A Instituto Atletico Central Cordoba 82, Atletico Argentino de Junin 65",
+   "detected_at": "2026-12-12 17:48:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Atletico-Argentino-de-Junin-at-Instituto-Atletico-Central-Cordoba/545776"
+  },
+  {
+   "detail": "Argentinian Liga A + Federico Bustos → Instituto Atletico Central Cordoba",
+   "detected_at": "2026-12-12 17:48:56",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Argentinian Liga A + Juan Bautista Aguilar Villalba → Instituto Atletico Central Cordoba",
+   "detected_at": "2026-12-12 17:48:56",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Japanese B.League Gunma Crane Thunders 90, Sanen Neophoenix 70",
+   "detected_at": "2026-12-12 17:48:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Gunma-Crane-Thunders-at-Sanen-Neophoenix/524903"
+  },
+  {
+   "detail": "Japanese B.League ~ MOVED Worth Smith → Sanen Neophoenix (from Osaka Evessa)",
+   "detected_at": "2026-12-12 17:48:49",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Japanese B.League + Leo Rivers → Sanen Neophoenix",
+   "detected_at": "2026-12-12 17:48:49",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Israeli BSL Maccabi Rishon Lezion 87, Bnei Herzelia 86",
+   "detected_at": "2026-12-12 17:48:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Maccabi-Rishon-Lezion-at-Bnei-Herzelia/536951"
+  },
+  {
+   "detail": "Israeli BSL Hapoel HaEmek 74, Hapoel Tel Aviv 72",
+   "detected_at": "2026-12-12 17:48:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Hapoel-Tel-Aviv-at-Hapoel-HaEmek/536953"
+  },
+  {
+   "detail": "Israeli BSL ~ MOVED Nick Johnson → Hapoel HaEmek (from Jonava Jonavos)",
+   "detected_at": "2026-12-12 17:48:33",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "German Cup Bayern Munich 74, Fitness First Wurzburg Baskets 68",
+   "detected_at": "2026-12-12 17:48:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Bayern-Munich-at-Fitness-First-Wurzburg-Baskets/545733"
+  },
+  {
+   "detail": "German Cup Fraport Skyliners 99, Telekom Baskets Bonn 82",
+   "detected_at": "2026-12-12 17:48:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Fraport-Skyliners-at-Telekom-Baskets-Bonn/545730"
+  },
+  {
+   "detail": "German Cup ~ RETURN Ivan Crnjac → Fraport Skyliners (from Fraport Skyliners Juniors)",
+   "detected_at": "2026-12-12 17:48:19",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "German Cup ~ RETURN Jamie Edoka → Fraport Skyliners (from Fraport Skyliners Juniors)",
+   "detected_at": "2026-12-12 17:48:19",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "German Pro B TSG Reutlingen Ravens 86, BG Hessing Leitershofen 75",
+   "detected_at": "2026-12-12 17:48:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BG-Hessing-Leitershofen-at-TSG-Reutlingen-Ravens/525754"
+  },
+  {
+   "detail": "German Pro B + Rehan Ahmad → TSG Reutlingen Ravens",
+   "detected_at": "2026-12-12 17:48:12",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "German Pro B + Amar Licina → TSG Reutlingen Ravens",
+   "detected_at": "2026-12-12 17:48:12",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "German Pro B BBC Coburg 84, Ahorn Camp BIS Baskets Speyer 81",
+   "detected_at": "2026-12-12 17:48:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BBC-Coburg-at-Ahorn-Camp-BIS-Baskets-Speyer/525752"
+  },
+  {
+   "detail": "German Pro B ~ RETURN Jakob Lang → BBC Coburg (from Brose Baskets Bamberg)",
+   "detected_at": "2026-12-12 17:48:01",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "German Pro B + Yasin Kolo → Ahorn Camp BIS Baskets Speyer",
+   "detected_at": "2026-12-12 17:48:01",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Bulgarian NBL BC Beroe Stara Zagora 104, Tundja Yambol 82",
+   "detected_at": "2026-12-12 17:47:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BC-Beroe-Stara-Zagora-at-Tundja-Yambol/539912"
+  },
+  {
+   "detail": "Bulgarian NBL + Evgeni Enchev → BC Beroe Stara Zagora",
+   "detected_at": "2026-12-12 17:47:54",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Bulgarian NBL Akademik Bulteks 99 Plovdiv 97, Polytechnica 76",
+   "detected_at": "2026-12-12 17:47:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Akademik-Bulteks-99-Plovdiv-at-Polytechnica/539914"
+  },
+  {
+   "detail": "Bulgarian NBL CSKA Sofia 100, BC Levski Lukoil 70",
+   "detected_at": "2026-12-12 17:47:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BC-Levski-Lukoil-at-CSKA-Sofia/539917"
+  },
+  {
+   "detail": "Spanish Liga U Valencia Liga U 93, Girona Liga U 79",
+   "detected_at": "2026-12-12 17:47:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Valencia-Liga-U-at-Girona-Liga-U/541997"
+  },
+  {
+   "detail": "Japanese B.League Nagoya Diamond Dolphins 93, Saga Ballooners 75",
+   "detected_at": "2026-12-12 17:47:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Saga-Ballooners-at-Nagoya-Diamond-Dolphins/524906"
+  },
+  {
+   "detail": "Japanese B.League Kawasaki Brave Thunders 80, Ibaraki Robots 63",
+   "detected_at": "2026-12-12 17:47:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Kawasaki-Brave-Thunders-at-Ibaraki-Robots/524909"
+  },
+  {
    "detail": "NCAA South Dakota State 94, Idaho 87",
    "detected_at": "2026-12-12 17:15:46",
    "source": "SCORES",
@@ -692,13 +909,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Real-Madrid-at-Rio-Breogan/533511"
-  },
-  {
-   "detail": "NCAA Illinois Chicago 74, Milwaukee 68",
-   "detected_at": "2026-12-12 14:00:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651788"
   },
   {
    "detail": "G League Wisconsin Herd 128, Motor City Cruise 125",
@@ -10115,216 +10325,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "Belarusian BPL + Vladyslav Bondarchyk → Brest Region",
-   "detected_at": "2026-12-06 18:51:22",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Belarusian BPL ~ MOVED Stanislav Kozel → Tsmoki Minsk (from Tsmoki Minsk III)",
-   "detected_at": "2026-12-06 18:51:22",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Turkish BSL Korfez Mansia 94, Cayirova 89",
-   "detected_at": "2026-12-06 18:51:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Cayirova-at-Korfez-Mansia/542238"
-  },
-  {
-   "detail": "Turkish BSL Anadolu Efes 86, Turk Telekom 79",
-   "detected_at": "2026-12-06 18:51:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Turk-Telekom-at-Anadolu-Efes/542236"
-  },
-  {
-   "detail": "Turkish TBL Ankaragucu Mamak 77, Balikesir Buyuksehir Belediysepor 73",
-   "detected_at": "2026-12-06 18:51:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Ankaragucu-Mamak-at-Balikesir-Buyuksehir-Belediysepor/534832"
-  },
-  {
-   "detail": "Turkish TBL Final Spor Genclik 88, Ormanspor Genc Ankara 60",
-   "detected_at": "2026-12-06 18:50:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Ormanspor-Genc-Ankara-at-Final-Spor-Genclik/534831"
-  },
-  {
-   "detail": "Turkish TBL Royal Hali Gaziantep 80, Darussafaka Basketbol Istanbul 77",
-   "detected_at": "2026-12-06 18:50:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Royal-Hali-Gaziantep-at-Darussafaka-Basketbol-Istanbul/534827"
-  },
-  {
-   "detail": "BNXT League Heroes Den Bosch 91, HUBO Limburg United 82",
-   "detected_at": "2026-12-06 18:50:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/HUBO-Limburg-United-at-Heroes-Den-Bosch/527996"
-  },
-  {
-   "detail": "BNXT League + Sam Peek → HUBO Limburg United",
-   "detected_at": "2026-12-06 18:50:36",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "BNXT League + Austin Price → Heroes Den Bosch",
-   "detected_at": "2026-12-06 18:50:36",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "NBA LAL 117, OKC 113",
-   "detected_at": "2026-12-06 18:43:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601210"
-  },
-  {
-   "detail": "Tristan Vukčević  ~ position: Center -> Power forward",
-   "detected_at": "2026-12-06 18:27:36",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Tristan_Vuk%C4%8Devi%C4%87"
-  },
-  {
-   "detail": "NBA WAS 115, NYK 112",
-   "detected_at": "2026-12-06 18:03:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601208"
-  },
-  {
-   "detail": "G League Rip City Remix 118, Coachella Valley Lakers 116",
-   "detected_at": "2026-12-06 18:03:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "NCAA Illinois Chicago 131, Calumet 47",
-   "detected_at": "2026-12-06 17:48:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Calumet-at-Illinois-Chicago/544482"
-  },
-  {
-   "detail": "NCAA Arkansas State 88, Little Rock 77",
-   "detected_at": "2026-12-06 17:48:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Little-Rock-at-Arkansas-State/544642"
-  },
-  {
-   "detail": "NCAA North Carolina 84, Butler 80",
-   "detected_at": "2026-12-06 17:48:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Butler-at-North-Carolina/528998"
-  },
-  {
-   "detail": "NCAA Air Force 88, Navy 74",
-   "detected_at": "2026-12-06 17:48:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Navy-at-Air-Force/532535"
-  },
-  {
-   "detail": "NCAA High Point 127, William Peace 61",
-   "detected_at": "2026-12-06 17:48:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/William-Peace-at-High-Point/539775"
-  },
-  {
-   "detail": "European North Basketball League Tindastoll 90, Hefte Helfen Bulls Kapfenberg 84",
-   "detected_at": "2026-12-06 17:47:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ENBL/en/match/2910524/summary"
-  },
-  {
-   "detail": "NBA UTA 136, MIL 109",
-   "detected_at": "2026-12-06 17:47:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601206"
-  },
-  {
-   "detail": "NBA ORL 118, CLE 105",
-   "detected_at": "2026-12-06 17:47:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601207"
-  },
-  {
-   "detail": "G League Santa Cruz Warriors 114, Salt Lake City Stars 106",
-   "detected_at": "2026-12-06 17:47:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "NCAA Niagara 80, Rider 75",
-   "detected_at": "2026-12-06 16:46:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Rider-at-Niagara/542576"
-  },
-  {
-   "detail": "NCAA Siena 99, Quinnipiac 78",
-   "detected_at": "2026-12-06 16:46:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Siena-at-Quinnipiac/542575"
-  },
-  {
-   "detail": "NCAA Saint Peters 79, Sacred Heart 64",
-   "detected_at": "2026-12-06 16:45:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Sacred-Heart-at-Saint-Peters/542574"
-  },
-  {
-   "detail": "NCAA UNC Asheville 109, Alice Lloyd 59",
-   "detected_at": "2026-12-06 16:45:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Alice-Lloyd-at-UNC-Asheville/541527"
-  },
-  {
-   "detail": "NCAA Elon 102, UNC Wesleyan 68",
-   "detected_at": "2026-12-06 16:45:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/UNC-Wesleyan-at-Elon/540199"
-  },
-  {
-   "detail": "NCAA Dartmouth 98, Maine Maritime Academy 61",
-   "detected_at": "2026-12-06 16:45:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Maine-Maritime-Academy-at-Dartmouth/539867"
-  },
-  {
-   "detail": "NCAA Merrimack College 67, Fairfield 60",
-   "detected_at": "2026-12-06 16:45:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Fairfield-at-Merrimack-College/542573"
   }
  ],
  "feeds": {
@@ -10349,12 +10349,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12468,
-   "last": "2026-12-12 16:39:31"
+   "count": 12482,
+   "last": "2026-12-12 17:49:02"
   },
   "SCORES": {
-   "count": 21671,
-   "last": "2026-12-12 17:15:46"
+   "count": 21687,
+   "last": "2026-12-12 17:49:25"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T17:37:36",
- "total": 61132
+ "generated_at": "2026-12-12T17:49:41",
+ "total": 61162
 }
