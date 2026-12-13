@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA South Dakota State 94, Idaho 87",
+   "detected_at": "2026-12-12 17:15:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651957"
+  },
+  {
+   "detail": "NCAA Xavier 92, Florida International 73",
+   "detected_at": "2026-12-12 17:15:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653779"
+  },
+  {
    "detail": "NCAA Richmond 87, Elon 68",
    "detected_at": "2026-12-12 17:01:05",
    "source": "SCORES",
@@ -10311,20 +10325,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Fairfield-at-Merrimack-College/542573"
-  },
-  {
-   "detail": "NCAA Davidson 98, Charleston 79",
-   "detected_at": "2026-12-06 16:45:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/Davidson-at-Charleston/543085"
-  },
-  {
-   "detail": "NCAA Charlotte 89, North Alabama 78",
-   "detected_at": "2026-12-06 16:45:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-06/North-Alabama-at-Charlotte/543084"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 16:39:31"
   },
   "SCORES": {
-   "count": 21669,
-   "last": "2026-12-12 17:01:05"
+   "count": 21671,
+   "last": "2026-12-12 17:15:46"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T17:13:44",
- "total": 61130
+ "generated_at": "2026-12-12T17:24:07",
+ "total": 61132
 }
