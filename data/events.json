@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Robert Morris 76, Monmouth 57",
+   "detected_at": "2026-12-13 13:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651300"
+  },
+  {
+   "detail": "NCAA USC 69, Texas Tech 63",
+   "detected_at": "2026-12-13 13:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652581"
+  },
+  {
+   "detail": "NCAA Niagara 96, Mansfield 70",
+   "detected_at": "2026-12-13 13:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656129"
+  },
+  {
    "detail": "NCAA American University 75, Maryland Eastern Shore 42",
    "detected_at": "2026-12-13 13:00:40",
    "source": "SCORES",
@@ -10309,27 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://druga.aba-liga.com/match-live/1/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 ABS Primorje 1945 91, KK Dubrava Zagreb 81",
-   "detected_at": "2026-12-07 17:28:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/8/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 KK Sloboda Uzice 106, TFT Skopje 61",
-   "detected_at": "2026-12-07 17:28:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/4/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 KK Mornar 77, Borac Zemun 73",
-   "detected_at": "2026-12-07 17:28:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/2/26/2"
   }
  ],
  "feeds": {
@@ -10358,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21866,
-   "last": "2026-12-13 13:00:40"
+   "count": 21869,
+   "last": "2026-12-13 13:15:53"
   },
   "SHEETS": {
    "count": 5446,
@@ -10378,6 +10378,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T13:12:29",
- "total": 61393
+ "generated_at": "2026-12-13T13:21:30",
+ "total": 61396
 }
