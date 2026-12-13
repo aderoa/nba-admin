@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NBA ORL 118, PHI 100",
+   "detected_at": "2026-12-12 19:43:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600343"
+  },
+  {
+   "detail": "G League Maine Celtics 107, Greensboro Swarm 99",
+   "detected_at": "2026-12-12 19:43:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Iowa Wolves 126, Grand Rapids Gold 112",
+   "detected_at": "2026-12-12 19:43:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Texas Legends 115, Laketown Squadron 87",
+   "detected_at": "2026-12-12 19:43:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Presbyterian 73, Samford 57",
    "detected_at": "2026-12-12 19:15:51",
    "source": "SCORES",
@@ -10297,34 +10325,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Japanese B.League + Takuya Hashimoto → Osaka Evessa",
-   "detected_at": "2026-12-06 21:08:39",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Japanese B.League Saga Ballooners 88, Shimane Susanoo Magic 78",
-   "detected_at": "2026-12-06 21:08:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Shimane-Susanoo-Magic-at-Saga-Ballooners/524892"
-  },
-  {
-   "detail": "Japanese B.League + Seishin Yokochi → Shimane Susanoo Magic",
-   "detected_at": "2026-12-06 21:08:32",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Japanese B.League Sanen Neophoenix 80, Link Tochigi Brex 73",
-   "detected_at": "2026-12-06 21:08:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Sanen-Neophoenix-at-Link-Tochigi-Brex/524893"
   }
  ],
  "feeds": {
@@ -10353,8 +10353,8 @@
    "last": "2026-12-12 18:57:50"
   },
   "SCORES": {
-   "count": 21714,
-   "last": "2026-12-12 19:15:51"
+   "count": 21718,
+   "last": "2026-12-12 19:43:39"
   },
   "SHEETS": {
    "count": 5446,
@@ -10373,6 +10373,6 @@
    "last": "2026-12-12 08:35:09"
   }
  },
- "generated_at": "2026-12-12T19:42:44",
- "total": 61200
+ "generated_at": "2026-12-12T19:46:31",
+ "total": 61204
 }
