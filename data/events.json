@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA LSU 76, Houston 63",
+   "detected_at": "2026-12-13 15:00:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652620"
+  },
+  {
+   "detail": "G League Osceola Magic 122, Oklahoma City Blue 115",
+   "detected_at": "2026-12-13 15:00:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Delaware Blue Coats 114, Westchester Knicks 113",
+   "detected_at": "2026-12-13 15:00:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Utah 100, Abilene Christian 96",
    "detected_at": "2026-12-13 14:45:45",
    "source": "SCORES",
@@ -10309,27 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://druga.aba-liga.com/match-live/10/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 Sencur Gorenjska Gradbena Druzba Kranj 81, KK Mornar 71",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/9/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 KK Sloboda Uzice 112, KK Podgorica 96",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/11/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 ECE Triglav 78, KK Sloboda Uzice 76",
-   "detected_at": "2026-12-07 17:28:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/13/26/2"
   }
  ],
  "feeds": {
@@ -10358,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21876,
-   "last": "2026-12-13 14:45:45"
+   "count": 21879,
+   "last": "2026-12-13 15:00:52"
   },
   "SHEETS": {
    "count": 5446,
@@ -10378,6 +10378,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T14:59:54",
- "total": 61403
+ "generated_at": "2026-12-13T15:08:05",
+ "total": 61406
 }
