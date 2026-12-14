@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "NCAA Fairfield 75, Le Moyne 63",
+   "detected_at": "2026-12-13 22:22:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Le-Moyne-at-Fairfield/539355"
+  },
+  {
+   "detail": "NCAA Iowa 76, Western Illinois 49",
+   "detected_at": "2026-12-13 22:22:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Western-Illinois-at-Iowa/540248"
+  },
+  {
+   "detail": "NCAA Illinois State 94, North Dakota State 73",
+   "detected_at": "2026-12-13 22:21:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/North-Dakota-State-at-Illinois-State/543874"
+  },
+  {
+   "detail": "NCAA Pepperdine 76, Sacramento State 63",
+   "detected_at": "2026-12-13 22:21:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Pepperdine-at-Sacramento-State/539798"
+  },
+  {
+   "detail": "NCAA Arkansas 101, Texas Arlington 71",
+   "detected_at": "2026-12-13 22:20:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Texas-Arlington-at-Arkansas/544650"
+  },
+  {
+   "detail": "NCAA Iowa State 93, North Carolina Central 42",
+   "detected_at": "2026-12-13 22:20:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/North-Carolina-Central-at-Iowa-State/530555"
+  },
+  {
+   "detail": "Turkish TBL Fenerbache Koleji 2nd Team 97, Darussafaka Basketbol Istanbul 86",
+   "detected_at": "2026-12-13 22:19:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Darussafaka-Basketbol-Istanbul-at-Fenerbache-Koleji-2nd-Team/534836"
+  },
+  {
+   "detail": "Turkish TBL ~ RETURN Yigit Yanci → Fenerbache Koleji 2nd Team (from Fenerbahce Beko)",
+   "detected_at": "2026-12-13 22:19:01",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Turkish TBL ~ RETURN Demircan Demir → Fenerbache Koleji 2nd Team (from Fenerbahce Beko)",
+   "detected_at": "2026-12-13 22:19:01",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
    "detail": "German Pro B Dresden Titans 74, Porsche BBA 57",
    "detected_at": "2026-12-13 21:16:53",
    "source": "SCORES",
@@ -309,13 +372,6 @@
    "url": ""
   },
   {
-   "detail": "NCAA Iowa State 93, North Carolina Central 42",
-   "detected_at": "2026-12-13 17:15:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655196"
-  },
-  {
    "detail": "2026-12-13  Chicago Bulls signed forward Drew Peterson to a Rest-of-Season Contract.",
    "detected_at": "2026-12-13 16:42:38",
    "source": "TRANSACTIONS",
@@ -376,20 +432,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Armando_Bacot"
-  },
-  {
-   "detail": "NCAA Illinois State 94, North Dakota State 73",
-   "detected_at": "2026-12-13 16:15:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652518"
-  },
-  {
-   "detail": "NCAA Fairfield 75, Le Moyne 63",
-   "detected_at": "2026-12-13 16:15:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656190"
   },
   {
    "detail": "NBA OKC 116, TOR 110",
@@ -10287,48 +10329,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Kosovo FBK + Elton Krasniqi → Sigal Prishtina",
-   "detected_at": "2026-12-07 23:23:01",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Italian Lega Basket Serie A AX Armani Exchange Milan 95, Givova Scafati 77",
-   "detected_at": "2026-12-07 23:22:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Givova-Scafati-at-AX-Armani-Exchange-Milan/529631"
-  },
-  {
-   "detail": "Italian Lega Basket Serie A ~ MOVED Jerrell Bellamy → Givova Scafati (from Kauhajoki Karhu)",
-   "detected_at": "2026-12-07 23:22:55",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Italian Lega Basket Serie A ~ MOVED Ze'Rik Onyema → AX Armani Exchange Milan (from Givova Scafati)",
-   "detected_at": "2026-12-07 23:22:55",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Croatian A-1 Liga KK Kvarner 2010 96, Samobor 75",
-   "detected_at": "2026-12-07 23:22:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Samobor-at-KK-Kvarner-2010/539585"
-  },
-  {
-   "detail": "Croatian A-1 Liga + Pete Tibor → Samobor",
-   "detected_at": "2026-12-07 23:22:50",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10353,12 +10353,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12513,
-   "last": "2026-12-13 20:10:35"
+   "count": 12515,
+   "last": "2026-12-13 22:19:01"
   },
   "SCORES": {
-   "count": 21926,
-   "last": "2026-12-13 21:16:53"
+   "count": 21930,
+   "last": "2026-12-13 22:22:41"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T22:15:26",
- "total": 61462
+ "generated_at": "2026-12-13T22:23:16",
+ "total": 61468
 }
