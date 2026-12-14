@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Loyola MD 69, Central Connecticut State 53",
+   "detected_at": "2026-12-13 16:01:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649039"
+  },
+  {
    "detail": "NCAA Eastern Kentucky 105, Lipscomb 103",
    "detected_at": "2026-12-13 15:45:44",
    "source": "SCORES",
@@ -10323,13 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022601214"
-  },
-  {
-   "detail": "Renaldo Balkman  ~ CAREER  + 2026-present Real Estelí",
-   "detected_at": "2026-12-07 19:29:47",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Renaldo_Balkman"
   }
  ],
  "feeds": {
@@ -10358,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21888,
-   "last": "2026-12-13 15:45:44"
+   "count": 21889,
+   "last": "2026-12-13 16:01:06"
   },
   "SHEETS": {
    "count": 5446,
@@ -10378,6 +10378,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T16:00:36",
- "total": 61415
+ "generated_at": "2026-12-13T16:01:50",
+ "total": 61416
 }
