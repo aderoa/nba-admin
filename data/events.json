@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "German Pro B Dresden Titans 74, Porsche BBA 57",
+   "detected_at": "2026-12-13 21:16:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Dresden-Titans-at-Porsche-BBA/525758"
+  },
+  {
+   "detail": "German Pro B SSV lok Bernau Alba 89, SC Rist Wedel 81",
+   "detected_at": "2026-12-13 21:16:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/SC-Rist-Wedel-at-SSV-lok-Bernau-Alba/525583"
+  },
+  {
    "detail": "G League Coachella Valley Lakers 134, Santa Cruz Warriors 126",
    "detected_at": "2026-12-13 20:47:42",
    "source": "SCORES",
@@ -10315,20 +10329,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Norwegian BLNO Flyyingen BBK 88, BK Kongsberg Miners 76",
-   "detected_at": "2026-12-07 23:22:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Flyyingen-BBK-at-BK-Kongsberg-Miners/531765"
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League Rigas Zelli 75, VEF Riga 71",
-   "detected_at": "2026-12-07 23:22:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/VEF-Riga-at-Rigas-Zelli/546781"
   }
  ],
  "feeds": {
@@ -10357,8 +10357,8 @@
    "last": "2026-12-13 20:10:35"
   },
   "SCORES": {
-   "count": 21924,
-   "last": "2026-12-13 20:47:42"
+   "count": 21926,
+   "last": "2026-12-13 21:16:53"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T21:07:33",
- "total": 61460
+ "generated_at": "2026-12-13T21:17:56",
+ "total": 61462
 }
