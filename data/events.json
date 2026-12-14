@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Coachella Valley Lakers 134, Santa Cruz Warriors 126",
+   "detected_at": "2026-12-13 20:47:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "French Jeep Elite Paris Basketball 108, ASVEL Basket 89",
    "detected_at": "2026-12-13 20:10:39",
    "source": "SCORES",
@@ -10322,13 +10329,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/VEF-Riga-at-Rigas-Zelli/546781"
-  },
-  {
-   "detail": "Georgian Super Liga Amra Gagra Akhaltsikhe 62, Rustavi 61",
-   "detected_at": "2026-12-07 23:22:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/Rustavi-at-Amra-Gagra-Akhaltsikhe/544031"
   }
  ],
  "feeds": {
@@ -10357,8 +10357,8 @@
    "last": "2026-12-13 20:10:35"
   },
   "SCORES": {
-   "count": 21923,
-   "last": "2026-12-13 20:10:39"
+   "count": 21924,
+   "last": "2026-12-13 20:47:42"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T20:46:27",
- "total": 61459
+ "generated_at": "2026-12-13T20:54:27",
+ "total": 61460
 }
