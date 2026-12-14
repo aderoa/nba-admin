@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA McNeese State 75, Loyola Marymount 56",
+   "detected_at": "2026-12-13 18:15:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654111"
+  },
+  {
    "detail": "NCAA Eastern Washington 89, Portland 72",
    "detected_at": "2026-12-13 17:48:14",
    "source": "SCORES",
@@ -10322,13 +10329,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-07/Drina-Princip-at-HKK-Zrinjski/540971"
-  },
-  {
-   "detail": "Bosnian BiH Liga + Eman Sertovic → Drina Princip",
-   "detected_at": "2026-12-07 21:09:57",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10357,8 +10357,8 @@
    "last": "2026-12-13 17:46:32"
   },
   "SCORES": {
-   "count": 21898,
-   "last": "2026-12-13 17:48:14"
+   "count": 21899,
+   "last": "2026-12-13 18:15:52"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T18:14:46",
- "total": 61428
+ "generated_at": "2026-12-13T18:16:56",
+ "total": 61429
 }
