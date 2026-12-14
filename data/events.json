@@ -1,18 +1,46 @@
 {
  "events": [
   {
+   "detail": "NCAA Grambling State 81, New Orleans 80",
+   "detected_at": "2026-12-13 16:39:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/New-Orleans-at-Grambling-State/542595"
+  },
+  {
+   "detail": "NCAA Utah 100, Abilene Christian 96",
+   "detected_at": "2026-12-13 16:39:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Abilene-Christian-at-Utah/538542"
+  },
+  {
+   "detail": "NCAA West Virginia 89, Coppin State 47",
+   "detected_at": "2026-12-13 16:39:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Coppin-State-at-West-Virginia/541162"
+  },
+  {
+   "detail": "NCAA LSU 76, Houston 63",
+   "detected_at": "2026-12-13 16:39:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/LSU-at-Houston/541163"
+  },
+  {
+   "detail": "Armando Bacot  ~ league: Israeli Premier League EuroLeague -> Israeli Basketball Premier League EuroLeague",
+   "detected_at": "2026-12-13 16:38:27",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Armando_Bacot"
+  },
+  {
    "detail": "NCAA Illinois State 94, North Dakota State 73",
    "detected_at": "2026-12-13 16:15:45",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6652518"
-  },
-  {
-   "detail": "NCAA Pepperdine 76, Sacramento State 63",
-   "detected_at": "2026-12-13 16:15:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655695"
   },
   {
    "detail": "NCAA Fairfield 75, Le Moyne 63",
@@ -92,13 +120,6 @@
    "url": "https://www.ncaa.com/game/6654175"
   },
   {
-   "detail": "NCAA LSU 76, Houston 63",
-   "detected_at": "2026-12-13 15:00:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652620"
-  },
-  {
    "detail": "G League Osceola Magic 122, Oklahoma City Blue 115",
    "detected_at": "2026-12-13 15:00:46",
    "source": "SCORES",
@@ -111,13 +132,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "NCAA Utah 100, Abilene Christian 96",
-   "detected_at": "2026-12-13 14:45:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650346"
   },
   {
    "detail": "G League Wisconsin Herd 127, Motor City Cruise 122",
@@ -139,20 +153,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6655924"
-  },
-  {
-   "detail": "NCAA West Virginia 89, Coppin State 47",
-   "detected_at": "2026-12-13 14:14:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652466"
-  },
-  {
-   "detail": "NCAA Grambling State 81, New Orleans 80",
-   "detected_at": "2026-12-13 14:14:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652946"
   },
   {
    "detail": "G League College Park Skyhawks 111, Capital City Go-Go 109",
@@ -10358,8 +10358,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21892,
-   "last": "2026-12-13 16:15:45"
+   "count": 21891,
+   "last": "2026-12-13 16:39:42"
   },
   "SHEETS": {
    "count": 5446,
@@ -10370,14 +10370,14 @@
    "last": "2026-12-11 10:24:24"
   },
   "WIKI": {
-   "count": 11210,
-   "last": "2026-12-13 10:14:26"
+   "count": 11211,
+   "last": "2026-12-13 16:38:27"
   },
   "WIKIWATCH": {
    "count": 753,
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T16:29:31",
+ "generated_at": "2026-12-13T16:39:59",
  "total": 61419
 }
