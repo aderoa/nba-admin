@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA SAS 111, LAC 106",
+   "detected_at": "2026-12-13 19:17:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600353"
+  },
+  {
+   "detail": "NCAA UCLA 91, Washington 78",
+   "detected_at": "2026-12-13 19:15:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654427"
+  },
+  {
    "detail": "French Jeep Elite JDA Dijon Basket 99, Boulazac Basket Dordogne 95",
    "detected_at": "2026-12-13 18:57:45",
    "source": "SCORES",
@@ -10315,20 +10329,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-07/BK-Opava-at-Olomoucko-Prostejov/527473"
-  },
-  {
-   "detail": "Uruguayan LUB D SPORTING 83, AGUADA 81",
-   "detected_at": "2026-12-07 23:03:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919732/summary"
-  },
-  {
-   "detail": "Uruguayan LUB URUNDAY UNIVERSITARIO 99, ATENAS 86",
-   "detected_at": "2026-12-07 23:03:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919735/summary"
   }
  ],
  "feeds": {
@@ -10357,8 +10357,8 @@
    "last": "2026-12-13 18:56:29"
   },
   "SCORES": {
-   "count": 21908,
-   "last": "2026-12-13 18:57:45"
+   "count": 21910,
+   "last": "2026-12-13 19:17:18"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T19:09:27",
- "total": 61440
+ "generated_at": "2026-12-13T19:18:53",
+ "total": 61442
 }
