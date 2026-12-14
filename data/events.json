@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Iowa State 93, North Carolina Central 42",
+   "detected_at": "2026-12-13 17:15:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655196"
+  },
+  {
    "detail": "2026-12-13  Chicago Bulls signed forward Drew Peterson to a Rest-of-Season Contract.",
    "detected_at": "2026-12-13 16:42:38",
    "source": "TRANSACTIONS",
@@ -10322,13 +10329,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Florida-Gulf-Coast-at-Loyola-Marymount/538036"
-  },
-  {
-   "detail": "NCAA Pennsylvania 82, Lafayette 75",
-   "detected_at": "2026-12-07 19:57:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Pennsylvania--at-Lafayette/540204"
   }
  ],
  "feeds": {
@@ -10357,8 +10357,8 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21893,
-   "last": "2026-12-13 16:40:58"
+   "count": 21894,
+   "last": "2026-12-13 17:15:49"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T17:14:27",
- "total": 61422
+ "generated_at": "2026-12-13T17:23:31",
+ "total": 61423
 }
