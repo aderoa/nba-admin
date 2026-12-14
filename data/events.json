@@ -1,6 +1,33 @@
 {
  "events": [
   {
+   "detail": "2026-12-13  Chicago Bulls signed forward Drew Peterson to a Rest-of-Season Contract.",
+   "detected_at": "2026-12-13 16:42:38",
+   "source": "TRANSACTIONS",
+   "type": "Signing"
+  },
+  {
+   "detail": "NCAA Detroit Mercy 90, Cleary MI 66",
+   "detected_at": "2026-12-13 16:40:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Cleary-MI-at-Detroit-Mercy/544494"
+  },
+  {
+   "detail": "NCAA SIU Edwardsville 109, Missouri Baptist 38",
+   "detected_at": "2026-12-13 16:40:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Missouri-Baptist-at-SIU-Edwardsville/543119"
+  },
+  {
+   "detail": "NCAA Auburn 88, Alabama State 44",
+   "detected_at": "2026-12-13 16:40:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Alabama-State-at-Auburn/540247"
+  },
+  {
    "detail": "NCAA Grambling State 81, New Orleans 80",
    "detected_at": "2026-12-13 16:39:42",
    "source": "SCORES",
@@ -104,13 +131,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6653518"
-  },
-  {
-   "detail": "NCAA Auburn 88, Alabama State 44",
-   "detected_at": "2026-12-13 15:15:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653670"
   },
   {
    "detail": "NCAA Eastern Washington 89, Portland 72",
@@ -10309,27 +10329,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Pennsylvania--at-Lafayette/540204"
-  },
-  {
-   "detail": "NCAA Mississippi State 89, Alabama AM 57",
-   "detected_at": "2026-12-07 19:57:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Alabama-AM--at-Mississippi-State/529000"
-  },
-  {
-   "detail": "NCAA Indiana 91, Iowa 71",
-   "detected_at": "2026-12-07 19:55:53",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Indiana-at-Iowa/541142"
-  },
-  {
-   "detail": "G League Greensboro Swarm 122, Westchester Knicks 106",
-   "detected_at": "2026-12-07 19:52:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10358,16 +10357,16 @@
    "last": "2026-12-13 09:18:02"
   },
   "SCORES": {
-   "count": 21891,
-   "last": "2026-12-13 16:39:42"
+   "count": 21893,
+   "last": "2026-12-13 16:40:58"
   },
   "SHEETS": {
    "count": 5446,
    "last": "2026-12-11 12:16:19"
   },
   "TRANSACTIONS": {
-   "count": 731,
-   "last": "2026-12-11 10:24:24"
+   "count": 732,
+   "last": "2026-12-13 16:42:38"
   },
   "WIKI": {
    "count": 11211,
@@ -10378,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T16:39:59",
- "total": 61419
+ "generated_at": "2026-12-13T16:42:53",
+ "total": 61422
 }
