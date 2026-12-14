@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA IND 122, DET 108",
+   "detected_at": "2026-12-13 18:18:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600351"
+  },
+  {
+   "detail": "NBA CHI 115, HOU 107",
+   "detected_at": "2026-12-13 18:18:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600352"
+  },
+  {
    "detail": "NCAA McNeese State 75, Loyola Marymount 56",
    "detected_at": "2026-12-13 18:15:52",
    "source": "SCORES",
@@ -10315,20 +10329,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Phoenix-MT-Fot-at-Sopron-KC/535427"
-  },
-  {
-   "detail": "Hungarian NBIA ~ MOVED Ethan Wright → Phoenix MT Fot (from SZTE Szedeak)",
-   "detected_at": "2026-12-07 21:10:20",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Bosnian BiH Liga HKK Zrinjski 94, Drina Princip 79",
-   "detected_at": "2026-12-07 21:10:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-07/Drina-Princip-at-HKK-Zrinjski/540971"
   }
  ],
  "feeds": {
@@ -10357,8 +10357,8 @@
    "last": "2026-12-13 17:46:32"
   },
   "SCORES": {
-   "count": 21899,
-   "last": "2026-12-13 18:15:52"
+   "count": 21901,
+   "last": "2026-12-13 18:18:59"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T18:16:56",
- "total": 61429
+ "generated_at": "2026-12-13T18:19:31",
+ "total": 61431
 }
