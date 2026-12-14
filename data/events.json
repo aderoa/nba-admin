@@ -1,6 +1,76 @@
 {
  "events": [
   {
+   "detail": "NCAA Eastern Washington 89, Portland 72",
+   "detected_at": "2026-12-13 17:48:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Eastern-Washington-at-Portland/538046"
+  },
+  {
+   "detail": "NCAA Loyola MD 69, Central Connecticut State 53",
+   "detected_at": "2026-12-13 17:48:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Central-Connecticut-State-at-Loyola-MD/540244"
+  },
+  {
+   "detail": "NCAA Texas State 83, North Texas 73",
+   "detected_at": "2026-12-13 17:47:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/North-Texas-at-Texas-State/541164"
+  },
+  {
+   "detail": "NCAA Ohio 113, Kent State Tuscarawas 51",
+   "detected_at": "2026-12-13 17:47:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Kent-State-Tuscarawas-at-Ohio/544558"
+  },
+  {
+   "detail": "NCAA Northeastern 76, Vermont 69",
+   "detected_at": "2026-12-13 17:47:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Northeastern-at-Vermont/540252"
+  },
+  {
+   "detail": "NCAA Eastern Kentucky 105, Lipscomb 103",
+   "detected_at": "2026-12-13 17:47:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Lipscomb-at-Eastern-Kentucky/540249"
+  },
+  {
+   "detail": "NCAA Drexel 62, NJIT 50",
+   "detected_at": "2026-12-13 17:47:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Drexel-at-NJIT/540246"
+  },
+  {
+   "detail": "Israeli BSL Maccabi FOX Tel Aviv 83, Ironi Ramat Gan 76",
+   "detected_at": "2026-12-13 17:46:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Maccabi-FOX-Tel-Aviv-at-Ironi-Ramat-Gan/536955"
+  },
+  {
+   "detail": "Israeli BSL Hapoel Bank Yahav Jerusalem 71, Ironi Nes Ziona 62",
+   "detected_at": "2026-12-13 17:46:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Hapoel-Bank-Yahav-Jerusalem-at-Ironi-Nes-Ziona/536952"
+  },
+  {
+   "detail": "Israeli BSL + Arinze Chidom → Ironi Nes Ziona",
+   "detected_at": "2026-12-13 17:46:32",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "NCAA Iowa State 93, North Carolina Central 42",
    "detected_at": "2026-12-13 17:15:49",
    "source": "SCORES",
@@ -84,20 +154,6 @@
    "url": "https://www.ncaa.com/game/6656190"
   },
   {
-   "detail": "NCAA Loyola MD 69, Central Connecticut State 53",
-   "detected_at": "2026-12-13 16:01:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649039"
-  },
-  {
-   "detail": "NCAA Eastern Kentucky 105, Lipscomb 103",
-   "detected_at": "2026-12-13 15:45:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654382"
-  },
-  {
    "detail": "NBA OKC 116, TOR 110",
    "detected_at": "2026-12-13 15:37:52",
    "source": "SCORES",
@@ -124,27 +180,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600349"
-  },
-  {
-   "detail": "NCAA Drexel 62, NJIT 50",
-   "detected_at": "2026-12-13 15:15:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652194"
-  },
-  {
-   "detail": "NCAA Northeastern 76, Vermont 69",
-   "detected_at": "2026-12-13 15:15:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653518"
-  },
-  {
-   "detail": "NCAA Eastern Washington 89, Portland 72",
-   "detected_at": "2026-12-13 15:15:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654175"
   },
   {
    "detail": "G League Osceola Magic 122, Oklahoma City Blue 115",
@@ -10294,41 +10329,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Bosnian BiH Liga + Julian Vaughns → HKK Zrinjski",
-   "detected_at": "2026-12-07 21:09:57",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "G League Oklahoma City Blue 104, Texas Legends 93",
-   "detected_at": "2026-12-07 20:09:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "NCAA Southeastern Louisiana 84, Houston Christian 77",
-   "detected_at": "2026-12-07 19:58:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Houston-Christian-at-Southeastern-Louisiana/540207"
-  },
-  {
-   "detail": "NCAA Virginia Military 90, Christendom 41",
-   "detected_at": "2026-12-07 19:57:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Christendom-at-Virginia-Military/543087"
-  },
-  {
-   "detail": "NCAA Loyola Marymount 73, Florida Gulf Coast 69",
-   "detected_at": "2026-12-07 19:57:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-07/Florida-Gulf-Coast-at-Loyola-Marymount/538036"
   }
  ],
  "feeds": {
@@ -10353,12 +10353,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12506,
-   "last": "2026-12-13 09:18:02"
+   "count": 12507,
+   "last": "2026-12-13 17:46:32"
   },
   "SCORES": {
-   "count": 21894,
-   "last": "2026-12-13 17:15:49"
+   "count": 21898,
+   "last": "2026-12-13 17:48:14"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T17:37:33",
- "total": 61423
+ "generated_at": "2026-12-13T17:48:26",
+ "total": 61428
 }
