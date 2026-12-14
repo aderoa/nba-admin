@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA NOP 122, SAC 110",
+   "detected_at": "2026-12-13 22:45:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600354"
+  },
+  {
    "detail": "NCAA Fairfield 75, Le Moyne 63",
    "detected_at": "2026-12-13 22:22:41",
    "source": "SCORES",
@@ -10322,13 +10329,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-06/KB-Rahoveci-at-Sigal-Prishtina/535929"
-  },
-  {
-   "detail": "Kosovo FBK + Myhedin Cena → KB Rahoveci",
-   "detected_at": "2026-12-07 23:23:01",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10357,8 +10357,8 @@
    "last": "2026-12-13 22:19:01"
   },
   "SCORES": {
-   "count": 21930,
-   "last": "2026-12-13 22:22:41"
+   "count": 21931,
+   "last": "2026-12-13 22:45:48"
   },
   "SHEETS": {
    "count": 5446,
@@ -10377,6 +10377,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-13T22:45:25",
- "total": 61468
+ "generated_at": "2026-12-13T22:47:22",
+ "total": 61469
 }
