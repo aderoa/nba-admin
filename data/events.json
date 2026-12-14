@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "South Korean KBL Ulsan Mobis Phoebus 96, Suwon KT Sonicboom 88",
+   "detected_at": "2026-12-14 08:17:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Suwon-KT-Sonicboom-at-Ulsan-Mobis-Phoebus/531829"
+  },
+  {
+   "detail": "South Korean KBL + Kim Seon-Hyeong → Suwon KT Sonicboom",
+   "detected_at": "2026-12-14 08:17:30",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Polish OBL MKS Dabrowa Gornicza 106, Stal Ostrow Wielkopolski 75",
+   "detected_at": "2026-12-14 08:17:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Stal-Ostrow-Wielkopolski-at-MKS-Dabrowa-Gornicza/531916"
+  },
+  {
+   "detail": "Polish OBL + John Newman → MKS Dabrowa Gornicza",
+   "detected_at": "2026-12-14 08:17:19",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "Spanish Segunda FEB LogroBasket Logi7 100, Intermaquinas Benicarlo 88",
    "detected_at": "2026-12-14 08:16:54",
    "source": "SCORES",
@@ -10307,34 +10335,6 @@
    "detected_at": "2026-12-08 14:21:27",
    "source": "TRANSACTIONS",
    "type": "Waive"
-  },
-  {
-   "detail": "FIBA Europe Cup BC Prievidza 92, SL Benfica 82",
-   "detected_at": "2026-12-08 14:10:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-08/SL-Benfica-at-BC-Prievidza/545048"
-  },
-  {
-   "detail": "Basketball Champions League Europe Peristeri Betsson 84, UCAM Murcia CB 81",
-   "detected_at": "2026-12-08 14:10:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-08/UCAM-Murcia-CB-at-Peristeri-Betsson/534185"
-  },
-  {
-   "detail": "FIBA Europe Cup Telenet BC Oostende 86, CS Dinamo Bucuresti 85",
-   "detected_at": "2026-12-08 14:09:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-08/Telenet-BC-Oostende-at-CS-Dinamo-Bucuresti/545046"
-  },
-  {
-   "detail": "Toby Knight  ~ career_start: - -> 1977",
-   "detected_at": "2026-12-08 13:41:17",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Toby_Knight"
   }
  ],
  "feeds": {
@@ -10359,12 +10359,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12516,
-   "last": "2026-12-14 07:13:31"
+   "count": 12518,
+   "last": "2026-12-14 08:17:30"
   },
   "SCORES": {
-   "count": 21994,
-   "last": "2026-12-14 08:16:54"
+   "count": 21996,
+   "last": "2026-12-14 08:17:36"
   },
   "SHEETS": {
    "count": 5446,
@@ -10383,6 +10383,6 @@
    "last": "2026-12-13 09:12:45"
   }
  },
- "generated_at": "2026-12-14T08:17:07",
- "total": 61553
+ "generated_at": "2026-12-14T08:20:28",
+ "total": 61557
 }
