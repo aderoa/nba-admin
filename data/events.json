@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Morehead State 80, North Alabama 69",
+   "detected_at": "2026-12-15 16:00:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655811"
+  },
+  {
    "detail": "Terance Mann  ~ 73135: team -> Brooklyn Nets",
    "detected_at": "2026-12-15 15:23:01",
    "source": "WIKIWATCH",
@@ -10323,13 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://druga.aba-liga.com/match-live/19/26/2"
-  },
-  {
-   "detail": "Adriatic League 2 KK Sloboda Uzice 100, KK Hercegovac Gajdobra 95",
-   "detected_at": "2026-12-09 11:28:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/20/26/2"
   }
  ],
  "feeds": {
@@ -10358,8 +10358,8 @@
    "last": "2026-12-15 15:18:32"
   },
   "SCORES": {
-   "count": 22135,
-   "last": "2026-12-15 15:21:40"
+   "count": 22136,
+   "last": "2026-12-15 16:00:30"
   },
   "SHEETS": {
    "count": 5454,
@@ -10378,6 +10378,6 @@
    "last": "2026-12-15 15:23:01"
   }
  },
- "generated_at": "2026-12-15T16:00:26",
- "total": 61787
+ "generated_at": "2026-12-15T16:02:23",
+ "total": 61788
 }
