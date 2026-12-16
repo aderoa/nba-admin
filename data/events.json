@@ -1,6 +1,398 @@
 {
  "events": [
   {
+   "detail": "Ben Saraf  ~ 183472: team -> Brooklyn Nets",
+   "detected_at": "2026-12-15 23:07:00",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "Long Island Nets"
+  },
+  {
+   "detail": "Ben Saraf  ~ 183472: league -> NBA",
+   "detected_at": "2026-12-15 23:07:00",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "NBA G League"
+  },
+  {
+   "detail": "NCAA Sam Houston State 71, Omaha 67",
+   "detected_at": "2026-12-15 23:06:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Sam-Houston-State-at-Omaha/544496"
+  },
+  {
+   "detail": "NCAA Alabama AM 82, LeMoyne Owen College 34",
+   "detected_at": "2026-12-15 23:06:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/LeMoyne-Owen-College-at-Alabama-AM-/543127"
+  },
+  {
+   "detail": "NCAA Lindenwood 104, Westminster MO 48",
+   "detected_at": "2026-12-15 23:05:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Westminster-MO-at-Lindenwood/544495"
+  },
+  {
+   "detail": "NCAA Prairie View AM 103, Texas College 51",
+   "detected_at": "2026-12-15 23:05:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Texas-College-at-Prairie-View-AM/543126"
+  },
+  {
+   "detail": "NCAA Morehead State 80, North Alabama 69",
+   "detected_at": "2026-12-15 23:05:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/North-Alabama-at-Morehead-State/540258"
+  },
+  {
+   "detail": "NCAA Seattle 81, Austin Peay 61",
+   "detected_at": "2026-12-15 23:05:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Austin-Peay-at-Seattle/538049"
+  },
+  {
+   "detail": "NCAA New Mexico 92, Mercer 77",
+   "detected_at": "2026-12-15 23:05:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Mercer-at-New-Mexico/542598"
+  },
+  {
+   "detail": "NCAA Wake Forest 96, Gardner Webb 61",
+   "detected_at": "2026-12-15 23:05:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Gardner-Webb-at-Wake-Forest/530557"
+  },
+  {
+   "detail": "NCAA Colorado 99, Cal Poly 79",
+   "detected_at": "2026-12-15 23:05:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Cal-Poly-at-Colorado/530556"
+  },
+  {
+   "detail": "NCAA New Mexico State 55, Pacific 52",
+   "detected_at": "2026-12-15 23:05:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Pacific-at-New-Mexico-State/538048"
+  },
+  {
+   "detail": "NCAA Little Rock 84, Milwaukee 69",
+   "detected_at": "2026-12-15 23:05:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Milwaukee-at-Little-Rock/543765"
+  },
+  {
+   "detail": "NCAA Drake 79, Evansville 74",
+   "detected_at": "2026-12-15 23:04:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Drake-at-Evansville/541547"
+  },
+  {
+   "detail": "NCAA Tulsa 86, Jackson State 66",
+   "detected_at": "2026-12-15 23:04:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Jackson-State-at-Tulsa/540257"
+  },
+  {
+   "detail": "NCAA St Thomas 81, UC San Diego 63",
+   "detected_at": "2026-12-15 23:04:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/UC-San-Diego-at-St-Thomas/539801"
+  },
+  {
+   "detail": "NCAA Maryland 95, Morgan State 51",
+   "detected_at": "2026-12-15 23:04:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Morgan-State-at-Maryland/537455"
+  },
+  {
+   "detail": "NCAA Saint Louis 93, Florida AM 51",
+   "detected_at": "2026-12-15 23:04:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Florida-AM-at-Saint-Louis/532373"
+  },
+  {
+   "detail": "NCAA Central Arkansas 93, East Texas AM 87",
+   "detected_at": "2026-12-15 23:04:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/East-Texas-AM-at-Central-Arkansas/538544"
+  },
+  {
+   "detail": "NCAA Mississippi State 85, Mississippi Valley State 47",
+   "detected_at": "2026-12-15 23:04:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Mississippi-Valley-State-at-Mississippi-State/529010"
+  },
+  {
+   "detail": "NCAA Radford 93, Bluefield 43",
+   "detected_at": "2026-12-15 23:04:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Bluefield-at-Radford/541531"
+  },
+  {
+   "detail": "NCAA Charlotte 84, Iona 71",
+   "detected_at": "2026-12-15 23:04:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Iona-at-Charlotte/540255"
+  },
+  {
+   "detail": "NCAA Holy Cross 90, Lesley 42",
+   "detected_at": "2026-12-15 23:03:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Lesley-at-Holy-Cross/540254"
+  },
+  {
+   "detail": "NCAA VCU 67, Central Connecticut State 38",
+   "detected_at": "2026-12-15 23:03:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Central-Connecticut-State-at-VCU/539800"
+  },
+  {
+   "detail": "NCAA Ohio State 99, Stony Brook 76",
+   "detected_at": "2026-12-15 23:03:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Stony-Brook-at-Ohio-State/537571"
+  },
+  {
+   "detail": "NCAA Siena 78, Monmouth 77",
+   "detected_at": "2026-12-15 23:03:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Siena-at-Monmouth/542599"
+  },
+  {
+   "detail": "NCAA Clemson 66, South Carolina 57",
+   "detected_at": "2026-12-15 23:03:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Clemson-at-South-Carolina/538543"
+  },
+  {
+   "detail": "NCAA Seton Hall 76, UNC Greensboro 61",
+   "detected_at": "2026-12-15 23:03:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/UNC-Greensboro-at-Seton-Hall/540260"
+  },
+  {
+   "detail": "NCAA Pittsburgh 93, Drexel 67",
+   "detected_at": "2026-12-15 23:03:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Drexel-at-Pittsburgh/530558"
+  },
+  {
+   "detail": "NCAA Creighton 85, Mount St Marys 53",
+   "detected_at": "2026-12-15 23:03:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Mount-St-Marys-at-Creighton/530560"
+  },
+  {
+   "detail": "NCAA High Point 86, North Carolina Central 58",
+   "detected_at": "2026-12-15 23:03:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/North-Carolina-Central-at-High-Point/539799"
+  },
+  {
+   "detail": "NCAA Brigham Young 106, Weber State 57",
+   "detected_at": "2026-12-15 23:03:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Weber-State-at-Brigham-Young/541169"
+  },
+  {
+   "detail": "NCAA Ole Miss 94, Youngstown State 64",
+   "detected_at": "2026-12-15 23:02:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Youngstown-State-at-Ole-Miss/540262"
+  },
+  {
+   "detail": "NCAA Texas Tech 79, Incarnate Word 35",
+   "detected_at": "2026-12-15 23:02:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Incarnate-Word-at-Texas-Tech/540256"
+  },
+  {
+   "detail": "NCAA UConn 97, Delaware State 54",
+   "detected_at": "2026-12-15 23:02:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Delaware-State-at-UConn/540263"
+  },
+  {
+   "detail": "NCAA Duke 80, Campbell 69",
+   "detected_at": "2026-12-15 23:02:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Campbell-at-Duke/530559"
+  },
+  {
+   "detail": "Bosnian BiH Liga Basket Zivinice 90, KK Gradina Srebrenik 67",
+   "detected_at": "2026-12-15 23:01:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Basket-Zivinice-at-KK-Gradina-Srebrenik/540977"
+  },
+  {
+   "detail": "Bosnian BiH Liga + Benjamin Nisic → Basket Zivinice",
+   "detected_at": "2026-12-15 23:01:54",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 Union Rennes Basket 92, Laval US 85",
+   "detected_at": "2026-12-15 23:01:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Union-Rennes-Basket-at-Laval-US/535887"
+  },
+  {
+   "detail": "French NM1 Toulouse Basket Club 80, Union Tarbes Lourdes Pyrennes Basket 63",
+   "detected_at": "2026-12-15 23:01:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Union-Tarbes-Lourdes-Pyrennes-Basket-at-Toulouse-Basket-Club/535889"
+  },
+  {
+   "detail": "French NM1 ~ MOVED Eddy Djedje → Union Tarbes Lourdes Pyrennes Basket (from BC Avenir du Rail)",
+   "detected_at": "2026-12-15 23:01:36",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Eurocup Bahcesehir Koleji 77, BAXI Manresa 65",
+   "detected_at": "2026-12-15 23:01:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Bahcesehir-Koleji-at-BAXI-Manresa/527296"
+  },
+  {
+   "detail": "French NM1 CEP Lorient 77, Aurore de Vitre 75",
+   "detected_at": "2026-12-15 23:01:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/CEP-Lorient-at-Aurore-de-Vitre/535890"
+  },
+  {
+   "detail": "French NM1 JSA Bordeaux Basket 84, Union Tours Metropole Basket 67",
+   "detected_at": "2026-12-15 23:01:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Union-Tours-Metropole-Basket-at-JSA-Bordeaux-Basket/535885"
+  },
+  {
+   "detail": "NBA SAS 117, CLE 113",
+   "detected_at": "2026-12-15 23:01:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600366"
+  },
+  {
+   "detail": "French NM1 FC Mulhouse Basket 90, Etoile Charleville Mezieres 65",
+   "detected_at": "2026-12-15 23:01:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Etoile-Charleville-Mezieres-at-FC-Mulhouse-Basket/535802"
+  },
+  {
+   "detail": "French NM1 Lyonso Basket 74, Berck Rang Du Fliers 65",
+   "detected_at": "2026-12-15 23:00:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Lyonso-Basket-at-Berck-Rang-Du-Fliers/535803"
+  },
+  {
+   "detail": "French NM1 + Momath Seck → Lyonso Basket",
+   "detected_at": "2026-12-15 23:00:55",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 ~ MOVED Arthur Minkonda → Lyonso Basket (from BBC Nyon)",
+   "detected_at": "2026-12-15 23:00:55",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 + Tom Dary-Sagnes → Berck Rang Du Fliers",
+   "detected_at": "2026-12-15 23:00:55",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 Val De Seine 86, BC Orchies 50",
+   "detected_at": "2026-12-15 23:00:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Val-De-Seine-at-BC-Orchies/535804"
+  },
+  {
+   "detail": "French NM1 + Ahmed Doumbia → Val De Seine",
+   "detected_at": "2026-12-15 23:00:47",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 + Adama Dembele → BC Orchies",
+   "detected_at": "2026-12-15 23:00:47",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 + Joseph Rura → BC Orchies",
+   "detected_at": "2026-12-15 23:00:47",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 + Simon Delve → BC Orchies",
+   "detected_at": "2026-12-15 23:00:47",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 Saint Vallier 95, Saint Chamond NM1 81",
+   "detected_at": "2026-12-15 23:00:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Saint-Vallier-at-Saint-Chamond-NM1/535805"
+  },
+  {
    "detail": "French NM1 Vendee Challans Basket 103, Les Sables Vendee Basket 82",
    "detected_at": "2026-12-15 23:00:21",
    "source": "SCORES",
@@ -211,102 +603,11 @@
    "url": ""
   },
   {
-   "detail": "NCAA Creighton 85, Mount St Marys 53",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653830"
-  },
-  {
-   "detail": "NCAA St Thomas 81, UC San Diego 63",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653922"
-  },
-  {
-   "detail": "NCAA Tulsa 86, Jackson State 66",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654594"
-  },
-  {
    "detail": "NCAA Auburn 87, Middle Tennessee State 64",
    "detected_at": "2026-12-15 22:52:52",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6654617"
-  },
-  {
-   "detail": "NCAA Saint Louis 93, Florida AM 51",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656147"
-  },
-  {
-   "detail": "NCAA Sam Houston State 71, Omaha 67",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6660572"
-  },
-  {
-   "detail": "NCAA Wake Forest 96, Gardner Webb 61",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649524"
-  },
-  {
-   "detail": "NCAA Brigham Young 106, Weber State 57",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650987"
-  },
-  {
-   "detail": "NCAA Clemson 66, South Carolina 57",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653023"
-  },
-  {
-   "detail": "NCAA Colorado 99, Cal Poly 79",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654725"
-  },
-  {
-   "detail": "NCAA New Mexico 92, Mercer 77",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655213"
-  },
-  {
-   "detail": "NCAA Seattle 81, Austin Peay 61",
-   "detected_at": "2026-12-15 22:52:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650004"
-  },
-  {
-   "detail": "NCAA Ohio State 99, Stony Brook 76",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652022"
-  },
-  {
-   "detail": "NCAA High Point 86, North Carolina Central 58",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650831"
   },
   {
    "detail": "NCAA East Tennessee State 84, Northern Kentucky 66",
@@ -316,13 +617,6 @@
    "url": "https://www.ncaa.com/game/6651260"
   },
   {
-   "detail": "NCAA UConn 97, Delaware State 54",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651368"
-  },
-  {
    "detail": "NCAA North Carolina 86, NC State 84",
    "detected_at": "2026-12-15 22:52:51",
    "source": "SCORES",
@@ -330,81 +624,11 @@
    "url": "https://www.ncaa.com/game/6651462"
   },
   {
-   "detail": "NCAA Pittsburgh 93, Drexel 67",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652198"
-  },
-  {
    "detail": "NCAA Illinois Chicago 79, Indiana State 64",
    "detected_at": "2026-12-15 22:52:51",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6653263"
-  },
-  {
-   "detail": "NCAA Ole Miss 94, Youngstown State 64",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653400"
-  },
-  {
-   "detail": "NCAA VCU 67, Central Connecticut State 38",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654486"
-  },
-  {
-   "detail": "NCAA Charlotte 84, Iona 71",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654810"
-  },
-  {
-   "detail": "NCAA Mississippi State 85, Mississippi Valley State 47",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649248"
-  },
-  {
-   "detail": "NCAA Texas Tech 79, Incarnate Word 35",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654826"
-  },
-  {
-   "detail": "NCAA Central Arkansas 93, East Texas AM 87",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655697"
-  },
-  {
-   "detail": "NCAA Little Rock 84, Milwaukee 69",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651790"
-  },
-  {
-   "detail": "NCAA Maryland 95, Morgan State 51",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652136"
-  },
-  {
-   "detail": "NCAA Drake 79, Evansville 74",
-   "detected_at": "2026-12-15 22:52:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653020"
   },
   {
    "detail": "French LNB Pro B ADA Blois Basket 81, Champagne Chalons Reims CB 71",
@@ -461,20 +685,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/John_Poulakidas"
-  },
-  {
-   "detail": "NCAA Siena 78, Monmouth 77",
-   "detected_at": "2026-12-15 16:30:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651302"
-  },
-  {
-   "detail": "NCAA Morehead State 80, North Alabama 69",
-   "detected_at": "2026-12-15 16:00:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655811"
   },
   {
    "detail": "Terance Mann  ~ 73135: team -> Brooklyn Nets",
@@ -1600,13 +1810,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Olympiacos-at-Paris-Basketball/526942"
-  },
-  {
-   "detail": "Eurocup Bahcesehir Koleji 77, BAXI Manresa 65",
-   "detected_at": "2026-12-15 13:42:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Bahcesehir-Koleji-at-BAXI-Manresa/527296"
   },
   {
    "detail": "Euroleague Virtus Bologna 96, ASVEL Basket 83",
@@ -10127,209 +10330,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Cornerstone-at-Wright-State/544490"
-  },
-  {
-   "detail": "NCAA Yale 98, Rhode Island College 47",
-   "detected_at": "2026-12-09 19:32:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Rhode-Island-College-at-Yale/542582"
-  },
-  {
-   "detail": "NCAA Georgia Tech 71, The Citadel 62",
-   "detected_at": "2026-12-09 19:32:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/The-Citadel-at-Georgia-Tech/539781"
-  },
-  {
-   "detail": "NCAA Coastal Carolina 59, East Carolina 53",
-   "detected_at": "2026-12-09 19:32:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Coastal-Carolina-at-East-Carolina/539134"
-  },
-  {
-   "detail": "NCAA South Florida 85, Jacksonville 82",
-   "detected_at": "2026-12-09 19:31:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Jacksonville-at-South-Florida/539133"
-  },
-  {
-   "detail": "NCAA George Washington 88, American University 67",
-   "detected_at": "2026-12-09 19:31:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/American-University-at-George-Washington/532369"
-  },
-  {
-   "detail": "NCAA Siena 92, St Bonaventure 90",
-   "detected_at": "2026-12-09 19:31:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/St-Bonaventure-at-Siena/532368"
-  },
-  {
-   "detail": "NCAA Massachusetts 77, Western Michigan 74",
-   "detected_at": "2026-12-09 19:31:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Western-Michigan-at-Massachusetts/532014"
-  },
-  {
-   "detail": "NCAA Toledo 80, Eastern Michigan 67",
-   "detected_at": "2026-12-09 19:31:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Eastern-Michigan-at-Toledo/532013"
-  },
-  {
-   "detail": "NCAA Kent State 86, Central Michigan 71",
-   "detected_at": "2026-12-09 19:31:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Kent-State-at-Central-Michigan/532011"
-  },
-  {
-   "detail": "NCAA Xavier 95, Fort Wayne 55",
-   "detected_at": "2026-12-09 19:31:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Fort-Wayne-at-Xavier/530540"
-  },
-  {
-   "detail": "Eurocup Siblo San Pablo Burgos 100, Aris Midea Thessaloniki 73",
-   "detected_at": "2026-12-09 19:31:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Aris-Midea-Thessaloniki-at-Siblo-San-Pablo-Burgos/527278"
-  },
-  {
-   "detail": "Eurocup ~ MOVED Enoch Cheeks → Aris Midea Thessaloniki (from Port of Antwerp Giants)",
-   "detected_at": "2026-12-09 19:31:02",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Eurocup ~ RETURN Code Mbengue → Siblo San Pablo Burgos (from Burgos Liga U)",
-   "detected_at": "2026-12-09 19:31:02",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup Korfez Mansia 105, Manchester Basketball 104",
-   "detected_at": "2026-12-09 19:30:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Korfez-Mansia-at-Manchester-Basketball/545066"
-  },
-  {
-   "detail": "German Pro A Gartenzaun24 Baskets Paderborn 89, Walter Tigers Tubingen 83",
-   "detected_at": "2026-12-09 19:30:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Walter-Tigers-Tubingen-at-Gartenzaun24-Baskets-Paderborn/528180"
-  },
-  {
-   "detail": "FIBA Europe Cup KB Bashkimi Prizren 116, BC Kalev Cramo 109",
-   "detected_at": "2026-12-09 19:30:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/BC-Kalev-Cramo-at-KB-Bashkimi-Prizren/545065"
-  },
-  {
-   "detail": "FIBA Europe Cup Gladiators Trier 102, KK Split 94",
-   "detected_at": "2026-12-09 19:30:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Gladiators-Trier-at-KK-Split/545059"
-  },
-  {
-   "detail": "FIBA Europe Cup + Edney Manuel → Gladiators Trier",
-   "detected_at": "2026-12-09 19:30:42",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup Dziki Warszawa 90, Iraklis BC 82",
-   "detected_at": "2026-12-09 19:30:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Iraklis-BC-at-Dziki-Warszawa/545068"
-  },
-  {
-   "detail": "Finnish Korisliiga Joensuun Kataja 82, Nilan Bisons 57",
-   "detected_at": "2026-12-09 19:30:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Joensuun-Kataja-at-Nilan-Bisons/537412"
-  },
-  {
-   "detail": "Finnish Korisliiga + Pepe Ramo → Nilan Bisons",
-   "detected_at": "2026-12-09 19:30:32",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Finnish Korisliiga Kauhajoki Karhu 90, Kipina 75",
-   "detected_at": "2026-12-09 19:30:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Kipina-at-Kauhajoki-Karhu/537414"
-  },
-  {
-   "detail": "Finnish Korisliiga Helsinki Seagulls 83, Salon Vilpas 78",
-   "detected_at": "2026-12-09 19:30:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/Salon-Vilpas-at-Helsinki-Seagulls/537413"
-  },
-  {
-   "detail": "JaVale McGee  ~ team: Shanghai Sharks -> Free agent",
-   "detected_at": "2026-12-09 18:43:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/JaVale_McGee"
-  },
-  {
-   "detail": "JaVale McGee  ~ league: CBA -> -",
-   "detected_at": "2026-12-09 18:43:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/JaVale_McGee"
-  },
-  {
-   "detail": "JaVale McGee  ~ number: 11 -> -",
-   "detected_at": "2026-12-09 18:43:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/JaVale_McGee"
-  },
-  {
-   "detail": "JaVale McGee  ~ CAREER  + 2026 Shanghai Sharks",
-   "detected_at": "2026-12-09 18:43:26",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/JaVale_McGee"
-  },
-  {
-   "detail": "NCAA Kennesaw State 75, Georgia State 73",
-   "detected_at": "2026-12-09 18:23:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Kennesaw-State-at-Georgia-State/543758"
-  },
-  {
-   "detail": "NCAA Brown 91, Wheaton College MA 59",
-   "detected_at": "2026-12-09 18:23:20",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Wheaton-College-MA-at-Brown/533389"
   }
  ],
  "feeds": {
@@ -10354,12 +10354,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12540,
-   "last": "2026-12-15 15:18:32"
+   "count": 12549,
+   "last": "2026-12-15 23:01:54"
   },
   "SCORES": {
-   "count": 22187,
-   "last": "2026-12-15 23:00:21"
+   "count": 22205,
+   "last": "2026-12-15 23:06:11"
   },
   "SHEETS": {
    "count": 5454,
@@ -10374,10 +10374,10 @@
    "last": "2026-12-15 22:58:33"
   },
   "WIKIWATCH": {
-   "count": 771,
-   "last": "2026-12-15 15:23:01"
+   "count": 773,
+   "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-15T23:00:32",
- "total": 61850
+ "generated_at": "2026-12-15T23:08:10",
+ "total": 61879
 }
