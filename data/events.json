@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Swedish Basketligan Jamtland Basket 116, Uppsala Basket 89",
+   "detected_at": "2026-12-16 13:44:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Uppsala-Basket-at-Jamtland-Basket/524679"
+  },
+  {
+   "detail": "Euroleague Baskonia 78, Barca 72",
+   "detected_at": "2026-12-16 13:43:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Barca-at-Baskonia/526945"
+  },
+  {
    "detail": "Eurocup Dolomiti Energia Trento 129, BV Chemnitz 99 123",
    "detected_at": "2026-12-16 13:28:20",
    "source": "SCORES",
@@ -10322,20 +10336,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Lawson_Lovering"
-  },
-  {
-   "detail": "Lawson Lovering  ~ CAREER  + 2026–present Memphis Hustle",
-   "detected_at": "2026-12-10 07:13:24",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Lawson_Lovering"
-  },
-  {
-   "detail": "NCAA Sacramento State 116, Bethesda University 55",
-   "detected_at": "2026-12-10 06:52:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-09/Bethesda-University-at-Sacramento-State/539783"
   }
  ],
  "feeds": {
@@ -10364,8 +10364,8 @@
    "last": "2026-12-16 12:41:43"
   },
   "SCORES": {
-   "count": 22267,
-   "last": "2026-12-16 13:28:20"
+   "count": 22269,
+   "last": "2026-12-16 13:44:52"
   },
   "SHEETS": {
    "count": 5454,
@@ -10384,6 +10384,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T13:39:51",
- "total": 62011
+ "generated_at": "2026-12-16T13:49:20",
+ "total": 62013
 }
