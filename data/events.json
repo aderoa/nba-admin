@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Cleveland Charge 106, Motor City Cruise 102",
+   "detected_at": "2026-12-16 15:58:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Swedish Basketligan Jamtland Basket 116, Uppsala Basket 89",
    "detected_at": "2026-12-16 13:44:52",
    "source": "SCORES",
@@ -597,13 +604,6 @@
   },
   {
    "detail": "G League Grand Rapids Gold 108, Wisconsin Herd 105",
-   "detected_at": "2026-12-16 11:29:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "G League Cleveland Charge 106, Motor City Cruise 102",
    "detected_at": "2026-12-16 11:29:28",
    "source": "SCORES",
    "type": "FINAL",
@@ -10365,7 +10365,7 @@
   },
   "SCORES": {
    "count": 22269,
-   "last": "2026-12-16 13:44:52"
+   "last": "2026-12-16 15:58:44"
   },
   "SHEETS": {
    "count": 5454,
@@ -10384,6 +10384,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T15:56:17",
+ "generated_at": "2026-12-16T15:59:20",
  "total": 62013
 }
