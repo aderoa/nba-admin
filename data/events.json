@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Eurocup JL Bourg en Bresse 91, Neptunas 84",
+   "detected_at": "2026-12-16 12:28:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Neptunas-at-JL-Bourg-en-Bresse/527300"
+  },
+  {
    "detail": "Eurocup Buducnost Voli Podgorica 103, Tofas SC 90",
    "detected_at": "2026-12-16 12:13:05",
    "source": "SCORES",
@@ -10329,13 +10336,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-09/TalTech-ALEXELA-at-BK-Ogre/537116"
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League + Patrick Otto Mae → TalTech ALEXELA",
-   "detected_at": "2026-12-10 06:50:17",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10364,8 +10364,8 @@
    "last": "2026-12-16 11:32:09"
   },
   "SCORES": {
-   "count": 22246,
-   "last": "2026-12-16 12:13:05"
+   "count": 22247,
+   "last": "2026-12-16 12:28:32"
   },
   "SHEETS": {
    "count": 5454,
@@ -10384,6 +10384,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T12:27:04",
- "total": 61983
+ "generated_at": "2026-12-16T12:29:38",
+ "total": 61984
 }
