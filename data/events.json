@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "Nemanja Nedović  ~ team: Free agent -> Unicaja Málaga",
+   "detected_at": "2026-12-16 11:52:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_Nedovi%C4%87"
+  },
+  {
+   "detail": "Nemanja Nedović  ~ league: - -> Liga ACB BCL",
+   "detected_at": "2026-12-16 11:52:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_Nedovi%C4%87"
+  },
+  {
+   "detail": "Nemanja Nedović  ~ number: - -> 16",
+   "detected_at": "2026-12-16 11:52:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_Nedovi%C4%87"
+  },
+  {
+   "detail": "Nemanja Nedović  ~ CAREER  + 2015–2018 Unicaja Málaga",
+   "detected_at": "2026-12-16 11:52:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_Nedovi%C4%87"
+  },
+  {
+   "detail": "Nemanja Nedović  ~ CAREER  + 2026–present Unicaja Málaga",
+   "detected_at": "2026-12-16 11:52:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_Nedovi%C4%87"
+  },
+  {
+   "detail": "Eurocup KK Cedevita Olimpija Ljubljana 76, Rigas Zelli 48",
+   "detected_at": "2026-12-16 11:43:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Rigas-Zelli-at-KK-Cedevita-Olimpija-Ljubljana/527307"
+  },
+  {
+   "detail": "NBA DEN 120, POR 111",
+   "detected_at": "2026-12-16 11:42:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600367"
+  },
+  {
    "detail": "NCAA Texas San Antonio 85, Our Lady of the Lake 55",
    "detected_at": "2026-12-16 11:37:08",
    "source": "SCORES",
@@ -10287,55 +10336,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup ~ MOVED Charles Thompson → Fitness First Wurzburg Baskets (from sOliver Baskets)",
-   "detected_at": "2026-12-10 06:50:10",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup ~ MOVED Sam Griffin → Fitness First Wurzburg Baskets (from sOliver Baskets)",
-   "detected_at": "2026-12-10 06:50:10",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup ~ MOVED Kenny Dye → Fitness First Wurzburg Baskets (from sOliver Baskets)",
-   "detected_at": "2026-12-10 06:50:10",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup ~ MOVED Eddie Colbert III → Fitness First Wurzburg Baskets (from sOliver Baskets)",
-   "detected_at": "2026-12-10 06:50:10",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup ~ MOVED Alen Pjanic → Fitness First Wurzburg Baskets (from sOliver Baskets)",
-   "detected_at": "2026-12-10 06:50:10",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup ~ MOVED Lukas Herzog → Fitness First Wurzburg Baskets (from sOliver Baskets)",
-   "detected_at": "2026-12-10 06:50:10",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup ~ MOVED Calvin Wishart → Fitness First Wurzburg Baskets (from sOliver Baskets)",
-   "detected_at": "2026-12-10 06:50:10",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10364,8 +10364,8 @@
    "last": "2026-12-16 11:32:09"
   },
   "SCORES": {
-   "count": 22242,
-   "last": "2026-12-16 11:37:08"
+   "count": 22244,
+   "last": "2026-12-16 11:43:09"
   },
   "SHEETS": {
    "count": 5454,
@@ -10376,14 +10376,14 @@
    "last": "2026-12-13 16:42:38"
   },
   "WIKI": {
-   "count": 11285,
-   "last": "2026-12-16 11:26:46"
+   "count": 11290,
+   "last": "2026-12-16 11:52:25"
   },
   "WIKIWATCH": {
    "count": 773,
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T11:40:27",
- "total": 61974
+ "generated_at": "2026-12-16T11:52:31",
+ "total": 61981
 }
