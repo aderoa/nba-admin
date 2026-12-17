@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Rui Hachimura  ~ CAREER  + – Los Angeles Clippers",
+   "detected_at": "2026-12-16 20:24:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Rui_Hachimura"
+  },
+  {
+   "detail": "Rui Hachimura  ~ CAREER  + -present Denver Nuggets",
+   "detected_at": "2026-12-16 20:24:43",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Rui_Hachimura"
+  },
+  {
+   "detail": "NCAA San Francisco 64, Texas State 52",
+   "detected_at": "2026-12-16 20:16:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655327"
+  },
+  {
+   "detail": "NCAA Boise State 87, Utah Valley 53",
+   "detected_at": "2026-12-16 20:16:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653446"
+  },
+  {
+   "detail": "NCAA Louisville 73, Long Island 57",
+   "detected_at": "2026-12-16 20:16:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654713"
+  },
+  {
    "detail": "NCAA Southern Indiana 74, Bellarmine 67",
    "detected_at": "2026-12-16 20:12:10",
    "source": "SCORES",
@@ -10320,38 +10355,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "G League Iowa Wolves 118, Motor City Cruise 110",
-   "detected_at": "2026-12-11 10:26:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "G League Stockton Kings 130, Valley Suns 127",
-   "detected_at": "2026-12-11 10:26:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "2026-12-10  Assigned: Johnny Furphy (Boom)",
-   "detected_at": "2026-12-11 10:24:32",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-10  Waived: Abou Ousmane (Blue Coats)",
-   "detected_at": "2026-12-11 10:24:32",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-10  Waived: Kevion Nolan (Squadron)",
-   "detected_at": "2026-12-11 10:24:32",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
   }
  ],
  "feeds": {
@@ -10380,8 +10383,8 @@
    "last": "2026-12-16 20:06:36"
   },
   "SCORES": {
-   "count": 22335,
-   "last": "2026-12-16 20:12:10"
+   "count": 22338,
+   "last": "2026-12-16 20:16:04"
   },
   "SHEETS": {
    "count": 5454,
@@ -10392,14 +10395,14 @@
    "last": "2026-12-13 16:42:38"
   },
   "WIKI": {
-   "count": 11306,
-   "last": "2026-12-16 20:01:25"
+   "count": 11308,
+   "last": "2026-12-16 20:24:43"
   },
   "WIKIWATCH": {
    "count": 773,
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T20:15:44",
- "total": 62095
+ "generated_at": "2026-12-16T20:24:48",
+ "total": 62100
 }
