@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague Real Madrid 107, Valencia Basket 101",
+   "detected_at": "2026-12-17 14:12:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Valencia-Basket-at-Real-Madrid/526952"
+  },
+  {
    "detail": "Dominique Jones  ~ team: Free agent -> Nanjing Monkey Kings",
    "detected_at": "2026-12-17 14:02:44",
    "source": "WIKI",
@@ -10370,13 +10377,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "French LNB Pro B Hermine Nantes Atlantique 106, Fos Sur Mer Byers 76",
-   "detected_at": "2026-12-11 16:03:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Fos-Sur-Mer-Byers-at-Hermine-Nantes-Atlantique/537932"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-17 08:19:20"
   },
   "SCORES": {
-   "count": 22407,
-   "last": "2026-12-17 13:46:56"
+   "count": 22408,
+   "last": "2026-12-17 14:12:35"
   },
   "SHEETS": {
    "count": 5482,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-17T14:12:28",
- "total": 62318
+ "generated_at": "2026-12-17T14:14:53",
+ "total": 62319
 }
