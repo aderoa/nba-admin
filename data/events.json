@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Aaron Gordon  ~ team: Los Angeles Clippers -> Denver Nuggets",
+   "detected_at": "2026-12-16 20:46:57",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "detail": "NCAA Louisiana Tech 73, Troy 70",
+   "detected_at": "2026-12-16 20:45:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655267"
+  },
+  {
+   "detail": "NCAA Texas 88, Memphis 76",
+   "detected_at": "2026-12-16 20:45:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650937"
+  },
+  {
    "detail": "NBA NYK 114, NOP 113",
    "detected_at": "2026-12-16 20:26:28",
    "source": "SCORES",
@@ -10334,27 +10355,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Yiftach_Ziv"
-  },
-  {
-   "detail": "Yiftach Ziv  ~ CAREER  + 2014–2016 Maccabi Haifa",
-   "detected_at": "2026-12-11 10:31:34",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Yiftach_Ziv"
-  },
-  {
-   "detail": "Yiftach Ziv  ~ CAREER  + 2015 → Elitzur Ramle (loan)",
-   "detected_at": "2026-12-11 10:31:34",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Yiftach_Ziv"
-  },
-  {
-   "detail": "G League Rip City Remix 137, Valley Suns 136",
-   "detected_at": "2026-12-11 10:26:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10383,8 +10383,8 @@
    "last": "2026-12-16 20:06:36"
   },
   "SCORES": {
-   "count": 22340,
-   "last": "2026-12-16 20:26:28"
+   "count": 22342,
+   "last": "2026-12-16 20:45:46"
   },
   "SHEETS": {
    "count": 5454,
@@ -10395,14 +10395,14 @@
    "last": "2026-12-13 16:42:38"
   },
   "WIKI": {
-   "count": 11308,
-   "last": "2026-12-16 20:24:43"
+   "count": 11309,
+   "last": "2026-12-16 20:46:57"
   },
   "WIKIWATCH": {
    "count": 773,
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T20:38:28",
- "total": 62102
+ "generated_at": "2026-12-16T20:47:02",
+ "total": 62105
 }
