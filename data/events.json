@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "Aaron Gordon  ~ team: Denver Nuggets -> Los Angeles Clippers",
+   "detected_at": "2026-12-16 21:55:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "detail": "Aaron Gordon  ~ position: Power forward / small forward -> Power forward",
+   "detected_at": "2026-12-16 21:55:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "detail": "Aaron Gordon  ~ number: 32 -> -",
+   "detected_at": "2026-12-16 21:55:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "detail": "Aaron Gordon  ~ CAREER  + – Denver Nuggets",
+   "detected_at": "2026-12-16 21:55:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "detail": "Aaron Gordon  ~ CAREER  + –present Los Angeles Clippers",
+   "detected_at": "2026-12-16 21:55:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "detail": "NBA LAL 121, MIN 118",
+   "detected_at": "2026-12-16 21:54:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600380"
+  },
+  {
    "detail": "2026-12-17  Denver Nuggets received forward Rui Hachimura from LA Clippers.",
    "detected_at": "2026-12-16 21:19:49",
    "source": "TRANSACTIONS",
@@ -10307,48 +10349,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Jordan_Poole"
-  },
-  {
-   "detail": "Ángel Delgado  ~ team: Free Agent -> Força Lleida",
-   "detected_at": "2026-12-11 10:31:34",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/%C3%81ngel_Delgado"
-  },
-  {
-   "detail": "Ángel Delgado  ~ league: - -> Liga ACB",
-   "detected_at": "2026-12-11 10:31:34",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/%C3%81ngel_Delgado"
-  },
-  {
-   "detail": "Ángel Delgado  ~ CAREER  + 2026– Força Lleida",
-   "detected_at": "2026-12-11 10:31:34",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/%C3%81ngel_Delgado"
-  },
-  {
-   "detail": "Trey Murphy III  ~ number: 25 -> -",
-   "detected_at": "2026-12-11 10:31:34",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Trey_Murphy_III"
-  },
-  {
-   "detail": "Trey Murphy III  ~ CAREER  + –present Brooklyn Nets",
-   "detected_at": "2026-12-11 10:31:34",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Trey_Murphy_III"
-  },
-  {
-   "detail": "Rob Edwards (basketball)  ~ team: Pallacanestro Reggiana -> Free Agent",
-   "detected_at": "2026-12-11 10:31:34",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Rob_Edwards_(basketball)"
   }
  ],
  "feeds": {
@@ -10377,8 +10377,8 @@
    "last": "2026-12-16 20:06:36"
   },
   "SCORES": {
-   "count": 22343,
-   "last": "2026-12-16 21:16:31"
+   "count": 22344,
+   "last": "2026-12-16 21:54:59"
   },
   "SHEETS": {
    "count": 5454,
@@ -10389,14 +10389,14 @@
    "last": "2026-12-16 21:19:49"
   },
   "WIKI": {
-   "count": 11309,
-   "last": "2026-12-16 20:46:57"
+   "count": 11314,
+   "last": "2026-12-16 21:55:25"
   },
   "WIKIWATCH": {
    "count": 773,
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T21:46:55",
- "total": 62112
+ "generated_at": "2026-12-16T21:55:31",
+ "total": 62118
 }
