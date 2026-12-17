@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Aaron Gordon  ~ team: Los Angeles Lakers -> Los Angeles Clippers",
+   "detected_at": "2026-12-16 20:01:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "detail": "Adrien Moerman  ~ number: - -> 18",
+   "detected_at": "2026-12-16 20:01:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Adrien_Moerman"
+  },
+  {
    "detail": "Aaron Gordon  ~ team: Denver Nuggets -> Los Angeles Lakers",
    "detected_at": "2026-12-16 19:38:40",
    "source": "WIKI",
@@ -10327,18 +10341,6 @@
    "detected_at": "2026-12-11 10:24:32",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-11  New Orleans Pelicans received guard Terance Mann from Brooklyn Nets.",
-   "detected_at": "2026-12-11 10:24:24",
-   "source": "TRANSACTIONS",
-   "type": "Trade"
-  },
-  {
-   "detail": "2026-12-11  New Orleans Pelicans received forward Michael Porter Jr. from Brooklyn Nets.",
-   "detected_at": "2026-12-11 10:24:24",
-   "source": "TRANSACTIONS",
-   "type": "Trade"
   }
  ],
  "feeds": {
@@ -10379,14 +10381,14 @@
    "last": "2026-12-13 16:42:38"
   },
   "WIKI": {
-   "count": 11304,
-   "last": "2026-12-16 19:38:40"
+   "count": 11306,
+   "last": "2026-12-16 20:01:25"
   },
   "WIKIWATCH": {
    "count": 773,
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T19:52:28",
- "total": 62082
+ "generated_at": "2026-12-16T20:01:31",
+ "total": 62084
 }
