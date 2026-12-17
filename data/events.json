@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Talen Horton-Tucker  ~ position: Shooting guard -> Point guard / shooting guard",
+   "detected_at": "2026-12-17 15:35:33",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Talen_Horton-Tucker"
+  },
+  {
+   "detail": "Talen Horton-Tucker  ~ 121522: position -> Shooting guard",
+   "detected_at": "2026-12-17 15:27:53",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "Point guard / shooting guard"
+  },
+  {
    "detail": "Mārtiņš Laksa  ~ CAREER  + 2026 Miasto Szkła Krosno",
    "detected_at": "2026-12-17 14:50:22",
    "source": "WIKI",
@@ -10363,20 +10377,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Steffon Bradford  ~ position: Power forward / center -> -",
-   "detected_at": "2026-12-11 17:03:29",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Steffon_Bradford"
-  },
-  {
-   "detail": "Steffon Bradford  ~ number: 14 -> -",
-   "detected_at": "2026-12-11 17:03:29",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Steffon_Bradford"
   }
  ],
  "feeds": {
@@ -10417,14 +10417,14 @@
    "last": "2026-12-17 09:32:02"
   },
   "WIKI": {
-   "count": 11388,
-   "last": "2026-12-17 14:50:22"
+   "count": 11389,
+   "last": "2026-12-17 15:35:33"
   },
   "WIKIWATCH": {
-   "count": 773,
-   "last": "2026-12-15 23:07:00"
+   "count": 774,
+   "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T15:26:58",
- "total": 62326
+ "generated_at": "2026-12-17T15:35:43",
+ "total": 62328
 }
