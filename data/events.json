@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Serbian KLS KK Hercegovac Gajdobra 94, KK Metalac Valjevo 68",
+   "detected_at": "2026-12-17 12:46:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/KK-Metalac-Valjevo-at-KK-Hercegovac-Gajdobra/545673"
+  },
+  {
+   "detail": "Serbian KLS KK Nis 76, KK Cacak 94 73",
+   "detected_at": "2026-12-17 12:46:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/KK-Cacak-94-at-KK-Nis/545668"
+  },
+  {
+   "detail": "Serbian KLS Borac Zemun 99, BKK Radnicki Beograd 80",
+   "detected_at": "2026-12-17 12:46:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/BKK-Radnicki-Beograd-at-Borac-Zemun/545671"
+  },
+  {
    "detail": "Euroleague Zalgiris 110, Hapoel Tel Aviv 109",
    "detected_at": "2026-12-17 12:12:41",
    "source": "SCORES",
@@ -10356,27 +10377,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "PBA - Governors Cup NLEX Road Warriors 108, Converge Fiber Xers 107",
-   "detected_at": "2026-12-11 16:02:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Converge-Fiber-Xers-at-NLEX-Road-Warriors/546785"
-  },
-  {
-   "detail": "German Pro B Fraport Skyliners Juniors 89, FC Bayern Munchen II 63",
-   "detected_at": "2026-12-11 16:02:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/FC-Bayern-Munchen-II-at-Fraport-Skyliners-Juniors/525753"
-  },
-  {
-   "detail": "Bulgarian NBL BC Balkan 75, Euroins Cherno More 70",
-   "detected_at": "2026-12-11 16:02:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/BC-Balkan-at-Euroins-Cherno-More/539915"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-17 08:19:20"
   },
   "SCORES": {
-   "count": 22402,
-   "last": "2026-12-17 12:12:41"
+   "count": 22405,
+   "last": "2026-12-17 12:46:30"
   },
   "SHEETS": {
    "count": 5482,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-17T12:44:24",
- "total": 62304
+ "generated_at": "2026-12-17T12:52:11",
+ "total": 62307
 }
