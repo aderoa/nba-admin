@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "G League San Diego Clippers 135, Stockton Kings 118",
+   "detected_at": "2026-12-17 13:46:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Rio Grande Valley Vipers 127, Mexico City Capitanes 94",
+   "detected_at": "2026-12-17 13:46:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Euroleague Fenerbahce Beko 98, Maccabi FOX Tel Aviv 85",
    "detected_at": "2026-12-17 13:12:56",
    "source": "SCORES",
@@ -4997,13 +5011,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://drive.google.com/file/d/17xbWzI5kQXPF-m6MLH_c-e12_N1VD1FZ/view"
-  },
-  {
-   "detail": "G League Rio Grande Valley Vipers 127, Mexico City Capitanes 94",
-   "detected_at": "2026-12-15 05:36:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "Uruguayan LUB MALVIN 91, ATENAS 86",
@@ -10370,13 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Antibes-at-JA-Vichy/537939"
-  },
-  {
-   "detail": "French LNB Pro B Orleans Loiret Basket 92, Alliance Sport Alsace 84",
-   "detected_at": "2026-12-11 16:02:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Orleans-Loiret-Basket-at-Alliance-Sport-Alsace/537940"
   }
  ],
  "feeds": {
@@ -10406,7 +10406,7 @@
   },
   "SCORES": {
    "count": 22407,
-   "last": "2026-12-17 13:12:56"
+   "last": "2026-12-17 13:46:56"
   },
   "SHEETS": {
    "count": 5482,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-17T13:46:25",
+ "generated_at": "2026-12-17T13:48:12",
  "total": 62309
 }
