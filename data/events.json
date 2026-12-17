@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "French LNB Espoirs Espoirs Le Mans 90, Espoirs Nanterre 71",
+   "detected_at": "2026-12-17 15:41:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Espoirs-Le-Mans-at-Espoirs-Nanterre/537649"
+  },
+  {
+   "detail": "French Jeep Elite Nanterre 92 96, Le Mans Sarthe Basket 89",
+   "detected_at": "2026-12-17 15:41:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Le-Mans-Sarthe-Basket-at-Nanterre-92/538664"
+  },
+  {
+   "detail": "Lebanese Division A Chabeb El Batroun 96, Atlas Ferzol 90",
+   "detected_at": "2026-12-17 15:41:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Chabeb-El-Batroun-at-Atlas-Ferzol/546246"
+  },
+  {
+   "detail": "Bulgarian NBL + Olin Carter III → Euroins Cherno More",
+   "detected_at": "2026-12-17 15:40:54",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "Talen Horton-Tucker  ~ position: Shooting guard -> Point guard / shooting guard",
    "detected_at": "2026-12-17 15:35:33",
    "source": "WIKI",
@@ -10349,34 +10377,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "French NM1 Union Rennes Basket 99, Toulouse Basket Club 69",
-   "detected_at": "2026-12-11 18:11:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Toulouse-Basket-Club-at-Union-Rennes-Basket/535880"
-  },
-  {
-   "detail": "French NM1 JSA Bordeaux Basket 78, Etoile Angers Basket 64",
-   "detected_at": "2026-12-11 18:11:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/JSA-Bordeaux-Basket-at-Etoile-Angers-Basket/535878"
-  },
-  {
-   "detail": "Cypriot Division A Proteas EKA AEL 83, Frederick Achilleas Kaimakliou 61",
-   "detected_at": "2026-12-11 18:11:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Proteas-EKA-AEL-at-Frederick-Achilleas-Kaimakliou/542076"
-  },
-  {
-   "detail": "Cypriot Division A + Giorgos Mouskis → Proteas EKA AEL",
-   "detected_at": "2026-12-11 18:11:21",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10401,12 +10401,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12595,
-   "last": "2026-12-17 08:19:20"
+   "count": 12596,
+   "last": "2026-12-17 15:40:54"
   },
   "SCORES": {
-   "count": 22408,
-   "last": "2026-12-17 14:12:35"
+   "count": 22411,
+   "last": "2026-12-17 15:41:18"
   },
   "SHEETS": {
    "count": 5482,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T15:38:52",
- "total": 62328
+ "generated_at": "2026-12-17T15:41:51",
+ "total": 62332
 }
