@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA St Bonaventure 77, Albany 60",
+   "detected_at": "2026-12-16 21:14:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Albany-at-St-Bonaventure/532375"
+  },
+  {
    "detail": "Aaron Gordon  ~ team: Los Angeles Clippers -> Denver Nuggets",
    "detected_at": "2026-12-16 20:46:57",
    "source": "WIKI",
@@ -468,13 +475,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600374"
-  },
-  {
-   "detail": "NCAA St Bonaventure 77, Albany 60",
-   "detected_at": "2026-12-16 19:16:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656053"
   },
   {
    "detail": "NCAA Oklahoma State 79, Oral Roberts 64",
@@ -10384,7 +10384,7 @@
   },
   "SCORES": {
    "count": 22342,
-   "last": "2026-12-16 20:45:46"
+   "last": "2026-12-16 21:14:00"
   },
   "SHEETS": {
    "count": 5454,
@@ -10403,6 +10403,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T21:11:50",
+ "generated_at": "2026-12-16T21:14:12",
  "total": 62105
 }
