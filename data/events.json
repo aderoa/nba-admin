@@ -1,6 +1,174 @@
 {
  "events": [
   {
+   "detail": "DEN  + ADDED  Hachimura, Rui",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "DEN  + ADDED  Jones Jr., Derrick",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "DEN  + ADDED  Dunn, Kris",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "DEN  - REMOVED Gordon, Aaron",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "DEN  - REMOVED Nnaji, Zeke",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "DEN  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 235008820.7 -> 225725106.7, col4: 190648704.6 -> 162645757.7, col5: 122984236.6 -> 85889713.67, col9: 606732324.9 -> 532351141",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "DEN  CHANGED Players Under Contract  -  col3: 217460512 -> 208176798, col4: 189982038 -> 161979091, col5: 122317569.9 -> 85223047",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "DEN  CHANGED Full Season Contracts  -  col3: 217460512 -> 208176798, col4: 189982038 -> 161979091, col5: 122317569.9 -> 85223047",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "DEN  CHANGED Avg, Salary (Mean) (ALL Compensation Obligations)  -  col6: 14 -> 15",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "DEN  CHANGED Avg, Salary (Mean) (No 10-Day K's)  -  col6: 1 -> 0",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAC  + ADDED  Gordon, Aaron",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "LAC  + ADDED  Nnaji, Zeke",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "ADDED"
+  },
+  {
+   "detail": "LAC  - REMOVED Hachimura, Rui",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "LAC  - REMOVED Jones Jr., Derrick",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "LAC  - REMOVED Dunn, Kris",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "REMOVED"
+  },
+  {
+   "detail": "LAC  CHANGED Wesley, Blake  -  TEAM SALARY CAP REPORT\n       -  LOS ANGELES CLIPPERS: 3 - 10-DAY -> 7 - WAIVED",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAC  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 197573361.5 -> 206857075.5, col4: 137162067.8 -> 165165014.8, col5: 26669032 -> 63763554.92, col9: 380825450.6 -> 455206634.5",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAC  CHANGED Players Under Contract  -  col3: 181056406.5 -> 190199349.1, col4: 137162067.8 -> 165165014.8, col5: 26669032 -> 63763554.92",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAC  CHANGED Full Season Contracts  -  col3: 180915635.1 -> 190199349.1, col4: 137162067.8 -> 165165014.8, col5: 26669032 -> 63763554.92",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAC  CHANGED 10-Day Contracts  -  col3: 140771.3218 -> 0",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAC  CHANGED Waived Contracts  -  col3: 2150917 -> 2291688.322",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAC  CHANGED Avg, Salary (Mean) (ALL Compensation Obligations)  -  col6: 15 -> 14",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAC  CHANGED Avg, Salary (Mean) (No 10-Day K's)  -  col6: 0 -> 1",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED Luxury Tax  -  col9: 17699178.67 -> 8415464.667",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED 2nd Incremental Tax Bracket  -  col9: 18476250 -> 8874010.167",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED 3rd Incremental Tax Bracket  -  col9: 31267500 -> 0",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED 4th Incremental Tax Bracket  -  col9: 4348206 -> 0",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED Tax Liability  -  col9: 71146956 -> 25929010.17",
+   "detected_at": "2026-12-17 08:24:36",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "NCAA Denver 71, Colorado Christian 40",
    "detected_at": "2026-12-17 08:22:45",
    "source": "SCORES",
@@ -10200,174 +10368,6 @@
    "detected_at": "2026-12-11 12:12:20",
    "source": "SHEETS",
    "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED Players Under Contract  -  col3: 194793947 -> 192654223, col4: 126872732.3 -> 123539399, col5: 48830113.33 -> 45496780",
-   "detected_at": "2026-12-11 12:12:20",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED Rest of Season Contracts  -  col3: 4110523 -> 1970799, col4: 3333333.333 -> 0, col5: 3333333.333 -> 0",
-   "detected_at": "2026-12-11 12:12:20",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED Waived Contracts  -  col3: 3333333.333 -> 5473057.333",
-   "detected_at": "2026-12-11 12:12:20",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED Avg, Salary (Mean) (ALL Compensation Obligations)  -  col6: 15 -> 14",
-   "detected_at": "2026-12-11 12:12:20",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED Avg, Salary (Mean) (No 10-Day K's)  -  col6: 0 -> 1",
-   "detected_at": "2026-12-11 12:12:20",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED Plumlee, Mason  -  col4: - -> 3333333.3333333335, col5: - -> 3333333.3333333335, col9: 2139724 -> 8806390.667",
-   "detected_at": "2026-12-11 12:10:21",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col4: 126872732.3 -> 130206065.7, col5: 48830113.33 -> 52163446.67, col9: 471485482.6 -> 478152149.3",
-   "detected_at": "2026-12-11 12:10:21",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED Players Under Contract  -  col4: 123539399 -> 126872732.3, col5: 45496780 -> 48830113.33",
-   "detected_at": "2026-12-11 12:10:21",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED Rest of Season Contracts  -  col4: 0 -> 3333333.333, col5: 0 -> 3333333.333",
-   "detected_at": "2026-12-11 12:10:21",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "BKN  + ADDED  Poole, Jordan",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "BKN  + ADDED  Murphy, Trey",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "BKN  - REMOVED Porter, Michael",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "REMOVED"
-  },
-  {
-   "detail": "BKN  - REMOVED Mann, Terance",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "REMOVED"
-  },
-  {
-   "detail": "BKN  CHANGED Randle, Julius  -  col10: Poole, Jordan -> -, col11: 1 - FULL SEASON -> -, col12: 34044642.0 -> -",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "BKN  CHANGED Sharpe, Day'Ron  -  col10: Murphy, Trey -> -, col11: 1 - FULL SEASON -> -, col12: 27000000.0 -> -, col13: 29000000.0 -> -, col14: 31000000.0 -> -",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "BKN  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 162505778.5 -> 167244270.5, col4: 118832828 -> 131832828, col5: 46411928 -> 77411928, col9: 345903740.9 -> 394642232.9",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "BKN  CHANGED Players Under Contract  -  col3: 160056357.5 -> 164794849.5, col4: 118832828 -> 131832828, col5: 46411928 -> 77411928",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "BKN  CHANGED Full Season Contracts  -  col3: 160056357.5 -> 164794849.5, col4: 118832828 -> 131832828, col5: 46411928 -> 77411928",
-   "detected_at": "2026-12-11 11:57:38",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "BKN  + ADDED  Porter, Michael",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "BKN  + ADDED  Randle, Julius",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "BKN  - REMOVED Poole, Jordan",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "REMOVED"
-  },
-  {
-   "detail": "BKN  - REMOVED Murphy, Trey",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "REMOVED"
-  },
-  {
-   "detail": "BKN  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 149410936.5 -> 162505778.5, col4: 112030360 -> 118832828, col5: 77411928 -> 46411928, col9: 357006430.9 -> 345903740.9",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "BKN  CHANGED Players Under Contract  -  col3: 146961515.5 -> 160056357.5, col4: 112030360 -> 118832828, col5: 77411928 -> 46411928",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "BKN  CHANGED Full Season Contracts  -  col3: 146961515.5 -> 160056357.5, col4: 112030360 -> 118832828, col5: 77411928 -> 46411928",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "NOL  + ADDED  Porter, Michael",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "NOL  + ADDED  Mann, Terance",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "NOL  - REMOVED Poole, Jordan",
-   "detected_at": "2026-12-11 11:56:18",
-   "source": "SHEETS",
-   "type": "REMOVED"
   }
  ],
  "feeds": {
@@ -10400,8 +10400,8 @@
    "last": "2026-12-17 08:22:45"
   },
   "SHEETS": {
-   "count": 5454,
-   "last": "2026-12-15 15:03:27"
+   "count": 5482,
+   "last": "2026-12-17 08:24:36"
   },
   "TRANSACTIONS": {
    "count": 738,
@@ -10416,6 +10416,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-17T08:22:56",
- "total": 62252
+ "generated_at": "2026-12-17T08:24:47",
+ "total": 62280
 }
