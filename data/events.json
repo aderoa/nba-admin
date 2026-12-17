@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Minnesota 72, Texas Southern 55",
+   "detected_at": "2026-12-17 09:24:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Texas-Southern-at-Minnesota/537456"
+  },
+  {
+   "detail": "Japanese B.League Shiga Lakestars 89, Ibaraki Robots 88",
+   "detected_at": "2026-12-17 09:24:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Ibaraki-Robots-at-Shiga-Lakestars/524932"
+  },
+  {
    "detail": "Swiss LNA Lugano Tigers 83, Zurich 70",
    "detected_at": "2026-12-17 08:38:03",
    "source": "SCORES",
@@ -13,13 +27,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Nilan-Bisons-at-Kipina/537420"
-  },
-  {
-   "detail": "Japanese B.League Shiga Lakestars 89, Ibaraki Robots 88",
-   "detected_at": "2026-12-17 08:36:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Ibaraki-Robots-at-Shiga-Lakestars/524932"
   },
   {
    "detail": "Italian Serie A2 Basket Fortituto Kontatto Bologna 84, Carpegna Prosciutto Basket Pesaro 65",
@@ -10368,12 +10375,6 @@
    "detected_at": "2026-12-11 12:16:19",
    "source": "SHEETS",
    "type": "CHANGED"
-  },
-  {
-   "detail": "SAC  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 215354408.2 -> 215436097.5, col9: 469910157.4 -> 469991846.7",
-   "detected_at": "2026-12-11 12:16:19",
-   "source": "SHEETS",
-   "type": "CHANGED"
   }
  ],
  "feeds": {
@@ -10402,8 +10403,8 @@
    "last": "2026-12-17 08:19:20"
   },
   "SCORES": {
-   "count": 22400,
-   "last": "2026-12-17 08:38:03"
+   "count": 22401,
+   "last": "2026-12-17 09:24:43"
   },
   "SHEETS": {
    "count": 5482,
@@ -10422,6 +10423,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-17T09:21:48",
- "total": 62286
+ "generated_at": "2026-12-17T09:24:50",
+ "total": 62287
 }
