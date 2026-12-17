@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Columbia 89, Norfolk State 77",
+   "detected_at": "2026-12-16 17:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652782"
+  },
+  {
+   "detail": "NCAA Georgia 90, West Georgia 71",
+   "detected_at": "2026-12-16 17:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654469"
+  },
+  {
    "detail": "Eurocup KK Cedevita Olimpija Ljubljana 76, Rigas Zelli 48",
    "detected_at": "2026-12-16 17:00:39",
    "source": "SCORES",
@@ -10322,20 +10336,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Sergio_Llull"
-  },
-  {
-   "detail": "G League Salt Lake City Stars 124, Santa Cruz Warriors 118",
-   "detected_at": "2026-12-10 12:36:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Facundo Campazzo  ~ height_in: 11 -> 10",
-   "detected_at": "2026-12-10 11:46:24",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Facundo_Campazzo"
   }
  ],
  "feeds": {
@@ -10364,8 +10364,8 @@
    "last": "2026-12-16 17:00:31"
   },
   "SCORES": {
-   "count": 22269,
-   "last": "2026-12-16 17:00:39"
+   "count": 22271,
+   "last": "2026-12-16 17:15:42"
   },
   "SHEETS": {
    "count": 5454,
@@ -10384,6 +10384,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T17:15:16",
- "total": 62021
+ "generated_at": "2026-12-16T17:16:47",
+ "total": 62023
 }
