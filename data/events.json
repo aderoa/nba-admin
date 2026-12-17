@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague Dubai 101, ASVEL Basket 85",
+   "detected_at": "2026-12-17 12:57:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Dubai-at-ASVEL-Basket/526951"
+  },
+  {
    "detail": "Serbian KLS KK Hercegovac Gajdobra 94, KK Metalac Valjevo 68",
    "detected_at": "2026-12-17 12:46:30",
    "source": "SCORES",
@@ -10370,13 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Pau-Orthez-at-Chorale-Roanne-Basket/538647"
-  },
-  {
-   "detail": "French Jeep Elite ~ RETURN Nathan Assira Engoute → Pau Orthez (from Espoirs Pau Lacq Orthez)",
-   "detected_at": "2026-12-11 16:02:44",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-17 08:19:20"
   },
   "SCORES": {
-   "count": 22405,
-   "last": "2026-12-17 12:46:30"
+   "count": 22406,
+   "last": "2026-12-17 12:57:49"
   },
   "SHEETS": {
    "count": 5482,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-17T12:56:47",
- "total": 62307
+ "generated_at": "2026-12-17T12:58:18",
+ "total": 62308
 }
