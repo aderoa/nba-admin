@@ -1,6 +1,42 @@
 {
  "events": [
   {
+   "detail": "2026-12-16  Denver Nuggets received forward Rui Hachimura from LA Clippers.",
+   "detected_at": "2026-12-17 09:32:02",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-16  Denver Nuggets received forward Derrick Jones Jr. from LA Clippers.",
+   "detected_at": "2026-12-17 09:32:02",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-16  Denver Nuggets received guard Kris Dunn from LA Clippers.",
+   "detected_at": "2026-12-17 09:32:02",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-16  LA Clippers received forward Zeke Nnaji from Denver Nuggets.",
+   "detected_at": "2026-12-17 09:32:02",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-16  LA Clippers received forward Aaron Gordon from Denver Nuggets.",
+   "detected_at": "2026-12-17 09:32:02",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-16  LA Clippers received draft consideration from Denver Nuggets.",
+   "detected_at": "2026-12-17 09:32:02",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
    "detail": "NCAA Minnesota 72, Texas Southern 55",
    "detected_at": "2026-12-17 09:24:43",
    "source": "SCORES",
@@ -10334,47 +10370,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "Terance Mann  ~ number: - -> 3",
-   "detected_at": "2026-12-11 13:13:00",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Terance_Mann"
-  },
-  {
-   "detail": "Michael Porter Jr.  ~ number: - -> 5",
-   "detected_at": "2026-12-11 13:13:00",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Michael_Porter_Jr."
-  },
-  {
-   "detail": "Jordan Poole  ~ number: - -> 12",
-   "detected_at": "2026-12-11 13:13:00",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jordan_Poole"
-  },
-  {
-   "detail": "Trey Murphy III  ~ number: - -> 7",
-   "detected_at": "2026-12-11 13:13:00",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Trey_Murphy_III"
-  },
-  {
-   "detail": "Otis Livingston II  ~ number: 11 -> 00",
-   "detected_at": "2026-12-11 12:28:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Otis_Livingston_II"
-  },
-  {
-   "detail": "SAC  CHANGED Plumlee, Mason  -  col3: 564398.8333 -> 646088.1382, col9: 564398.8333 -> 646088.1382",
-   "detected_at": "2026-12-11 12:16:19",
-   "source": "SHEETS",
-   "type": "CHANGED"
   }
  ],
  "feeds": {
@@ -10411,8 +10406,8 @@
    "last": "2026-12-17 08:24:36"
   },
   "TRANSACTIONS": {
-   "count": 738,
-   "last": "2026-12-16 21:19:49"
+   "count": 744,
+   "last": "2026-12-17 09:32:02"
   },
   "WIKI": {
    "count": 11362,
@@ -10423,6 +10418,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-17T09:30:56",
- "total": 62287
+ "generated_at": "2026-12-17T09:32:14",
+ "total": 62293
 }
