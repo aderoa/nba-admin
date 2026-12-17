@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA West Virginia 82, Northern Arizona 65",
+   "detected_at": "2026-12-16 18:31:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652467"
+  },
+  {
+   "detail": "NCAA Ohio 83, Ball State 78",
+   "detected_at": "2026-12-16 18:31:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652406"
+  },
+  {
    "detail": "NCAA Temple 81, Dartmouth 66",
    "detected_at": "2026-12-16 18:16:05",
    "source": "SCORES",
@@ -10322,20 +10336,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/Mount-St-Marys-at-Coppin-State/540226"
-  },
-  {
-   "detail": "NCAA Vermont 84, Merrimack College 74",
-   "detected_at": "2026-12-10 19:37:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/Vermont-at-Merrimack-College/540225"
-  },
-  {
-   "detail": "NCAA Virginia Tech 83, Maryland Eastern Shore 51",
-   "detected_at": "2026-12-10 19:37:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/Maryland-Eastern-Shore-at-Virginia-Tech/539784"
   }
  ],
  "feeds": {
@@ -10364,8 +10364,8 @@
    "last": "2026-12-16 18:02:42"
   },
   "SCORES": {
-   "count": 22292,
-   "last": "2026-12-16 18:16:05"
+   "count": 22294,
+   "last": "2026-12-16 18:31:06"
   },
   "SHEETS": {
    "count": 5454,
@@ -10384,6 +10384,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T18:30:33",
- "total": 62047
+ "generated_at": "2026-12-16T18:32:33",
+ "total": 62049
 }
