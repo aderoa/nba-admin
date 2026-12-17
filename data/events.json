@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Eurocup KK Cedevita Olimpija Ljubljana 76, Rigas Zelli 48",
+   "detected_at": "2026-12-16 17:00:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Rigas-Zelli-at-KK-Cedevita-Olimpija-Ljubljana/527307"
+  },
+  {
+   "detail": "Eurocup + Uros Stjepanovic → KK Cedevita Olimpija Ljubljana",
+   "detected_at": "2026-12-16 17:00:31",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Eurocup Umana Venezia 100, Turk Telekom 97",
+   "detected_at": "2026-12-16 17:00:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Umana-Venezia-at-Turk-Telekom/527303"
+  },
+  {
    "detail": "Ignas Brazdeikis  ~ team: Unicaja -> Unicaja Málaga",
    "detected_at": "2026-12-16 16:52:03",
    "source": "WIKI",
@@ -314,13 +335,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Nemanja_Nedovi%C4%87"
-  },
-  {
-   "detail": "Eurocup KK Cedevita Olimpija Ljubljana 76, Rigas Zelli 48",
-   "detected_at": "2026-12-16 11:43:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Rigas-Zelli-at-KK-Cedevita-Olimpija-Ljubljana/527307"
   },
   {
    "detail": "NBA DEN 120, POR 111",
@@ -734,13 +748,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "Eurocup Umana Venezia 100, Turk Telekom 97",
-   "detected_at": "2026-12-16 11:28:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Umana-Venezia-at-Turk-Telekom/527303"
   },
   {
    "detail": "Eurocup U Banca Transilvania Cluj Napoca 110, Siauliai 98",
@@ -10329,13 +10336,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Facundo_Campazzo"
-  },
-  {
-   "detail": "Facundo Campazzo  ~ weight_lb: 195 -> 185",
-   "detected_at": "2026-12-10 11:46:24",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Facundo_Campazzo"
   }
  ],
  "feeds": {
@@ -10360,12 +10360,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12572,
-   "last": "2026-12-16 12:41:43"
+   "count": 12573,
+   "last": "2026-12-16 17:00:31"
   },
   "SCORES": {
    "count": 22269,
-   "last": "2026-12-16 15:58:44"
+   "last": "2026-12-16 17:00:39"
   },
   "SHEETS": {
    "count": 5454,
@@ -10384,6 +10384,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T16:57:57",
- "total": 62020
+ "generated_at": "2026-12-16T17:01:23",
+ "total": 62021
 }
