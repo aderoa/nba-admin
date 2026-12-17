@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "NCAA UMass Lowell 133, Fisher 56",
+   "detected_at": "2026-12-16 19:05:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Fisher-at-UMass-Lowell/542176"
+  },
+  {
+   "detail": "NCAA Alabama State 58, West Florida 57",
+   "detected_at": "2026-12-16 19:05:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Alabama-State-at-West-Florida/541170"
+  },
+  {
+   "detail": "NCAA Arkansas Pine Bluff 128, Ecclesia College 70",
+   "detected_at": "2026-12-16 19:05:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Ecclesia-College-at-Arkansas-Pine-Bluff-/544366"
+  },
+  {
+   "detail": "NCAA Jacksonville State 93, Reinhardt 50",
+   "detected_at": "2026-12-16 19:04:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Reinhardt-at-Jacksonville-State/543767"
+  },
+  {
+   "detail": "NCAA Rice 74, College Of Biblical Studies 64",
+   "detected_at": "2026-12-16 19:04:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/College-Of-Biblical-Studies-at-Rice/540268"
+  },
+  {
+   "detail": "NCAA Georgia 90, West Georgia 71",
+   "detected_at": "2026-12-16 19:04:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/West-Georgia-at-Georgia/529013"
+  },
+  {
+   "detail": "Eurocup Hapoel Bank Yahav Jerusalem 96, Siblo San Pablo Burgos 79",
+   "detected_at": "2026-12-16 19:03:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Siblo-San-Pablo-Burgos-at-Hapoel-Bank-Yahav-Jerusalem/527306"
+  },
+  {
    "detail": "G League Rio Grande Valley Vipers 121, Osceola Magic 106",
    "detected_at": "2026-12-16 18:47:50",
    "source": "SCORES",
@@ -76,13 +125,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6649284"
-  },
-  {
-   "detail": "NCAA Alabama State 58, West Florida 57",
-   "detected_at": "2026-12-16 18:16:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649340"
   },
   {
    "detail": "NCAA Miami OH 86, Bowling Green 83",
@@ -260,13 +302,6 @@
    "url": "https://www.ncaa.com/game/6652782"
   },
   {
-   "detail": "NCAA Georgia 90, West Georgia 71",
-   "detected_at": "2026-12-16 17:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654469"
-  },
-  {
    "detail": "Eurocup KK Cedevita Olimpija Ljubljana 76, Rigas Zelli 48",
    "detected_at": "2026-12-16 17:00:39",
    "source": "SCORES",
@@ -405,13 +440,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/C._J._Massinburg"
-  },
-  {
-   "detail": "Eurocup Hapoel Bank Yahav Jerusalem 96, Siblo San Pablo Burgos 79",
-   "detected_at": "2026-12-16 12:57:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Siblo-San-Pablo-Burgos-at-Hapoel-Bank-Yahav-Jerusalem/527306"
   },
   {
    "detail": "NCAA Delaware 71, Duquesne 68",
@@ -10308,34 +10336,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022601221"
-  },
-  {
-   "detail": "NCAA St Thomas 82, UNC Asheville 75",
-   "detected_at": "2026-12-10 19:38:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/UNC-Asheville-at-St-Thomas/540228"
-  },
-  {
-   "detail": "NCAA Rice 88, Nicholls State 59",
-   "detected_at": "2026-12-10 19:38:22",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/Nicholls-State-at-Rice/540227"
-  },
-  {
-   "detail": "NCAA Bellarmine 80, Spalding 44",
-   "detected_at": "2026-12-10 19:38:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/Spalding-at-Bellarmine/540224"
-  },
-  {
-   "detail": "NCAA Fordham 77, Bryant 60",
-   "detected_at": "2026-12-10 19:38:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-10/Bryant-at-Fordham/532370"
   }
  ],
  "feeds": {
@@ -10364,8 +10364,8 @@
    "last": "2026-12-16 18:02:42"
   },
   "SCORES": {
-   "count": 22298,
-   "last": "2026-12-16 18:47:50"
+   "count": 22302,
+   "last": "2026-12-16 19:05:28"
   },
   "SHEETS": {
    "count": 5454,
@@ -10384,6 +10384,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T19:02:16",
- "total": 62053
+ "generated_at": "2026-12-16T19:05:38",
+ "total": 62057
 }
