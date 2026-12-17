@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Akron 85, Buffalo 73",
+   "detected_at": "2026-12-16 17:45:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650781"
+  },
+  {
    "detail": "NCAA Columbia 89, Norfolk State 77",
    "detected_at": "2026-12-16 17:15:42",
    "source": "SCORES",
@@ -10329,13 +10336,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "Small forward"
-  },
-  {
-   "detail": "Sergio Llull  ~ position: Shooting guard / point guard -> Shooting guard / point guard / small forward",
-   "detected_at": "2026-12-10 12:55:23",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Sergio_Llull"
   }
  ],
  "feeds": {
@@ -10364,8 +10364,8 @@
    "last": "2026-12-16 17:00:31"
   },
   "SCORES": {
-   "count": 22271,
-   "last": "2026-12-16 17:15:42"
+   "count": 22272,
+   "last": "2026-12-16 17:45:44"
   },
   "SHEETS": {
    "count": 5454,
@@ -10384,6 +10384,6 @@
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T17:44:45",
- "total": 62023
+ "generated_at": "2026-12-16T17:46:30",
+ "total": 62024
 }
