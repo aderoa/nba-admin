@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Aaron Gordon  ~ team: Denver Nuggets -> Los Angeles Lakers",
+   "detected_at": "2026-12-16 19:38:40",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
+  },
+  {
+   "detail": "NBA DAL 124, BKN 118",
+   "detected_at": "2026-12-16 19:35:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600373"
+  },
+  {
    "detail": "G League Austin Spurs 115, Texas Legends 102",
    "detected_at": "2026-12-16 19:27:56",
    "source": "SCORES",
@@ -10325,18 +10339,6 @@
    "detected_at": "2026-12-11 10:24:24",
    "source": "TRANSACTIONS",
    "type": "Trade"
-  },
-  {
-   "detail": "2026-12-11  New Orleans Pelicans received draft consideration from Brooklyn Nets.",
-   "detected_at": "2026-12-11 10:24:24",
-   "source": "TRANSACTIONS",
-   "type": "Trade"
-  },
-  {
-   "detail": "2026-12-11  Brooklyn Nets received forward Trey Murphy III from New Orleans Pelicans.",
-   "detected_at": "2026-12-11 10:24:24",
-   "source": "TRANSACTIONS",
-   "type": "Trade"
   }
  ],
  "feeds": {
@@ -10365,8 +10367,8 @@
    "last": "2026-12-16 18:02:42"
   },
   "SCORES": {
-   "count": 22325,
-   "last": "2026-12-16 19:27:56"
+   "count": 22326,
+   "last": "2026-12-16 19:35:59"
   },
   "SHEETS": {
    "count": 5454,
@@ -10377,14 +10379,14 @@
    "last": "2026-12-13 16:42:38"
   },
   "WIKI": {
-   "count": 11303,
-   "last": "2026-12-16 16:52:03"
+   "count": 11304,
+   "last": "2026-12-16 19:38:40"
   },
   "WIKIWATCH": {
    "count": 773,
    "last": "2026-12-15 23:07:00"
   }
  },
- "generated_at": "2026-12-16T19:29:57",
- "total": 62080
+ "generated_at": "2026-12-16T19:38:44",
+ "total": 62082
 }
