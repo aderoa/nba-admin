@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA North Dakota 87, Green Bay 80",
+   "detected_at": "2026-12-17 19:30:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650863"
+  },
+  {
    "detail": "NCAA Middle Tennessee State 83, UAB 70",
    "detected_at": "2026-12-17 19:15:33",
    "source": "SCORES",
@@ -10370,13 +10377,6 @@
    "detected_at": "2026-12-12 08:22:59",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "NCAA UC Irvine 89, Northern Iowa 79",
-   "detected_at": "2026-12-11 22:47:43",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Northern-Iowa-at-UC-Irvine/543871"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-17 15:40:54"
   },
   "SCORES": {
-   "count": 22456,
-   "last": "2026-12-17 19:15:33"
+   "count": 22457,
+   "last": "2026-12-17 19:30:35"
   },
   "SHEETS": {
    "count": 5482,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T19:24:54",
- "total": 62389
+ "generated_at": "2026-12-17T19:33:37",
+ "total": 62390
 }
