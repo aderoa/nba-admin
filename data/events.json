@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Charleston Southern 102, Piedmont 65",
+   "detected_at": "2026-12-18 13:15:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654766"
+  },
+  {
    "detail": "Adriatic League Liga ABA KK Spartak Subotica 83, KK Bosna 76",
    "detected_at": "2026-12-18 13:09:07",
    "source": "SCORES",
@@ -10359,13 +10366,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Bruno_Fitipaldo"
-  },
-  {
-   "detail": "Jaime Fernández (basketball)  ~ league: Liga ACB -> Liga ACB EuroCup",
-   "detected_at": "2026-12-12 09:40:10",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jaime_Fern%C3%A1ndez_(basketball)"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-17 21:59:44"
   },
   "SCORES": {
-   "count": 22509,
-   "last": "2026-12-18 13:09:07"
+   "count": 22510,
+   "last": "2026-12-18 13:15:46"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T13:13:51",
- "total": 62492
+ "generated_at": "2026-12-18T13:15:49",
+ "total": 62493
 }
