@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Middle Tennessee State 83, UAB 70",
+   "detected_at": "2026-12-17 19:15:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652427"
+  },
+  {
+   "detail": "NCAA Duke 99, Grambling State 64",
+   "detected_at": "2026-12-17 19:15:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654947"
+  },
+  {
+   "detail": "NCAA Howard 82, North Carolina AT 56",
+   "detected_at": "2026-12-17 19:15:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655772"
+  },
+  {
    "detail": "Malaysian Major Basketball League NS Matrix Deers 85, Selangor Hornbills 71",
    "detected_at": "2026-12-17 19:11:07",
    "source": "SCORES",
@@ -10356,27 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Northern-Iowa-at-UC-Irvine/543871"
-  },
-  {
-   "detail": "NCAA San Diego State 81, Montana State 60",
-   "detected_at": "2026-12-11 22:47:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-11/Montana-State-at-San-Diego-State/543105"
-  },
-  {
-   "detail": "French NM1 Vendee Challans Basket 100, Union Basket Chartres Masculin 62",
-   "detected_at": "2026-12-11 22:46:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Union-Basket-Chartres-Masculin-at-Vendee-Challans-Basket/535882"
-  },
-  {
-   "detail": "French NM1 + Allan Mendy → Union Basket Chartres Masculin",
-   "detected_at": "2026-12-11 22:46:43",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-17 15:40:54"
   },
   "SCORES": {
-   "count": 22453,
-   "last": "2026-12-17 19:11:07"
+   "count": 22456,
+   "last": "2026-12-17 19:15:33"
   },
   "SHEETS": {
    "count": 5482,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T19:14:44",
- "total": 62386
+ "generated_at": "2026-12-17T19:15:45",
+ "total": 62389
 }
