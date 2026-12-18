@@ -1,6 +1,76 @@
 {
  "events": [
   {
+   "detail": "NCAA North Dakota 87, Green Bay 80",
+   "detected_at": "2026-12-17 23:02:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Green-Bay-at-North-Dakota/544498"
+  },
+  {
+   "detail": "NCAA Middle Tennessee State 83, UAB 70",
+   "detected_at": "2026-12-17 23:02:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Middle-Tennessee-State-at-UAB/539143"
+  },
+  {
+   "detail": "NCAA Liberty 81, Coppin State 62",
+   "detected_at": "2026-12-17 23:02:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Coppin-State-at-Liberty/543134"
+  },
+  {
+   "detail": "NCAA Texas AM 86, Holy Cross 70",
+   "detected_at": "2026-12-17 23:02:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Holy-Cross-at-Texas-AM/540272"
+  },
+  {
+   "detail": "NCAA Nebraska 105, Mount St Marys 47",
+   "detected_at": "2026-12-17 23:02:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Mount-St-Marys-at-Nebraska/540271"
+  },
+  {
+   "detail": "Japanese B.League Shimane Susanoo Magic 79, Kobe Storks 65",
+   "detected_at": "2026-12-17 23:02:01",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Shimane-Susanoo-Magic-at-Kobe-Storks/524934"
+  },
+  {
+   "detail": "Japanese B.League Nagasaki Velca 92, Altiri Chiba 88",
+   "detected_at": "2026-12-17 23:01:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Altiri-Chiba-at-Nagasaki-Velca/524935"
+  },
+  {
+   "detail": "Japanese B.League Gunma Crane Thunders 76, Kyoto Hannaryz 58",
+   "detected_at": "2026-12-17 23:01:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Gunma-Crane-Thunders-at-Kyoto-Hannaryz/524936"
+  },
+  {
+   "detail": "Japanese B.League Toyota Alvark 93, Aishin Sea Horses 77",
+   "detected_at": "2026-12-17 23:01:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Toyota-Alvark-at-Aishin-Sea-Horses/524937"
+  },
+  {
+   "detail": "Japanese B.League Ryukyu Golden Kings 72, Link Tochigi Brex 70",
+   "detected_at": "2026-12-17 23:01:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Link-Tochigi-Brex-at-Ryukyu-Golden-Kings/524938"
+  },
+  {
    "detail": "Argentinian Liga A Independiente de Oliva 81, San Martin Corrientes 69",
    "detected_at": "2026-12-17 21:59:48",
    "source": "SCORES",
@@ -183,20 +253,6 @@
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Slovan-Bratislava-at-BK-Levicki-Patrioti-Levice/534302"
   },
   {
-   "detail": "NCAA North Dakota 87, Green Bay 80",
-   "detected_at": "2026-12-17 19:30:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650863"
-  },
-  {
-   "detail": "NCAA Middle Tennessee State 83, UAB 70",
-   "detected_at": "2026-12-17 19:15:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652427"
-  },
-  {
    "detail": "NCAA Duke 99, Grambling State 64",
    "detected_at": "2026-12-17 19:15:33",
    "source": "SCORES",
@@ -356,27 +412,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600382"
-  },
-  {
-   "detail": "NCAA Liberty 81, Coppin State 62",
-   "detected_at": "2026-12-17 18:15:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649071"
-  },
-  {
-   "detail": "NCAA Texas AM 86, Holy Cross 70",
-   "detected_at": "2026-12-17 18:15:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649611"
-  },
-  {
-   "detail": "NCAA Nebraska 105, Mount St Marys 47",
-   "detected_at": "2026-12-17 18:15:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650055"
   },
   {
    "detail": "Swiss LNA Lugano Tigers 83, Zurich 70",
@@ -10349,41 +10384,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Ognjen_Jaramaz"
-  },
-  {
-   "detail": "Devon van Oostrum  ~ number: 7 -> 71",
-   "detected_at": "2026-12-12 08:30:43",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Devon_van_Oostrum"
-  },
-  {
-   "detail": "Bastien Vautier  ~ CAREER  + 2022–2023 Lille Métropole",
-   "detected_at": "2026-12-12 08:30:43",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bastien_Vautier"
-  },
-  {
-   "detail": "Bastien Vautier  ~ CAREER  + 2025–2026 ASVEL",
-   "detected_at": "2026-12-12 08:30:43",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Bastien_Vautier"
-  },
-  {
-   "detail": "Aleksa Radanov  ~ position: Small forward -> Power forward / small forward",
-   "detected_at": "2026-12-12 08:30:43",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Aleksa_Radanov"
-  },
-  {
-   "detail": "Ahmet Can Duran  ~ team: Konya BB -> Göztepe",
-   "detected_at": "2026-12-12 08:30:43",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Ahmet_Can_Duran"
   }
  ],
  "feeds": {
@@ -10412,8 +10412,8 @@
    "last": "2026-12-17 21:59:44"
   },
   "SCORES": {
-   "count": 22469,
-   "last": "2026-12-17 21:59:48"
+   "count": 22474,
+   "last": "2026-12-17 23:02:54"
   },
   "SHEETS": {
    "count": 5482,
@@ -10432,6 +10432,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T22:59:35",
- "total": 62413
+ "generated_at": "2026-12-17T23:03:00",
+ "total": 62418
 }
