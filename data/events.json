@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Bobby Portis  ~ height_in: 9 -> 10",
+   "detected_at": "2026-12-17 16:46:38",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Bobby_Portis"
+  },
+  {
+   "detail": "Tazé Moore  ~ team: Nanjing Monkey Kings -> Free agent",
+   "detected_at": "2026-12-17 16:46:38",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
+  },
+  {
+   "detail": "Tazé Moore  ~ league: CBA -> -",
+   "detected_at": "2026-12-17 16:46:38",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
+  },
+  {
+   "detail": "Tazé Moore  ~ number: 4 -> -",
+   "detected_at": "2026-12-17 16:46:38",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
+  },
+  {
+   "detail": "Tazé Moore  ~ CAREER  + 2026 Nanjing Monkey Kings",
+   "detected_at": "2026-12-17 16:46:38",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
+  },
+  {
    "detail": "Eric Moreland  ~ team: Free agent -> Zhejiang Lions",
    "detected_at": "2026-12-17 16:24:01",
    "source": "WIKI",
@@ -10342,41 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "Icelandic Premier League Alftanes 101, Armann 87",
-   "detected_at": "2026-12-11 19:03:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "NBA OKC 123, PHX 104",
-   "detected_at": "2026-12-11 19:03:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601222"
-  },
-  {
-   "detail": "NBA GSW 142, DEN 117",
-   "detected_at": "2026-12-11 19:03:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601223"
-  },
-  {
-   "detail": "NBA UTA 120, LAL 119",
-   "detected_at": "2026-12-11 19:03:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601224"
-  },
-  {
-   "detail": "NBA SAC 109, MIN 106",
-   "detected_at": "2026-12-11 19:03:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022601225"
   }
  ],
  "feeds": {
@@ -10417,14 +10417,14 @@
    "last": "2026-12-17 09:32:02"
   },
   "WIKI": {
-   "count": 11396,
-   "last": "2026-12-17 16:24:01"
+   "count": 11401,
+   "last": "2026-12-17 16:46:38"
   },
   "WIKIWATCH": {
    "count": 774,
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T16:37:36",
- "total": 62340
+ "generated_at": "2026-12-17T16:47:14",
+ "total": 62345
 }
