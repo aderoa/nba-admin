@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALSALAM 89, ALFATEH 79",
+   "detected_at": "2026-12-18 10:05:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947344/boxscore"
+  },
+  {
    "detail": "Saudi Basketball League ALITTEHAD 74, ALQADSIAH 67",
    "detected_at": "2026-12-18 09:35:22",
    "source": "SCORES",
@@ -10359,13 +10366,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-10/Kufstein-Towers-at-BC-Hallmann-Vienna/534181"
-  },
-  {
-   "detail": "Austrian A Bundesliga ~ RETURN Kwemtochuckwu Asuzu → BC Hallmann Vienna (from Vienna U19)",
-   "detected_at": "2026-12-12 08:34:04",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-17 21:59:44"
   },
   "SCORES": {
-   "count": 22500,
-   "last": "2026-12-18 09:35:22"
+   "count": 22501,
+   "last": "2026-12-18 10:05:13"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T10:02:58",
- "total": 62480
+ "generated_at": "2026-12-18T10:05:29",
+ "total": 62481
 }
