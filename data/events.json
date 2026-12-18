@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Westchester Knicks 107, Long Island Nets 106",
+   "detected_at": "2026-12-17 20:07:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Iowa 66, Bethune Cookman 58",
    "detected_at": "2026-12-17 20:00:54",
    "source": "SCORES",
@@ -4187,13 +4194,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Isaiah_Wong"
-  },
-  {
-   "detail": "G League Westchester Knicks 107, Long Island Nets 106",
-   "detected_at": "2026-12-15 22:54:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "G League Greensboro Swarm 130, Capital City Go-Go 115",
@@ -10410,7 +10410,7 @@
   },
   "SCORES": {
    "count": 22459,
-   "last": "2026-12-17 20:00:54"
+   "last": "2026-12-17 20:07:18"
   },
   "SHEETS": {
    "count": 5482,
@@ -10429,6 +10429,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T20:06:53",
+ "generated_at": "2026-12-17T20:08:54",
  "total": 62394
 }
