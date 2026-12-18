@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Charlotte 67, Illinois Chicago 63",
+   "detected_at": "2026-12-18 11:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655682"
+  },
+  {
    "detail": "Adriatic League Liga ABA KK Cibona 88, KK Borac Cacak 72",
    "detected_at": "2026-12-18 11:09:34",
    "source": "SCORES",
@@ -10359,13 +10366,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": ""
-  },
-  {
-   "detail": "Killian Hayes  ~ 108654: position -> Point guard",
-   "detected_at": "2026-12-12 08:35:09",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Point guard / shooting guard"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-17 21:59:44"
   },
   "SCORES": {
-   "count": 22504,
-   "last": "2026-12-18 11:09:34"
+   "count": 22505,
+   "last": "2026-12-18 11:15:53"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T11:15:37",
- "total": 62484
+ "generated_at": "2026-12-18T11:16:57",
+ "total": 62485
 }
