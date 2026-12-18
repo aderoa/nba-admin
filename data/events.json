@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALITTEHAD 74, ALQADSIAH 67",
+   "detected_at": "2026-12-18 09:35:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2966075/boxscore"
+  },
+  {
    "detail": "NCAA Eastern Washington 91, Seattle Pacific 68",
    "detected_at": "2026-12-18 09:19:55",
    "source": "SCORES",
@@ -10359,13 +10366,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "Brazilian NBB Corinthians 89, Bauru 83",
-   "detected_at": "2026-12-12 08:33:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Bauru-at-Corinthians/545384"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-17 21:59:44"
   },
   "SCORES": {
-   "count": 22499,
-   "last": "2026-12-18 09:19:55"
+   "count": 22500,
+   "last": "2026-12-18 09:35:22"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T09:28:03",
- "total": 62479
+ "generated_at": "2026-12-18T09:37:34",
+ "total": 62480
 }
