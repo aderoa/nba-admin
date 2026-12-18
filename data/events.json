@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Iowa Wolves 133, Grand Rapids Gold 121",
+   "detected_at": "2026-12-18 11:48:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Charlotte 67, Illinois Chicago 63",
    "detected_at": "2026-12-18 11:15:53",
    "source": "SCORES",
@@ -20,13 +27,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947376/boxscore"
-  },
-  {
-   "detail": "G League Iowa Wolves 133, Grand Rapids Gold 121",
-   "detected_at": "2026-12-18 10:22:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "NCAA Youngstown State 127, Penn State Shenango 56",
@@ -10395,7 +10395,7 @@
   },
   "SCORES": {
    "count": 22505,
-   "last": "2026-12-18 11:15:53"
+   "last": "2026-12-18 11:48:32"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T11:48:29",
+ "generated_at": "2026-12-18T11:49:50",
  "total": 62485
 }
