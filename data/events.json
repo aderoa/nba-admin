@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Iowa 66, Bethune Cookman 58",
+   "detected_at": "2026-12-17 20:00:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652741"
+  },
+  {
    "detail": "NCAA Manhattan 81, Wagner 71",
    "detected_at": "2026-12-17 19:58:31",
    "source": "SCORES",
@@ -10374,12 +10381,6 @@
    "detected_at": "2026-12-12 08:22:59",
    "source": "GLEAGUE",
    "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-11  Assigned: Baba Miller (Clippers)",
-   "detected_at": "2026-12-12 08:22:59",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10408,8 +10409,8 @@
    "last": "2026-12-17 19:57:55"
   },
   "SCORES": {
-   "count": 22458,
-   "last": "2026-12-17 19:58:31"
+   "count": 22459,
+   "last": "2026-12-17 20:00:54"
   },
   "SHEETS": {
    "count": 5482,
@@ -10428,6 +10429,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T20:00:27",
- "total": 62393
+ "generated_at": "2026-12-17T20:01:44",
+ "total": 62394
 }
