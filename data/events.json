@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "NCAA Houston Christian 85, Nicholls State 61",
+   "detected_at": "2026-12-18 01:09:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Nicholls-State-at-Houston-Christian/542602"
+  },
+  {
+   "detail": "NCAA Central Arkansas 123, Champion Christian 54",
+   "detected_at": "2026-12-18 01:09:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Champion-Christian-at-Central-Arkansas/538545"
+  },
+  {
+   "detail": "NCAA Howard 82, North Carolina AT 56",
+   "detected_at": "2026-12-18 01:09:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/North-Carolina-AT-at-Howard/540276"
+  },
+  {
+   "detail": "NCAA New Mexico State 115, University of the Southwest 55",
+   "detected_at": "2026-12-18 01:09:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/University-of-the-Southwest-at-New-Mexico-State/544499"
+  },
+  {
+   "detail": "NCAA Duke 99, Grambling State 64",
+   "detected_at": "2026-12-18 01:09:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Grambling-State-at-Duke/530564"
+  },
+  {
+   "detail": "Euroleague Fenerbahce Beko 98, Maccabi FOX Tel Aviv 85",
+   "detected_at": "2026-12-18 01:08:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Maccabi-FOX-Tel-Aviv-at-Fenerbahce-Beko/526948"
+  },
+  {
    "detail": "NCAA North Dakota 87, Green Bay 80",
    "detected_at": "2026-12-17 23:02:54",
    "source": "SCORES",
@@ -251,20 +293,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Slovan-Bratislava-at-BK-Levicki-Patrioti-Levice/534302"
-  },
-  {
-   "detail": "NCAA Duke 99, Grambling State 64",
-   "detected_at": "2026-12-17 19:15:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654947"
-  },
-  {
-   "detail": "NCAA Howard 82, North Carolina AT 56",
-   "detected_at": "2026-12-17 19:15:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655772"
   },
   {
    "detail": "Malaysian Major Basketball League NS Matrix Deers 85, Selangor Hornbills 71",
@@ -811,13 +839,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "Euroleague Fenerbahce Beko 98, Maccabi FOX Tel Aviv 85",
-   "detected_at": "2026-12-17 13:12:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Maccabi-FOX-Tel-Aviv-at-Fenerbahce-Beko/526948"
   },
   {
    "detail": "Euroleague Dubai 101, ASVEL Basket 85",
@@ -10363,27 +10384,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Trevor_Keels"
-  },
-  {
-   "detail": "Skal Labissière  ~ height_in: 10 -> 11",
-   "detected_at": "2026-12-12 08:30:43",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Skal_Labissi%C3%A8re"
-  },
-  {
-   "detail": "Skal Labissière  ~ weight_lb: 235 -> 240",
-   "detected_at": "2026-12-12 08:30:43",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Skal_Labissi%C3%A8re"
-  },
-  {
-   "detail": "Ognjen Jaramaz  ~ CAREER  + 2013–2018 Mega Vizura",
-   "detected_at": "2026-12-12 08:30:43",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Ognjen_Jaramaz"
   }
  ],
  "feeds": {
@@ -10412,8 +10412,8 @@
    "last": "2026-12-17 21:59:44"
   },
   "SCORES": {
-   "count": 22474,
-   "last": "2026-12-17 23:02:54"
+   "count": 22477,
+   "last": "2026-12-18 01:09:30"
   },
   "SHEETS": {
    "count": 5482,
@@ -10432,6 +10432,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T23:32:24",
- "total": 62418
+ "generated_at": "2026-12-18T01:09:36",
+ "total": 62421
 }
