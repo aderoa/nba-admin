@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Nevada 96, Colorado State 83",
+   "detected_at": "2026-12-18 15:45:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651219"
+  },
+  {
    "detail": "Pierre Jackson  ~ league: Egyptian Basketball Premier League -> Egyptian Super League",
    "detected_at": "2026-12-18 15:06:36",
    "source": "WIKI",
@@ -10359,13 +10366,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "Turkish TBL ~ MOVED Yucel Cagin Basaran → Aykon TED Kolejliler Ankara (from Sigortamnet iLab Bakiroy)",
-   "detected_at": "2026-12-12 13:07:32",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-17 21:59:44"
   },
   "SCORES": {
-   "count": 22513,
-   "last": "2026-12-18 13:57:39"
+   "count": 22514,
+   "last": "2026-12-18 15:45:28"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T15:43:22",
- "total": 62497
+ "generated_at": "2026-12-18T15:52:10",
+ "total": 62498
 }
