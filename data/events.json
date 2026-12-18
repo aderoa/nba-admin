@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Oregon State 107, Cleveland State 76",
+   "detected_at": "2026-12-17 20:45:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6660623"
+  },
+  {
    "detail": "NCAA Oklahoma 100, Jackson State 58",
    "detected_at": "2026-12-17 20:15:34",
    "source": "SCORES",
@@ -10376,12 +10383,6 @@
    "detected_at": "2026-12-12 08:22:59",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-11  Buyout: Nathan Mensah (Clippers)",
-   "detected_at": "2026-12-12 08:22:59",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
   }
  ],
  "feeds": {
@@ -10410,8 +10411,8 @@
    "last": "2026-12-17 19:57:55"
   },
   "SCORES": {
-   "count": 22460,
-   "last": "2026-12-17 20:15:34"
+   "count": 22461,
+   "last": "2026-12-17 20:45:39"
   },
   "SHEETS": {
    "count": 5482,
@@ -10430,6 +10431,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T20:44:13",
- "total": 62395
+ "generated_at": "2026-12-17T20:45:58",
+ "total": 62396
 }
