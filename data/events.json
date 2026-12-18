@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Euroleague KK Crvena Zvezda 113, Besiktas Icrypex 73",
+   "detected_at": "2026-12-18 13:27:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Besiktas-Icrypex-at-KK-Crvena-Zvezda/526958"
+  },
+  {
+   "detail": "Euroleague Baskonia 100, Paris Basketball 83",
+   "detected_at": "2026-12-18 13:27:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Paris-Basketball-at-Baskonia/526956"
+  },
+  {
    "detail": "NCAA Charleston Southern 102, Piedmont 65",
    "detected_at": "2026-12-18 13:15:46",
    "source": "SCORES",
@@ -10352,20 +10366,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Zion_Williamson"
-  },
-  {
-   "detail": "Bruno Fitipaldo  ~ league: Liga ACB -> Liga ACB EuroCup",
-   "detected_at": "2026-12-12 09:40:10",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Bruno_Fitipaldo"
-  },
-  {
-   "detail": "Bruno Fitipaldo  ~ position: Point guard / Shooting guard -> Point guard",
-   "detected_at": "2026-12-12 09:40:10",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Bruno_Fitipaldo"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-17 21:59:44"
   },
   "SCORES": {
-   "count": 22510,
-   "last": "2026-12-18 13:15:46"
+   "count": 22512,
+   "last": "2026-12-18 13:27:49"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T13:21:52",
- "total": 62493
+ "generated_at": "2026-12-18T13:31:42",
+ "total": 62495
 }
