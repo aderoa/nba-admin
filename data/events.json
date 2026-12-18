@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA Manhattan 81, Wagner 71",
+   "detected_at": "2026-12-17 19:58:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Manhattan-at-Wagner/542601"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Fortituto Kontatto Bologna 84, Carpegna Prosciutto Basket Pesaro 65",
+   "detected_at": "2026-12-17 19:57:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Carpegna-Prosciutto-Basket-Pesaro-at-Fortituto-Kontatto-Bologna/529926"
+  },
+  {
+   "detail": "Italian Serie A2 Basket ~ RETURN Riccardo Leonardi → Carpegna Prosciutto Basket Pesaro (from Orange1 Bassano U18)",
+   "detected_at": "2026-12-17 19:57:55",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Italian Serie A2 Basket + Matteo Del Prete → Carpegna Prosciutto Basket Pesaro",
+   "detected_at": "2026-12-17 19:57:55",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Slovakian Extraliga BK Levicki Patrioti Levice 84, Slovan Bratislava 67",
+   "detected_at": "2026-12-17 19:57:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Slovan-Bratislava-at-BK-Levicki-Patrioti-Levice/534302"
+  },
+  {
    "detail": "NCAA North Dakota 87, Green Bay 80",
    "detected_at": "2026-12-17 19:30:35",
    "source": "SCORES",
@@ -174,13 +209,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600382"
-  },
-  {
-   "detail": "NCAA Manhattan 81, Wagner 71",
-   "detected_at": "2026-12-17 18:30:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649416"
   },
   {
    "detail": "NCAA Liberty 81, Coppin State 62",
@@ -763,13 +791,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Ibaraki-Robots-at-Shiga-Lakestars/524932"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Fortituto Kontatto Bologna 84, Carpegna Prosciutto Basket Pesaro 65",
-   "detected_at": "2026-12-17 08:36:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Carpegna-Prosciutto-Basket-Pesaro-at-Fortituto-Kontatto-Bologna/529926"
   },
   {
    "detail": "Travis Trice  ~ CAREER  + 2024–2025 Beijing Royal Fighters",
@@ -10359,24 +10380,6 @@
    "detected_at": "2026-12-12 08:22:59",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-11  Assigned: Bogoljub Markovic (Herd)",
-   "detected_at": "2026-12-12 08:22:59",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-11  Assigned: Kasparas Jakucionis (Herd)",
-   "detected_at": "2026-12-12 08:22:59",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-11  Recalled: Justin Edwards (Blue Coats)",
-   "detected_at": "2026-12-12 08:22:59",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
   }
  ],
  "feeds": {
@@ -10401,12 +10404,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12596,
-   "last": "2026-12-17 15:40:54"
+   "count": 12598,
+   "last": "2026-12-17 19:57:55"
   },
   "SCORES": {
-   "count": 22457,
-   "last": "2026-12-17 19:30:35"
+   "count": 22458,
+   "last": "2026-12-17 19:58:31"
   },
   "SHEETS": {
    "count": 5482,
@@ -10425,6 +10428,6 @@
    "last": "2026-12-17 15:27:53"
   }
  },
- "generated_at": "2026-12-17T19:47:57",
- "total": 62390
+ "generated_at": "2026-12-17T19:58:41",
+ "total": 62393
 }
