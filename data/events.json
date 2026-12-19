@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NBA MIA 117, LAC 106",
+   "detected_at": "2026-12-18 19:49:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600385"
+  },
+  {
+   "detail": "NBA PHX 119, MIL 113",
+   "detected_at": "2026-12-18 19:49:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600392"
+  },
+  {
+   "detail": "NBA LAL 131, MIN 116",
+   "detected_at": "2026-12-18 19:49:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600393"
+  },
+  {
+   "detail": "NBA SAC 123, NOP 112",
+   "detected_at": "2026-12-18 19:49:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600394"
+  },
+  {
+   "detail": "NBA CHI 111, SAS 107",
+   "detected_at": "2026-12-18 19:49:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600395"
+  },
+  {
    "detail": "NBA HOU 131, MEM 104",
    "detected_at": "2026-12-18 19:38:10",
    "source": "SCORES",
@@ -10331,41 +10366,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Artland-Dragons-at-Orange-Academy-Ratiopharm/528183"
-  },
-  {
-   "detail": "German Pro A VfL SparkassenStars Bochum 87, MLP Academics Heidelberg 78",
-   "detected_at": "2026-12-12 16:36:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/VfL-SparkassenStars-Bochum-at-MLP-Academics-Heidelberg/528182"
-  },
-  {
-   "detail": "German Pro B BSW Sixers 84, Seawolves Academy 54",
-   "detected_at": "2026-12-12 16:36:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Seawolves-Academy-at-BSW-Sixers/525577"
-  },
-  {
-   "detail": "G League Long Island Nets 117, Capital City Go-Go 115",
-   "detected_at": "2026-12-12 15:47:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "BNXT League Okapi Aalstar 93, Rotterdam City Basketball 85",
-   "detected_at": "2026-12-12 15:29:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Rotterdam-City-Basketball-at-Okapi-Aalstar/528001"
-  },
-  {
-   "detail": "French Jeep Elite Cholet Basket 87, JL Bourg en Bresse 81",
-   "detected_at": "2026-12-12 15:29:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/JL-Bourg-en-Bresse-at-Cholet-Basket/538643"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-18 19:00:22"
   },
   "SCORES": {
-   "count": 22569,
-   "last": "2026-12-18 19:38:10"
+   "count": 22574,
+   "last": "2026-12-18 19:49:12"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T19:47:14",
- "total": 62564
+ "generated_at": "2026-12-18T19:49:22",
+ "total": 62569
 }
