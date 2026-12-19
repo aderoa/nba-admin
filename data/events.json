@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Stanford 61, San Jose State 55",
+   "detected_at": "2026-12-18 22:17:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655308"
+  },
+  {
    "detail": "NCAA UC Irvine 88, New Mexico 79",
    "detected_at": "2026-12-18 21:30:34",
    "source": "SCORES",
@@ -10359,13 +10366,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BBC-Coburg-at-Ahorn-Camp-BIS-Baskets-Speyer/525752"
-  },
-  {
-   "detail": "German Pro B ~ RETURN Jakob Lang → BBC Coburg (from Brose Baskets Bamberg)",
-   "detected_at": "2026-12-12 17:48:01",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-18 21:22:30"
   },
   "SCORES": {
-   "count": 22607,
-   "last": "2026-12-18 21:30:34"
+   "count": 22608,
+   "last": "2026-12-18 22:17:42"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-18T22:16:52",
- "total": 62610
+ "generated_at": "2026-12-18T22:18:45",
+ "total": 62611
 }
