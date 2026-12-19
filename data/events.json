@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Indiana 92, Missouri 57",
+   "detected_at": "2026-12-18 17:55:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/Missouri-at-Indiana/537457"
+  },
+  {
    "detail": "NCAA Binghamton 91, Niagara 82",
    "detected_at": "2026-12-18 17:52:02",
    "source": "SCORES",
@@ -10359,13 +10366,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Louisiana-Monroe--at-Ole-Miss/538540"
-  },
-  {
-   "detail": "NCAA Vanderbilt 109, West Georgia 59",
-   "detected_at": "2026-12-12 14:20:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/West-Georgia-at-Vanderbilt/538541"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-18 17:49:47"
   },
   "SCORES": {
-   "count": 22541,
-   "last": "2026-12-18 17:52:02"
+   "count": 22542,
+   "last": "2026-12-18 17:55:06"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T17:52:07",
- "total": 62535
+ "generated_at": "2026-12-18T17:55:20",
+ "total": 62536
 }
