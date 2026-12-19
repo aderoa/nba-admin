@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA UC Irvine 88, New Mexico 79",
+   "detected_at": "2026-12-18 21:30:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6663037"
+  },
+  {
    "detail": "Eugene German  ~ 92849: number -> 1",
    "detected_at": "2026-12-18 21:25:28",
    "source": "WIKIWATCH",
@@ -10359,13 +10366,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "German Pro B + Yasin Kolo → Ahorn Camp BIS Baskets Speyer",
-   "detected_at": "2026-12-12 17:48:01",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-18 21:22:30"
   },
   "SCORES": {
-   "count": 22606,
-   "last": "2026-12-18 21:25:15"
+   "count": 22607,
+   "last": "2026-12-18 21:30:34"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-18T21:29:47",
- "total": 62609
+ "generated_at": "2026-12-18T21:31:26",
+ "total": 62610
 }
