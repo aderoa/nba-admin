@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA McNeese State 73, Northwestern State 70",
+   "detected_at": "2026-12-19 15:45:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649824"
+  },
+  {
+   "detail": "NCAA Coastal Carolina 86, Troy 71",
+   "detected_at": "2026-12-19 15:45:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655270"
+  },
+  {
    "detail": "NCAA Tennessee Martin 125, Champion Christian 35",
    "detected_at": "2026-12-19 15:43:59",
    "source": "SCORES",
@@ -10353,20 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/KB-Peja-at-KB-Rahoveci/535933"
-  },
-  {
-   "detail": "Adriatic League Liga ABA BC Igokea 78, Krka Novo Mesto 75",
-   "detected_at": "2026-12-13 09:15:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Krka-Novo-Mesto-at-BC-Igokea/537485"
-  },
-  {
-   "detail": "Slovenian SKL Gorica 79, Helios Domzale 65",
-   "detected_at": "2026-12-13 09:15:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Gorica-at-Helios-Domzale/537280"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 15:37:55"
   },
   "SCORES": {
-   "count": 22734,
-   "last": "2026-12-19 15:43:59"
+   "count": 22736,
+   "last": "2026-12-19 15:45:42"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T15:44:27",
- "total": 62803
+ "generated_at": "2026-12-19T15:52:29",
+ "total": 62805
 }
