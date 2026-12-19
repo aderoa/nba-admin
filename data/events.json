@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "G League Valley Suns 119, College Park Skyhawks 115",
+   "detected_at": "2026-12-19 13:35:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Sioux Falls Skyforce 137, Windy City Bulls 126",
+   "detected_at": "2026-12-19 13:35:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Penn State 68, Lafayette 45",
    "detected_at": "2026-12-19 13:31:01",
    "source": "SCORES",
@@ -10347,18 +10361,6 @@
    "detected_at": "2026-12-13 08:57:10",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-12  Assigned: Yanic Konan Niederhauser (Clippers)",
-   "detected_at": "2026-12-13 08:57:10",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-12  Acquired from Player Pool: Jonathan Jackson (Legends)",
-   "detected_at": "2026-12-13 08:57:10",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10387,8 +10389,8 @@
    "last": "2026-12-19 13:27:09"
   },
   "SCORES": {
-   "count": 22680,
-   "last": "2026-12-19 13:31:01"
+   "count": 22682,
+   "last": "2026-12-19 13:35:52"
   },
   "SHEETS": {
    "count": 5482,
@@ -10407,6 +10409,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T13:35:45",
- "total": 62733
+ "generated_at": "2026-12-19T13:36:45",
+ "total": 62735
 }
