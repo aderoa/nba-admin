@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Spanish ACB Unicaja 115, Joventut Badalona 98",
+   "detected_at": "2026-12-19 12:30:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Joventut-Badalona-at-Unicaja/533521"
+  },
+  {
    "detail": "Adriatic League Liga ABA Krka Novo Mesto 84, KK Cedevita Olimpija Ljubljana 76",
    "detected_at": "2026-12-19 12:24:09",
    "source": "SCORES",
@@ -10349,13 +10356,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "VTB Youth United League MBA 2 Moscow 93, Uralmash 2 61",
-   "detected_at": "2026-12-12 22:22:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/MBA-2-Moscow-at-Uralmash-2/543482"
   }
  ],
  "feeds": {
@@ -10384,8 +10384,8 @@
    "last": "2026-12-19 12:17:08"
   },
   "SCORES": {
-   "count": 22660,
-   "last": "2026-12-19 12:24:09"
+   "count": 22661,
+   "last": "2026-12-19 12:30:35"
   },
   "SHEETS": {
    "count": 5482,
@@ -10404,6 +10404,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T12:29:43",
- "total": 62705
+ "generated_at": "2026-12-19T12:31:27",
+ "total": 62706
 }
