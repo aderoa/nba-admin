@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Mississippi State 90, VCU 86",
+   "detected_at": "2026-12-19 15:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654487"
+  },
+  {
+   "detail": "NCAA Appalachian State 51, Louisiana Tech 47",
+   "detected_at": "2026-12-19 15:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654366"
+  },
+  {
+   "detail": "NCAA Wisconsin 74, Auburn 60",
+   "detected_at": "2026-12-19 15:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654624"
+  },
+  {
    "detail": "Marcel Jones (basketball)  ~ team: Taranaki Airs -> -",
    "detected_at": "2026-12-19 15:06:25",
    "source": "WIKI",
@@ -10346,27 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Vaerlose-BBK-at-EBAA-Bears-Academy/531735"
-  },
-  {
-   "detail": "Danish Basketligaen Holbaek Stenhus 78, BK Vejen 67",
-   "detected_at": "2026-12-13 09:10:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BK-Vejen-at-Holbaek-Stenhus/531736"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Gemini Mestre 68, Montecatini 60",
-   "detected_at": "2026-12-13 09:10:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Montecatini-at-Gemini-Mestre/529917"
-  },
-  {
-   "detail": "Belarusian BPL Grodno 93 76, Rubon 75",
-   "detected_at": "2026-12-13 09:09:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Grodno-93-at-Rubon/544973"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 14:33:12"
   },
   "SCORES": {
-   "count": 22717,
-   "last": "2026-12-19 15:00:41"
+   "count": 22720,
+   "last": "2026-12-19 15:15:41"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T15:14:23",
- "total": 62785
+ "generated_at": "2026-12-19T15:16:27",
+ "total": 62788
 }
