@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "Marcel Jones (basketball)  ~ team: Taranaki Airs -> -",
+   "detected_at": "2026-12-19 15:06:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Marcel_Jones_(basketball)"
+  },
+  {
+   "detail": "Marcel Jones (basketball)  ~ league: NZNBL -> -",
+   "detected_at": "2026-12-19 15:06:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Marcel_Jones_(basketball)"
+  },
+  {
+   "detail": "Marcel Jones (basketball)  ~ number: 3 -> -",
+   "detected_at": "2026-12-19 15:06:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Marcel_Jones_(basketball)"
+  },
+  {
+   "detail": "Marcel Jones (basketball)  ~ CAREER  + 2026 Taranaki Airs",
+   "detected_at": "2026-12-19 15:06:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Marcel_Jones_(basketball)"
+  },
+  {
+   "detail": "NCAA Southern Methodist 73, UNLV 68",
+   "detected_at": "2026-12-19 15:00:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651159"
+  },
+  {
+   "detail": "NCAA West Virginia 83, Wake Forest 69",
+   "detected_at": "2026-12-19 15:00:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651544"
+  },
+  {
+   "detail": "NCAA George Mason 66, Towson 56",
+   "detected_at": "2026-12-19 15:00:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652677"
+  },
+  {
    "detail": "NCAA Hampton 58, Maryland Eastern Shore 49",
    "detected_at": "2026-12-19 14:34:08",
    "source": "SCORES",
@@ -10318,55 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Grodno-93-at-Rubon/544973"
-  },
-  {
-   "detail": "Lithuanian NKL Plunges Olimpas 97, Omega Tauras Kauno 77",
-   "detected_at": "2026-12-13 09:09:53",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Omega-Tauras-Kauno-at-Plunges-Olimpas/546532"
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League Rigas Zelli 117, BK Ventspils 84",
-   "detected_at": "2026-12-13 09:09:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BK-Ventspils-at-Rigas-Zelli/540743"
-  },
-  {
-   "detail": "Lithuanian NKL Neptuans Akvaservis Klaipeda 85, Silute 76",
-   "detected_at": "2026-12-13 09:09:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Neptuans-Akvaservis-Klaipeda-at-Silute/546534"
-  },
-  {
-   "detail": "Cypriot Division A Apollon Limassol BC 92, Anorthosis Ammohostou 85",
-   "detected_at": "2026-12-13 09:09:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Anorthosis-Ammohostou-at-Apollon-Limassol-BC/542078"
-  },
-  {
-   "detail": "Cypriot Division A Enosis Neon Paralimni 91, Michelin Etha Engomis 72",
-   "detected_at": "2026-12-13 09:09:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Michelin-Etha-Engomis-at-Enosis-Neon-Paralimni/542080"
-  },
-  {
-   "detail": "Belarusian BPL Tsmoki Minsk 89, Borisfen Mogilev 69",
-   "detected_at": "2026-12-13 09:09:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Borisfen-Mogilev-at-Tsmoki-Minsk/544974"
-  },
-  {
-   "detail": "Belarusian BPL Brest Region 88, Grondo GrGU 75",
-   "detected_at": "2026-12-13 09:09:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Brest-Region-at-Grondo-GrGU/544972"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 14:33:12"
   },
   "SCORES": {
-   "count": 22714,
-   "last": "2026-12-19 14:34:08"
+   "count": 22717,
+   "last": "2026-12-19 15:00:41"
   },
   "SHEETS": {
    "count": 5482,
@@ -10407,14 +10407,14 @@
    "last": "2026-12-17 09:32:02"
   },
   "WIKI": {
-   "count": 11439,
-   "last": "2026-12-19 13:02:26"
+   "count": 11443,
+   "last": "2026-12-19 15:06:25"
   },
   "WIKIWATCH": {
    "count": 777,
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T14:57:27",
- "total": 62778
+ "generated_at": "2026-12-19T15:06:29",
+ "total": 62785
 }
