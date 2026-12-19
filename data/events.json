@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA HOU 131, MEM 104",
+   "detected_at": "2026-12-18 19:38:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600391"
+  },
+  {
    "detail": "NCAA Southern Illinois 66, Northern Iowa 63",
    "detected_at": "2026-12-18 19:30:43",
    "source": "SCORES",
@@ -10359,13 +10366,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/JL-Bourg-en-Bresse-at-Cholet-Basket/538643"
-  },
-  {
-   "detail": "French Jeep Elite Le Mans Sarthe Basket 107, Chalon Sur Saone 100",
-   "detected_at": "2026-12-12 15:29:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Le-Mans-Sarthe-Basket-at-Chalon-Sur-Saone/538642"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-18 19:00:22"
   },
   "SCORES": {
-   "count": 22568,
-   "last": "2026-12-18 19:30:43"
+   "count": 22569,
+   "last": "2026-12-18 19:38:10"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T19:36:49",
- "total": 62563
+ "generated_at": "2026-12-18T19:47:14",
+ "total": 62564
 }
