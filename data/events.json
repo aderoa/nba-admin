@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA WAS 108, NYK 105",
+   "detected_at": "2026-12-18 18:45:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600386"
+  },
+  {
    "detail": "NBA CHA 121, OKC 109",
    "detected_at": "2026-12-18 18:33:07",
    "source": "SCORES",
@@ -10359,13 +10366,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/St-Bonaventure-at-Temple/543112"
-  },
-  {
-   "detail": "NCAA Manhattan 102, City College of New York 68",
-   "detected_at": "2026-12-12 14:21:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/City-College-of-New-York-at-Manhattan/542593"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-18 17:49:47"
   },
   "SCORES": {
-   "count": 22551,
-   "last": "2026-12-18 18:33:07"
+   "count": 22552,
+   "last": "2026-12-18 18:45:19"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T18:43:32",
- "total": 62545
+ "generated_at": "2026-12-18T18:45:27",
+ "total": 62546
 }
