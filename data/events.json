@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NBA ORL 101, BKN 97",
+   "detected_at": "2026-12-18 19:19:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600388"
+  },
+  {
+   "detail": "NBA DET 118, CLE 109",
+   "detected_at": "2026-12-18 19:19:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600389"
+  },
+  {
+   "detail": "NCAA LSU 113, High Point 74",
+   "detected_at": "2026-12-18 19:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650833"
+  },
+  {
+   "detail": "NCAA Belmont 75, Bradley 68",
+   "detected_at": "2026-12-18 19:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652276"
+  },
+  {
+   "detail": "NCAA Kansas State 88, Little Rock 76",
+   "detected_at": "2026-12-18 19:15:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653622"
+  },
+  {
    "detail": "NCAA Wichita State 91, South Carolina State 65",
    "detected_at": "2026-12-18 19:06:03",
    "source": "SCORES",
@@ -10331,41 +10366,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "BNXT League Port of Antwerp Giants 99, ZZ Leiden 89",
-   "detected_at": "2026-12-12 15:29:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Port-of-Antwerp-Giants-at-ZZ-Leiden/528000"
-  },
-  {
-   "detail": "BNXT League + Jo Van Buggenhout → Port of Antwerp Giants",
-   "detected_at": "2026-12-12 15:28:57",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Turkish TBL Kecioren Baglum 88, Ankaragucu Mamak 80",
-   "detected_at": "2026-12-12 15:28:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Kecioren-Baglum-at-Ankaragucu-Mamak/534840"
-  },
-  {
-   "detail": "Uruguayan LUB GOES 94, URUNDAY UNIVERSITARIO 81",
-   "detected_at": "2026-12-12 15:03:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919715/summary"
-  },
-  {
-   "detail": "Uruguayan LUB NACIONAL 90, UNION ATLETICA 83",
-   "detected_at": "2026-12-12 15:03:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919721/summary"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-18 19:00:22"
   },
   "SCORES": {
-   "count": 22561,
-   "last": "2026-12-18 19:06:03"
+   "count": 22566,
+   "last": "2026-12-18 19:19:00"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T19:14:42",
- "total": 62556
+ "generated_at": "2026-12-18T19:22:05",
+ "total": 62561
 }
