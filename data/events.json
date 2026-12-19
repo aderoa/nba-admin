@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Wichita State 91, South Carolina State 65",
+   "detected_at": "2026-12-18 19:06:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/South-Carolina-State-at-Wichita-State/539144"
+  },
+  {
+   "detail": "NBA BOS 144, UTA 129",
+   "detected_at": "2026-12-18 19:04:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600387"
+  },
+  {
+   "detail": "NBA TOR 115, GSW 112",
+   "detected_at": "2026-12-18 19:04:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600390"
+  },
+  {
    "detail": "NCAA Norfolk State 124, Virginia Lynchburg 72",
    "detected_at": "2026-12-18 19:02:36",
    "source": "SCORES",
@@ -10345,27 +10366,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919721/summary"
-  },
-  {
-   "detail": "EASL Taipei Fubon Braves 113, Macau Hou Chon 85",
-   "detected_at": "2026-12-12 15:03:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.easl.basketball/schedules/cc6e2674-b040-11f1-9f13-d34f33503a24"
-  },
-  {
-   "detail": "Aleksa Radanov  ~ team: Free agent -> Satria Muda Bandung",
-   "detected_at": "2026-12-12 14:40:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Aleksa_Radanov"
-  },
-  {
-   "detail": "Aleksa Radanov  ~ league: - -> IBL",
-   "detected_at": "2026-12-12 14:40:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Aleksa_Radanov"
   }
  ],
  "feeds": {
@@ -10394,8 +10394,8 @@
    "last": "2026-12-18 19:00:22"
   },
   "SCORES": {
-   "count": 22558,
-   "last": "2026-12-18 19:02:36"
+   "count": 22561,
+   "last": "2026-12-18 19:06:03"
   },
   "SHEETS": {
    "count": 5482,
@@ -10414,6 +10414,6 @@
    "last": "2026-12-18 09:14:56"
   }
  },
- "generated_at": "2026-12-18T19:02:42",
- "total": 62553
+ "generated_at": "2026-12-18T19:06:16",
+ "total": 62556
 }
