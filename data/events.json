@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Miami OH 85, Ball State 54",
+   "detected_at": "2026-12-19 12:00:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652407"
+  },
+  {
    "detail": "Adriatic League Liga ABA BC Igokea 89, BC Siroki 87",
    "detected_at": "2026-12-19 11:38:35",
    "source": "SCORES",
@@ -10349,13 +10356,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Montana-at-Cal-Poly/539792"
-  },
-  {
-   "detail": "NCAA Jacksonville State 75, East Tennessee State 72",
-   "detected_at": "2026-12-12 21:14:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/East-Tennessee-State-at-Jacksonville-State/543108"
   }
  ],
  "feeds": {
@@ -10384,8 +10384,8 @@
    "last": "2026-12-19 08:53:35"
   },
   "SCORES": {
-   "count": 22647,
-   "last": "2026-12-19 11:38:35"
+   "count": 22648,
+   "last": "2026-12-19 12:00:27"
   },
   "SHEETS": {
    "count": 5482,
@@ -10404,6 +10404,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T12:00:25",
- "total": 62685
+ "generated_at": "2026-12-19T12:02:27",
+ "total": 62686
 }
