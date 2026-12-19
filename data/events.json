@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Drexel 74, Albany 69",
+   "detected_at": "2026-12-19 15:30:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652196"
+  },
+  {
    "detail": "NCAA Mississippi State 90, VCU 86",
    "detected_at": "2026-12-19 15:15:41",
    "source": "SCORES",
@@ -10360,13 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Fortituto-Kontatto-Bologna-at-Enel-Brindisi/529923"
-  },
-  {
-   "detail": "Danish Basketligaen EBAA Bears Academy 77, Vaerlose BBK 66",
-   "detected_at": "2026-12-13 09:10:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Vaerlose-BBK-at-EBAA-Bears-Academy/531735"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 14:33:12"
   },
   "SCORES": {
-   "count": 22720,
-   "last": "2026-12-19 15:15:41"
+   "count": 22721,
+   "last": "2026-12-19 15:30:42"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T15:30:28",
- "total": 62788
+ "generated_at": "2026-12-19T15:32:30",
+ "total": 62789
 }
