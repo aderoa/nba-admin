@@ -1,25 +1,291 @@
 {
  "events": [
   {
+   "detail": "NCAA Fort Wayne 96, Kuyper College 44",
+   "detected_at": "2026-12-19 14:32:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Kuyper-College-at-Fort-Wayne/544502"
+  },
+  {
+   "detail": "NCAA UNC Wilmington 92, Radford 64",
+   "detected_at": "2026-12-19 14:32:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Radford-at-UNC-Wilmington/541533"
+  },
+  {
+   "detail": "NCAA Florida Gulf Coast 99, Tarleton State 68",
+   "detected_at": "2026-12-19 14:32:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Tarleton-State-at-Florida-Gulf-Coast/541181"
+  },
+  {
+   "detail": "NCAA Presbyterian 71, Navy 60",
+   "detected_at": "2026-12-19 14:32:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Presbyterian-at-Navy/540290"
+  },
+  {
+   "detail": "NCAA Saint Josephs 72, Coppin State 56",
+   "detected_at": "2026-12-19 14:32:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Coppin-State-at-Saint-Josephs/539809"
+  },
+  {
+   "detail": "NCAA Kennesaw State 90, South Florida 82",
+   "detected_at": "2026-12-19 14:32:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Kennesaw-State-at-South-Florida/539148"
+  },
+  {
+   "detail": "NCAA Mercer 79, Chattanooga 73",
+   "detected_at": "2026-12-19 14:32:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Mercer-at-Chattanooga/533660"
+  },
+  {
+   "detail": "NCAA Akron 91, Bowling Green 77",
+   "detected_at": "2026-12-19 14:31:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Bowling-Green-at-Akron/532024"
+  },
+  {
+   "detail": "NCAA Murray State 99, Indiana State 72",
+   "detected_at": "2026-12-19 14:31:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Murray-State-at-Indiana-State/541551"
+  },
+  {
+   "detail": "NCAA Pennsylvania 73, Monmouth 59",
+   "detected_at": "2026-12-19 14:31:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Monmouth-at-Pennsylvania-/540278"
+  },
+  {
+   "detail": "NCAA Miami OH 85, Ball State 54",
+   "detected_at": "2026-12-19 14:31:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Ball-State-at-Miami-OH/532022"
+  },
+  {
+   "detail": "NCAA Massachusetts 69, Stonehill 57",
+   "detected_at": "2026-12-19 14:31:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Stonehill-at-Massachusetts/532021"
+  },
+  {
+   "detail": "NCAA South Carolina 75, Maryland 66",
+   "detected_at": "2026-12-19 14:31:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/South-Carolina-at-Maryland/537459"
+  },
+  {
+   "detail": "NCAA Louisville 61, Eastern Michigan 55",
+   "detected_at": "2026-12-19 14:31:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Eastern-Michigan-at-Louisville/539151"
+  },
+  {
+   "detail": "NCAA UMKC 80, Lindenwood 75",
+   "detected_at": "2026-12-19 14:30:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6648907"
+  },
+  {
+   "detail": "NCAA Butler 76, Georgia Tech 68",
+   "detected_at": "2026-12-19 14:30:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649292"
+  },
+  {
+   "detail": "Croatian A-1 Liga KK Zadar 100, Samobor 66",
+   "detected_at": "2026-12-19 14:30:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/KK-Zadar-at-Samobor/539601"
+  },
+  {
+   "detail": "Croatian A-1 Liga ~ MOVED Borna Katanovic → Samobor (from KK Cibona)",
+   "detected_at": "2026-12-19 14:30:25",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Croatian A-1 Liga ~ MOVED Domagoj Vukovic → Samobor (from KK Cibona)",
+   "detected_at": "2026-12-19 14:30:25",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Croatian A-1 Liga ~ MOVED Bruno Bubalo → Samobor (from KK Cibona)",
+   "detected_at": "2026-12-19 14:30:25",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Israeli BSL Hapoel Tel Aviv 86, Maccabi Rishon Lezion 78",
+   "detected_at": "2026-12-19 14:30:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Hapoel-Tel-Aviv-at-Maccabi-Rishon-Lezion/536956"
+  },
+  {
+   "detail": "Swedish Basketligan BC Lulea 83, Sloga Uppsala 78",
+   "detected_at": "2026-12-19 14:30:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/BC-Lulea-at-Sloga-Uppsala/524685"
+  },
+  {
+   "detail": "Cypriot Division A Keravnos Strovolou 82, Michelin Etha Engomis 58",
+   "detected_at": "2026-12-19 14:30:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Keravnos-Strovolou-at-Michelin-Etha-Engomis/542084"
+  },
+  {
+   "detail": "Cypriot Division A AEK Larnaca 81, Frederick Achilleas Kaimakliou 71",
+   "detected_at": "2026-12-19 14:29:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Frederick-Achilleas-Kaimakliou-at-AEK-Larnaca/542081"
+  },
+  {
+   "detail": "Ukrainian Superleague Rivne Oshvsm 73, SK Cherkasy Monkeys 56",
+   "detected_at": "2026-12-19 14:29:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/SK-Cherkasy-Monkeys-at-Rivne-Oshvsm/546751"
+  },
+  {
+   "detail": "Ukrainian Superleague + Oleksandr Overchuk → Rivne Oshvsm",
+   "detected_at": "2026-12-19 14:29:47",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Ukrainian Superleague + Igor Denisevich → Rivne Oshvsm",
+   "detected_at": "2026-12-19 14:29:47",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Lebanese Division A Antonine 82, Homenetmen Beirut 65",
+   "detected_at": "2026-12-19 14:29:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Homenetmen-Beirut-at-Antonine/546248"
+  },
+  {
+   "detail": "Romanian Divizia A CS Rapid Bucuresti 104, CSO Voluntari 100",
+   "detected_at": "2026-12-19 14:29:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/CSO-Voluntari-at-CS-Rapid-Bucuresti/539041"
+  },
+  {
+   "detail": "Ukrainian Superleague BC Kyiv 97, BC Khmelnytskyi 91",
+   "detected_at": "2026-12-19 14:29:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/BC-Khmelnytskyi-at-BC-Kyiv/546755"
+  },
+  {
+   "detail": "Ukrainian Superleague ~ MOVED Maxim Nikitin → BC Khmelnytskyi (from Stariy Lutsk Volyn)",
+   "detected_at": "2026-12-19 14:29:28",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Ukrainian Superleague ~ MOVED Rostyslav Kabanov → BC Khmelnytskyi (from Stariy Lutsk Volyn)",
+   "detected_at": "2026-12-19 14:29:28",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Romanian Divizia A CSM Corona Brasov 91, CS Dinamo Bucuresti 76",
+   "detected_at": "2026-12-19 14:29:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/CS-Dinamo-Bucuresti-at-CSM-Corona-Brasov/539037"
+  },
+  {
+   "detail": "Romanian Divizia A ~ MOVED Marko Sinik → CSM Corona Brasov (from BK GAPA Hradec Kralove)",
+   "detected_at": "2026-12-19 14:29:22",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Romanian Divizia A CSM Oradea 92, CS Municipal Ploiesti 62",
+   "detected_at": "2026-12-19 14:29:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/CS-Municipal-Ploiesti-at-CSM-Oradea/539038"
+  },
+  {
+   "detail": "Romanian Divizia A BC CSU Sibiu 100, CS Targu Mures 90",
+   "detected_at": "2026-12-19 14:29:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/BC-CSU-Sibiu-at-CS-Targu-Mures/539039"
+  },
+  {
+   "detail": "Romanian Divizia A FC Arges Pitesti 99, CSM Phoenix Galati 74",
+   "detected_at": "2026-12-19 14:29:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/FC-Arges-Pitesti-at-CSM-Phoenix-Galati/539040"
+  },
+  {
+   "detail": "Swiss LNA Fribourg Olympic 88, Union Neuchatel Basket 73",
+   "detected_at": "2026-12-19 14:29:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Fribourg-Olympic-at-Union-Neuchatel-Basket/534483"
+  },
+  {
+   "detail": "Swiss LNA SAM Basket Massagno 98, BBC Monthey 72",
+   "detected_at": "2026-12-19 14:28:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/SAM-Basket-Massagno-at-BBC-Monthey/534481"
+  },
+  {
+   "detail": "Swiss LNA Les Lions de Geneve 101, Lugano Tigers 66",
+   "detected_at": "2026-12-19 14:28:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Les-Lions-de-Geneve-at-Lugano-Tigers/534480"
+  },
+  {
    "detail": "Spanish ACB Forca Lleida CE 95, Rio Breogan 91",
    "detected_at": "2026-12-19 14:15:47",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Rio-Breogan-at-Forca-Lleida-CE/533522"
-  },
-  {
-   "detail": "NCAA Ohio 79, Buffalo 73",
-   "detected_at": "2026-12-19 14:15:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650783"
-  },
-  {
-   "detail": "NCAA Akron 91, Bowling Green 77",
-   "detected_at": "2026-12-19 14:15:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655881"
   },
   {
    "detail": "NCAA Kentucky 105, North Carolina 74",
@@ -169,27 +435,6 @@
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Espoirs-Cholet-at-Espoirs-Gravelines-Dunkerque/537674"
   },
   {
-   "detail": "NCAA South Carolina 75, Maryland 66",
-   "detected_at": "2026-12-19 13:15:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652138"
-  },
-  {
-   "detail": "NCAA Murray State 99, Indiana State 72",
-   "detected_at": "2026-12-19 13:15:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653264"
-  },
-  {
-   "detail": "NCAA Saint Josephs 72, Coppin State 56",
-   "detected_at": "2026-12-19 13:15:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649073"
-  },
-  {
    "detail": "NCAA West Georgia 74, West Florida 66",
    "detected_at": "2026-12-19 13:15:44",
    "source": "SCORES",
@@ -197,32 +442,11 @@
    "url": "https://www.ncaa.com/game/6649342"
   },
   {
-   "detail": "NCAA UNC Wilmington 92, Radford 64",
-   "detected_at": "2026-12-19 13:15:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652491"
-  },
-  {
-   "detail": "NCAA Florida Gulf Coast 99, Tarleton State 68",
-   "detected_at": "2026-12-19 13:15:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653499"
-  },
-  {
    "detail": "NCAA Stetson 87, Abilene Christian 84",
    "detected_at": "2026-12-19 13:15:44",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6653884"
-  },
-  {
-   "detail": "NCAA Presbyterian 71, Navy 60",
-   "detected_at": "2026-12-19 13:15:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654186"
   },
   {
    "detail": "NCAA Hampton 58, Maryland Eastern Shore 49",
@@ -244,20 +468,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6650917"
-  },
-  {
-   "detail": "NCAA Louisville 61, Eastern Michigan 55",
-   "detected_at": "2026-12-19 13:00:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650082"
-  },
-  {
-   "detail": "NCAA Mercer 79, Chattanooga 73",
-   "detected_at": "2026-12-19 13:00:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652806"
   },
   {
    "detail": "NCAA Temple 85, Wright State 78",
@@ -405,20 +615,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Yiftach_Ziv"
-  },
-  {
-   "detail": "NCAA Massachusetts 69, Stonehill 57",
-   "detected_at": "2026-12-19 12:15:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652382"
-  },
-  {
-   "detail": "NCAA Miami OH 85, Ball State 54",
-   "detected_at": "2026-12-19 12:00:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652407"
   },
   {
    "detail": "Adriatic League Liga ABA BC Igokea 89, BC Siroki 87",
@@ -10171,202 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Valmiera-Glass-Via-at-BC-Kalev-Cramo/537118"
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League BK Liepaja 76, TalTech ALEXELA 72",
-   "detected_at": "2026-12-13 09:08:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BK-Liepaja-at-TalTech-ALEXELA/537117"
-  },
-  {
-   "detail": "Ukrainian Superleague BC Goverla 81, MBC Mykolaiv 65",
-   "detected_at": "2026-12-13 09:08:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BC-Goverla-at-MBC-Mykolaiv/546749"
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League Tartu Ulikool MaksMoorits 96, Latvijas Universitate 81",
-   "detected_at": "2026-12-13 09:08:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Latvijas-Universitate-at-Tartu-Ulikool-MaksMoorits/537119"
-  },
-  {
-   "detail": "Lithuanian NKL Jurbarko Jurbarkas Karys 93, Mazeikiai 73",
-   "detected_at": "2026-12-13 09:08:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Mazeikiai-at-Jurbarko-Jurbarkas-Karys/546537"
-  },
-  {
-   "detail": "Lithuanian NKL Alytus Alytus 109, Kauno LKKA Atletas 72",
-   "detected_at": "2026-12-13 09:07:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Alytus-Alytus-at-Kauno-LKKA-Atletas/546533"
-  },
-  {
-   "detail": "Romanian Divizia A CS Rapid Bucuresti 96, CSM Phoenix Galati 85",
-   "detected_at": "2026-12-13 09:07:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/CS-Rapid-Bucuresti-at-CSM-Phoenix-Galati/539034"
-  },
-  {
-   "detail": "Romanian Divizia A CSM Oradea 98, CSM Steaua Bucuresti 82",
-   "detected_at": "2026-12-13 09:07:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/CSM-Oradea-at-CSM-Steaua-Bucuresti/539031"
-  },
-  {
-   "detail": "Romanian Divizia A CSM Corona Brasov 110, FC Arges Pitesti 100",
-   "detected_at": "2026-12-13 09:07:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/CSM-Corona-Brasov-at-FC-Arges-Pitesti/539030"
-  },
-  {
-   "detail": "Czech NBL BK Decin 90, Olomoucko Prostejov 71",
-   "detected_at": "2026-12-13 09:07:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Olomoucko-Prostejov-at-BK-Decin/527516"
-  },
-  {
-   "detail": "Czech NBL Basket Brno 97, SLUNETA Usti nad Labem 62",
-   "detected_at": "2026-12-13 09:07:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/SLUNETA-Usti-nad-Labem-at-Basket-Brno/527515"
-  },
-  {
-   "detail": "Lithuanian LKL Lietuvos Rytas 105, Siauliai 102",
-   "detected_at": "2026-12-13 09:07:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Siauliai-at-Lietuvos-Rytas/532759"
-  },
-  {
-   "detail": "Czech NBL BK JIP Pardubice 94, Nova Hut Ostrava 93",
-   "detected_at": "2026-12-13 09:07:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BK-JIP-Pardubice-at-Nova-Hut-Ostrava/527518"
-  },
-  {
-   "detail": "Greek HEBA A1 AS Karditsas 65, Maroussi BC 49",
-   "detected_at": "2026-12-13 09:06:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Maroussi-BC-at-AS-Karditsas/544061"
-  },
-  {
-   "detail": "Greek HEBA A1 Peristeri Betsson 78, AEK Athens 74",
-   "detected_at": "2026-12-13 09:06:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/AEK-Athens-at-Peristeri-Betsson/544062"
-  },
-  {
-   "detail": "Lithuanian LKL Zalgiris 108, Taurages 64",
-   "detected_at": "2026-12-13 09:06:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Zalgiris-at-Taurages/532758"
-  },
-  {
-   "detail": "Greek HEBA A1 Mykonos 84, ASP Promitheas Patras 72",
-   "detected_at": "2026-12-13 09:06:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Mykonos-at-ASP-Promitheas-Patras/544060"
-  },
-  {
-   "detail": "Lithuanian LKL Juventus 99, Neptunas 80",
-   "detected_at": "2026-12-13 09:06:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Neptunas-at-Juventus/532757"
-  },
-  {
-   "detail": "Czech NBL SK Slavia Praha ERA NBK 95, BK GAPA Hradec Kralove 53",
-   "detected_at": "2026-12-13 09:06:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BK-GAPA-Hradec-Kralove-at-SK-Slavia-Praha-ERA-NBK/527517"
-  },
-  {
-   "detail": "Georgian Super Liga Amra Gagra Akhaltsikhe 96, Mega Tbilisi 82",
-   "detected_at": "2026-12-13 09:05:53",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Amra-Gagra-Akhaltsikhe-at-Mega-Tbilisi/544034"
-  },
-  {
-   "detail": "Greek HEBA A1 Kolossos Rodou BC 77, Aris Midea Thessaloniki 74",
-   "detected_at": "2026-12-13 09:05:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Aris-Midea-Thessaloniki-at-Kolossos-Rodou-BC/544059"
-  },
-  {
-   "detail": "Georgian Super Liga Kutaisi 89, Black Fortress Dinavia Tbilisi 83",
-   "detected_at": "2026-12-13 09:05:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Kutaisi-at-Black-Fortress-Dinavia-Tbilisi/544033"
-  },
-  {
-   "detail": "Australian NBL Sydney 83, Adelaide 62",
-   "detected_at": "2026-12-13 09:05:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Sydney-at-Adelaide/524462"
-  },
-  {
-   "detail": "Australian NBL Perth 97, South East Melbourne 88",
-   "detected_at": "2026-12-13 09:05:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Perth-at-South-East-Melbourne/524463"
-  },
-  {
-   "detail": "Jaylen Hoard  ~ league: Israeli Premier League EuroLeague -> Israeli Basketball Premier League EuroLeague",
-   "detected_at": "2026-12-13 09:04:45",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jaylen_Hoard"
-  },
-  {
-   "detail": "Alec Peters  ~ position: Power forward / small forward -> Power forward",
-   "detected_at": "2026-12-13 09:04:45",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Alec_Peters"
-  },
-  {
-   "detail": "Beka Burjanadze  ~ team: - -> Caja 87",
-   "detected_at": "2026-12-13 09:04:45",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Beka_Burjanadze"
-  },
-  {
-   "detail": "Beka Burjanadze  ~ league: - -> Primera FEB",
-   "detected_at": "2026-12-13 09:04:45",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Beka_Burjanadze"
-  },
-  {
-   "detail": "Beka Burjanadze  ~ number: - -> 91",
-   "detected_at": "2026-12-13 09:04:45",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Beka_Burjanadze"
   }
  ],
  "feeds": {
@@ -10391,12 +10391,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12647,
-   "last": "2026-12-19 13:27:09"
+   "count": 12655,
+   "last": "2026-12-19 14:30:25"
   },
   "SCORES": {
-   "count": 22691,
-   "last": "2026-12-19 14:15:47"
+   "count": 22711,
+   "last": "2026-12-19 14:32:51"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T14:27:28",
- "total": 62744
+ "generated_at": "2026-12-19T14:33:03",
+ "total": 62772
 }
