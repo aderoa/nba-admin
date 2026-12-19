@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Mercyhurst 67, St Bonaventure 64",
+   "detected_at": "2026-12-19 11:00:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656054"
+  },
+  {
    "detail": "Josh Hart  ~ position: Shooting guard -> Small forward / shooting guard",
    "detected_at": "2026-12-19 10:46:27",
    "source": "WIKI",
@@ -10349,13 +10356,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Mississippi-University-at-Troy/544647"
-  },
-  {
-   "detail": "NCAA Michigan 90, Northwestern 74",
-   "detected_at": "2026-12-12 20:08:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Northwestern-at-Michigan/541156"
   }
  ],
  "feeds": {
@@ -10384,8 +10384,8 @@
    "last": "2026-12-19 08:53:35"
   },
   "SCORES": {
-   "count": 22641,
-   "last": "2026-12-19 10:08:38"
+   "count": 22642,
+   "last": "2026-12-19 11:00:21"
   },
   "SHEETS": {
    "count": 5482,
@@ -10404,6 +10404,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T10:58:23",
- "total": 62679
+ "generated_at": "2026-12-19T11:00:23",
+ "total": 62680
 }
