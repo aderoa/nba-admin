@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Wyoming 63, Portland 59",
+   "detected_at": "2026-12-19 19:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654176"
+  },
+  {
+   "detail": "NCAA Central Arkansas 96, Oral Roberts 93",
+   "detected_at": "2026-12-19 19:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655002"
+  },
+  {
+   "detail": "NCAA Creighton 86, Villanova 77",
+   "detected_at": "2026-12-19 19:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655368"
+  },
+  {
    "detail": "NCAA Houston Christian 91, New Orleans 67",
    "detected_at": "2026-12-19 19:05:39",
    "source": "SCORES",
@@ -10347,27 +10368,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Tapiolan-Honka-at-Helsinki-Seagulls/537417"
-  },
-  {
-   "detail": "BNXT League Landstede Zwolle 83, Proximus Spirou Charleroi 76",
-   "detected_at": "2026-12-13 18:56:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Landstede-Zwolle-at-Proximus-Spirou-Charleroi/528004"
-  },
-  {
-   "detail": "BNXT League Kortrijk Spurs 94, Basic Fit Brussels Basketball 92",
-   "detected_at": "2026-12-13 18:56:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Kortrijk-Spurs-at-Basic-Fit-Brussels-Basketball/528003"
-  },
-  {
-   "detail": "BNXT League ~ MOVED Keon Ambrose-Hylton → Kortrijk Spurs (from Brampton Honey Badgers)",
-   "detected_at": "2026-12-13 18:56:29",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10396,8 +10396,8 @@
    "last": "2026-12-19 19:02:41"
   },
   "SCORES": {
-   "count": 22813,
-   "last": "2026-12-19 19:05:39"
+   "count": 22816,
+   "last": "2026-12-19 19:15:57"
   },
   "SHEETS": {
    "count": 5482,
@@ -10416,6 +10416,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T19:13:51",
- "total": 62902
+ "generated_at": "2026-12-19T19:23:30",
+ "total": 62905
 }
