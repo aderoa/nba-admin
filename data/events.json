@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA PHX 105, MEM 96",
+   "detected_at": "2026-12-20 15:36:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600402"
+  },
+  {
    "detail": "NBA TOR 108, HOU 106",
    "detected_at": "2026-12-20 15:16:19",
    "source": "SCORES",
@@ -10364,13 +10371,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "Belarusian BPL RCOP SDUSHOR 120, RGUOR Minsk 56",
-   "detected_at": "2026-12-15 09:43:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/RCOP-SDUSHOR-at-RGUOR-Minsk/544977"
   }
  ],
  "feeds": {
@@ -10399,8 +10399,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22959,
-   "last": "2026-12-20 15:16:19"
+   "count": 22960,
+   "last": "2026-12-20 15:36:55"
   },
   "SHEETS": {
    "count": 5482,
@@ -10419,6 +10419,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T15:35:44",
- "total": 63098
+ "generated_at": "2026-12-20T15:37:25",
+ "total": 63099
 }
