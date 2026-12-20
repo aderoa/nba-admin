@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "NCAA Virginia Tech 69, UCF 68",
+   "detected_at": "2026-12-19 16:16:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651911"
+  },
+  {
+   "detail": "NCAA Louisiana 75, Marshall 69",
+   "detected_at": "2026-12-19 16:16:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649207"
+  },
+  {
+   "detail": "NCAA Furman 78, Western Carolina 60",
+   "detected_at": "2026-12-19 16:16:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649554"
+  },
+  {
+   "detail": "NCAA USC 97, Jacksonville 52",
+   "detected_at": "2026-12-19 16:16:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649870"
+  },
+  {
+   "detail": "NCAA UCLA 114, Quinnipiac 46",
+   "detected_at": "2026-12-19 16:16:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654428"
+  },
+  {
+   "detail": "NCAA TCU 90, Holy Cross 67",
+   "detected_at": "2026-12-19 16:16:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650691"
+  },
+  {
+   "detail": "NCAA Wofford 74, Samford 72",
+   "detected_at": "2026-12-19 16:16:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651025"
+  },
+  {
    "detail": "NCAA Texas AM CC 82, Lamar 74",
    "detected_at": "2026-12-19 16:00:48",
    "source": "SCORES",
@@ -10318,55 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Falco-Vulcano-Energia-KC-Szombathely-at-Kometa-KVGY-Kaposvari-KK/535431"
-  },
-  {
-   "detail": "Hungarian NBIA ~ MOVED Adnan Arslanagic → Kometa KVGY Kaposvari KK (from KK Igman Burch Ilidza)",
-   "detected_at": "2026-12-13 09:16:00",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Portuguese LPB Queluz Sintra 82, CD Povoa 54",
-   "detected_at": "2026-12-13 09:15:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/CD-Povoa-at-Queluz-Sintra/534875"
-  },
-  {
-   "detail": "Portuguese LPB SL Benfica 87, Vitoria Alves Guimaraes 72",
-   "detected_at": "2026-12-13 09:15:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Vitoria-Alves-Guimaraes-at-SL-Benfica/534874"
-  },
-  {
-   "detail": "Portuguese LPB FC Porto Ferpinta 110, Portimonense 88",
-   "detected_at": "2026-12-13 09:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/FC-Porto-Ferpinta-at-Portimonense/534873"
-  },
-  {
-   "detail": "Portuguese LPB + Yago Carrera → FC Porto Ferpinta",
-   "detected_at": "2026-12-13 09:15:38",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Portuguese LPB + Francisco Faria → FC Porto Ferpinta",
-   "detected_at": "2026-12-13 09:15:38",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Portuguese LPB UD Oliveirense Cacarola 106, Sporting Clube de Portugal 90",
-   "detected_at": "2026-12-13 09:15:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Sporting-Clube-de-Portugal-at-UD-Oliveirense-Cacarola/534872"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 15:37:55"
   },
   "SCORES": {
-   "count": 22737,
-   "last": "2026-12-19 16:00:48"
+   "count": 22744,
+   "last": "2026-12-19 16:16:19"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T16:15:31",
- "total": 62806
+ "generated_at": "2026-12-19T16:16:52",
+ "total": 62813
 }
