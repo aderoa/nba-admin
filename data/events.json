@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA Rutgers 85, Army West Point 54",
+   "detected_at": "2026-12-20 11:15:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649672"
+  },
+  {
+   "detail": "NCAA Colgate 102, Siena 82",
+   "detected_at": "2026-12-20 11:15:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653285"
+  },
+  {
+   "detail": "NCAA Mount St Marys 122, Central Penn 37",
+   "detected_at": "2026-12-20 11:15:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653832"
+  },
+  {
+   "detail": "NCAA Boston College 82, New Haven 46",
+   "detected_at": "2026-12-20 11:15:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6662031"
+  },
+  {
    "detail": "Adriatic League Liga ABA Dubai 77, BC Hallmann Vienna 67",
    "detected_at": "2026-12-20 11:08:31",
    "source": "SCORES",
@@ -10344,34 +10372,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600360"
-  },
-  {
-   "detail": "NBA MEM 135, GSW 129",
-   "detected_at": "2026-12-14 21:11:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600361"
-  },
-  {
-   "detail": "NBA NYK 113, HOU 107",
-   "detected_at": "2026-12-14 21:11:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600362"
-  },
-  {
-   "detail": "NBA PHX 124, ATL 106",
-   "detected_at": "2026-12-14 21:11:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600363"
-  },
-  {
-   "detail": "NBA MIN 119, UTA 115",
-   "detected_at": "2026-12-14 21:11:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600364"
   }
  ],
  "feeds": {
@@ -10400,8 +10400,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22926,
-   "last": "2026-12-20 11:08:31"
+   "count": 22930,
+   "last": "2026-12-20 11:15:35"
   },
   "SHEETS": {
    "count": 5482,
@@ -10420,6 +10420,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T11:14:41",
- "total": 63063
+ "generated_at": "2026-12-20T11:15:41",
+ "total": 63067
 }
