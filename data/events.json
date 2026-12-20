@@ -1,6 +1,46 @@
 {
  "events": [
   {
+   "detail": "2026-12-19  Toronto Raptors signed guard Tyreke Key to a Two-Way Contract.",
+   "detected_at": "2026-12-19 21:22:15",
+   "source": "TRANSACTIONS",
+   "type": "Signing"
+  },
+  {
+   "detail": "2026-12-19  Toronto Raptors waived guard Kevin McCullar Jr..",
+   "detected_at": "2026-12-19 21:22:15",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
+   "detail": "NCAA Cal State Northridge 123, La Sierra 65",
+   "detected_at": "2026-12-19 21:20:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/La-Sierra-at-Cal-State-Northridge/539812"
+  },
+  {
+   "detail": "NCAA Utah State 80, Tulsa 69",
+   "detected_at": "2026-12-19 21:20:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Tulsa-at-Utah-State/535343"
+  },
+  {
+   "detail": "NCAA St Johns 72, DePaul 61",
+   "detected_at": "2026-12-19 21:20:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/DePaul-at-St-Johns/540289"
+  },
+  {
+   "detail": "Bulgarian NBL Spartak Pleven 149, Minyor 2015 134",
+   "detected_at": "2026-12-19 21:19:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-05/Spartak-Pleven-at-Minyor-2015/539906"
+  },
+  {
    "detail": "BNXT League Basic Fit Brussels Basketball 93, Belfius Mons Hainaut 77",
    "detected_at": "2026-12-19 21:19:10",
    "source": "SCORES",
@@ -139,20 +179,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Rustavi-at-Kavkasia-Tbilisi/544091"
-  },
-  {
-   "detail": "NCAA Cal State Northridge 123, La Sierra 65",
-   "detected_at": "2026-12-19 21:16:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651760"
-  },
-  {
-   "detail": "NCAA Utah State 80, Tulsa 69",
-   "detected_at": "2026-12-19 21:16:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653566"
   },
   {
    "detail": "Turkish TBL Ormanspor Genc Ankara 81, Harem Spor 76",
@@ -10352,34 +10378,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Newcastle-Eagles-at-Bristol-Flyers/535584"
-  },
-  {
-   "detail": "Greek HEBA A1 Panathinaikos 100, Iraklis BC 93",
-   "detected_at": "2026-12-14 07:02:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Iraklis-BC-at-Panathinaikos/544064"
-  },
-  {
-   "detail": "Spanish Primera FEB HLA Alicante 64, Caja 87 58",
-   "detected_at": "2026-12-14 07:02:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/HLA-Alicante-at-Caja-87/532956"
-  },
-  {
-   "detail": "Spanish Segunda FEB Melilla Ciudad Del Deporte 113, Caceres Patrimonio La Humanidad 80",
-   "detected_at": "2026-12-14 07:02:43",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Caceres-Patrimonio-La-Humanidad-at-Melilla-Ciudad-Del-Deporte/527658"
-  },
-  {
-   "detail": "Greek HEBA A1 Olympiacos 76, PAOK BC 61",
-   "detected_at": "2026-12-14 07:02:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/PAOK-BC-at-Olympiacos/544063"
   }
  ],
  "feeds": {
@@ -10408,16 +10406,16 @@
    "last": "2026-12-19 20:11:51"
   },
   "SCORES": {
-   "count": 22870,
-   "last": "2026-12-19 21:19:10"
+   "count": 22872,
+   "last": "2026-12-19 21:20:32"
   },
   "SHEETS": {
    "count": 5482,
    "last": "2026-12-17 08:24:36"
   },
   "TRANSACTIONS": {
-   "count": 744,
-   "last": "2026-12-17 09:32:02"
+   "count": 746,
+   "last": "2026-12-19 21:22:15"
   },
   "WIKI": {
    "count": 11451,
@@ -10428,6 +10426,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T21:19:20",
- "total": 62968
+ "generated_at": "2026-12-19T21:22:27",
+ "total": 62972
 }
