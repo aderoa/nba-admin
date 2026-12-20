@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Sam Houston State 79, Utah 68",
+   "detected_at": "2026-12-19 18:01:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650350"
+  },
+  {
    "detail": "NCAA McNeese State 73, Northwestern State 70",
    "detected_at": "2026-12-19 17:53:23",
    "source": "SCORES",
@@ -10360,13 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Abilene-Christian-at-Utah/538542"
-  },
-  {
-   "detail": "NCAA West Virginia 89, Coppin State 47",
-   "detected_at": "2026-12-13 16:39:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Coppin-State-at-West-Virginia/541162"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 17:51:41"
   },
   "SCORES": {
-   "count": 22794,
-   "last": "2026-12-19 17:53:23"
+   "count": 22795,
+   "last": "2026-12-19 18:01:05"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T17:59:45",
- "total": 62882
+ "generated_at": "2026-12-19T18:01:35",
+ "total": 62883
 }
