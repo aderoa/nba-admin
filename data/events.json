@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA ATL 99, ORL 91",
+   "detected_at": "2026-12-19 19:27:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600397"
+  },
+  {
    "detail": "NCAA Wyoming 63, Portland 59",
    "detected_at": "2026-12-19 19:15:57",
    "source": "SCORES",
@@ -10361,13 +10368,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/ece-bulls-Kapfenberg-at-UBSC-Raiffeisen-Graz/534229"
-  },
-  {
-   "detail": "Finnish Korisliiga Helsinki Seagulls 118, Tapiolan Honka 79",
-   "detected_at": "2026-12-13 18:56:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Tapiolan-Honka-at-Helsinki-Seagulls/537417"
   }
  ],
  "feeds": {
@@ -10396,8 +10396,8 @@
    "last": "2026-12-19 19:02:41"
   },
   "SCORES": {
-   "count": 22816,
-   "last": "2026-12-19 19:15:57"
+   "count": 22817,
+   "last": "2026-12-19 19:27:37"
   },
   "SHEETS": {
    "count": 5482,
@@ -10416,6 +10416,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T19:26:48",
- "total": 62905
+ "generated_at": "2026-12-19T19:29:29",
+ "total": 62906
 }
