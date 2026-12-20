@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "T. J. Warren  ~ team: Paris Basketball -> Free agent",
+   "detected_at": "2026-12-19 17:48:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/T._J._Warren"
+  },
+  {
+   "detail": "T. J. Warren  ~ league: LNB Élite EuroLeague -> -",
+   "detected_at": "2026-12-19 17:48:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/T._J._Warren"
+  },
+  {
+   "detail": "T. J. Warren  ~ number: 1 -> -",
+   "detected_at": "2026-12-19 17:48:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/T._J._Warren"
+  },
+  {
+   "detail": "T. J. Warren  ~ CAREER  + 2026 Paris Basketball",
+   "detected_at": "2026-12-19 17:48:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/T._J._Warren"
+  },
+  {
+   "detail": "NCAA George Washington 79, San Francisco 75",
+   "detected_at": "2026-12-19 17:45:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653600"
+  },
+  {
+   "detail": "NCAA Marquette 75, Xavier 53",
+   "detected_at": "2026-12-19 17:45:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653780"
+  },
+  {
    "detail": "G League Delaware Blue Coats 112, Memphis Hustle 110",
    "detected_at": "2026-12-19 17:34:38",
    "source": "SCORES",
@@ -10325,48 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Southeastern-Louisiana-at-Hawaii/544492"
-  },
-  {
-   "detail": "NCAA Murray State 83, Santa Clara 65",
-   "detected_at": "2026-12-13 09:21:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Santa-Clara-at-Murray-State/538044"
-  },
-  {
-   "detail": "NCAA Cal State Northridge 82, North Dakota 72",
-   "detected_at": "2026-12-13 09:21:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/North-Dakota-at-Cal-State-Northridge/539795"
-  },
-  {
-   "detail": "NCAA Nevada 79, Sam Houston State 64",
-   "detected_at": "2026-12-13 09:21:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Sam-Houston-State-at-Nevada/532542"
-  },
-  {
-   "detail": "NCAA Cal State Bakersfield 101, Whittier 70",
-   "detected_at": "2026-12-13 09:21:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Whittier-at-Cal-State-Bakersfield/539794"
-  },
-  {
-   "detail": "NCAA UC San Diego 91, Stanton University 57",
-   "detected_at": "2026-12-13 09:21:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Stanton-University-at-UC-San-Diego/539793"
-  },
-  {
-   "detail": "NCAA Southern Illinois 99, Little Rock 93",
-   "detected_at": "2026-12-13 09:21:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-12/Southern-Illinois-at-Little-Rock/540235"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 16:47:20"
   },
   "SCORES": {
-   "count": 22778,
-   "last": "2026-12-19 17:34:38"
+   "count": 22780,
+   "last": "2026-12-19 17:45:51"
   },
   "SHEETS": {
    "count": 5482,
@@ -10407,14 +10407,14 @@
    "last": "2026-12-17 09:32:02"
   },
   "WIKI": {
-   "count": 11443,
-   "last": "2026-12-19 15:06:25"
+   "count": 11447,
+   "last": "2026-12-19 17:48:26"
   },
   "WIKIWATCH": {
    "count": 777,
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T17:40:30",
- "total": 62856
+ "generated_at": "2026-12-19T17:48:31",
+ "total": 62862
 }
