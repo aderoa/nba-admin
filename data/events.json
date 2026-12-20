@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Southeast Missouri State 84, Lipscomb 81",
+   "detected_at": "2026-12-19 16:33:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654384"
+  },
+  {
    "detail": "NCAA Virginia Tech 69, UCF 68",
    "detected_at": "2026-12-19 16:16:19",
    "source": "SCORES",
@@ -10360,13 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Atomeromu-SE-at-NHSZ-Szolnoki-Olajbanyasz/535432"
-  },
-  {
-   "detail": "Hungarian NBIA Kometa KVGY Kaposvari KK 99, Falco Vulcano Energia KC Szombathely 97",
-   "detected_at": "2026-12-13 09:16:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Falco-Vulcano-Energia-KC-Szombathely-at-Kometa-KVGY-Kaposvari-KK/535431"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 15:37:55"
   },
   "SCORES": {
-   "count": 22744,
-   "last": "2026-12-19 16:16:19"
+   "count": 22745,
+   "last": "2026-12-19 16:33:20"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T16:29:27",
- "total": 62813
+ "generated_at": "2026-12-19T16:41:24",
+ "total": 62814
 }
