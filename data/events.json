@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Vermont 74, Robert Morris 43",
+   "detected_at": "2026-12-20 13:00:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653519"
+  },
+  {
    "detail": "NCAA Bryant 99, Delaware 94",
    "detected_at": "2026-12-20 12:45:36",
    "source": "SCORES",
@@ -10365,13 +10372,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://drive.google.com/file/d/1-ELdooapoG-Az4jwVi6yeeNvHa_zflvF/view"
-  },
-  {
-   "detail": "Tunisian Pro A Club Africain 87, JS Menzah 58",
-   "detected_at": "2026-12-15 09:17:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://drive.google.com/file/d/17xbWzI5kQXPF-m6MLH_c-e12_N1VD1FZ/view"
   }
  ],
  "feeds": {
@@ -10400,8 +10400,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22940,
-   "last": "2026-12-20 12:45:36"
+   "count": 22941,
+   "last": "2026-12-20 13:00:37"
   },
   "SHEETS": {
    "count": 5482,
@@ -10420,6 +10420,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T13:00:22",
- "total": 63078
+ "generated_at": "2026-12-20T13:02:24",
+ "total": 63079
 }
