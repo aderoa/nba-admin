@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Saint Louis 79, Jackson State 63",
+   "detected_at": "2026-12-20 14:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655051"
+  },
+  {
    "detail": "NCAA Mount St Marys 122, Central Penn 37",
    "detected_at": "2026-12-20 14:02:05",
    "source": "SCORES",
@@ -10364,13 +10371,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/BC-Hallmann-Vienna-at-COLDAMARIS-BBC-Nord-Dragonz/534227"
-  },
-  {
-   "detail": "Swedish Basketligan Norrkoping 112, UMEA Bskt 73",
-   "detected_at": "2026-12-15 09:40:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/UMEA-Bskt-at-Norrkoping/524674"
   }
  ],
  "feeds": {
@@ -10399,8 +10399,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22947,
-   "last": "2026-12-20 14:02:05"
+   "count": 22948,
+   "last": "2026-12-20 14:15:42"
   },
   "SHEETS": {
    "count": 5482,
@@ -10419,6 +10419,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T14:14:22",
- "total": 63086
+ "generated_at": "2026-12-20T14:16:24",
+ "total": 63087
 }
