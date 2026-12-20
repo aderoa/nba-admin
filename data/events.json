@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Arizona 81, Arkansas 72",
+   "detected_at": "2026-12-19 18:15:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651516"
+  },
+  {
+   "detail": "NBA POR 119, CHA 108",
+   "detected_at": "2026-12-19 18:10:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600396"
+  },
+  {
    "detail": "NCAA Sam Houston State 79, Utah 68",
    "detected_at": "2026-12-19 18:01:05",
    "source": "SCORES",
@@ -10353,20 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Alabama-State-at-Auburn/540247"
-  },
-  {
-   "detail": "NCAA Grambling State 81, New Orleans 80",
-   "detected_at": "2026-12-13 16:39:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/New-Orleans-at-Grambling-State/542595"
-  },
-  {
-   "detail": "NCAA Utah 100, Abilene Christian 96",
-   "detected_at": "2026-12-13 16:39:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-13/Abilene-Christian-at-Utah/538542"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 17:51:41"
   },
   "SCORES": {
-   "count": 22795,
-   "last": "2026-12-19 18:01:05"
+   "count": 22797,
+   "last": "2026-12-19 18:15:45"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T18:01:35",
- "total": 62883
+ "generated_at": "2026-12-19T18:16:36",
+ "total": 62885
 }
