@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA DAL 128, CHI 107",
+   "detected_at": "2026-12-19 19:41:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600398"
+  },
+  {
+   "detail": "G League Capital City Go-Go 103, Rip City Remix 88",
+   "detected_at": "2026-12-19 19:41:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NBA ATL 99, ORL 91",
    "detected_at": "2026-12-19 19:27:37",
    "source": "SCORES",
@@ -10354,20 +10368,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/SC-Rasta-Vechta-at-BV-Chemnitz-99/545731"
-  },
-  {
-   "detail": "BNXT League Donar Groningen 88, Heroes Den Bosch 74",
-   "detected_at": "2026-12-13 18:57:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Heroes-Den-Bosch-at-Donar-Groningen/528005"
-  },
-  {
-   "detail": "Austrian A Bundesliga ece bulls Kapfenberg 88, UBSC Raiffeisen Graz 77",
-   "detected_at": "2026-12-13 18:57:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/ece-bulls-Kapfenberg-at-UBSC-Raiffeisen-Graz/534229"
   }
  ],
  "feeds": {
@@ -10396,8 +10396,8 @@
    "last": "2026-12-19 19:02:41"
   },
   "SCORES": {
-   "count": 22817,
-   "last": "2026-12-19 19:27:37"
+   "count": 22819,
+   "last": "2026-12-19 19:41:55"
   },
   "SHEETS": {
    "count": 5482,
@@ -10416,6 +10416,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T19:37:27",
- "total": 62906
+ "generated_at": "2026-12-19T19:46:22",
+ "total": 62908
 }
