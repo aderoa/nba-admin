@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Texas AM CC 82, Lamar 74",
+   "detected_at": "2026-12-19 16:00:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654744"
+  },
+  {
    "detail": "NCAA McNeese State 73, Northwestern State 70",
    "detected_at": "2026-12-19 15:45:42",
    "source": "SCORES",
@@ -10360,13 +10367,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Sporting-Clube-de-Portugal-at-UD-Oliveirense-Cacarola/534872"
-  },
-  {
-   "detail": "Kosovo FBK KB Peja 114, KB Rahoveci 78",
-   "detected_at": "2026-12-13 09:15:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/KB-Peja-at-KB-Rahoveci/535933"
   }
  ],
  "feeds": {
@@ -10395,8 +10395,8 @@
    "last": "2026-12-19 15:37:55"
   },
   "SCORES": {
-   "count": 22736,
-   "last": "2026-12-19 15:45:42"
+   "count": 22737,
+   "last": "2026-12-19 16:00:48"
   },
   "SHEETS": {
    "count": 5482,
@@ -10415,6 +10415,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T16:00:45",
- "total": 62805
+ "generated_at": "2026-12-19T16:01:47",
+ "total": 62806
 }
