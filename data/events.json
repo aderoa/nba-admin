@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Bryant 99, Delaware 94",
+   "detected_at": "2026-12-20 12:45:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653229"
+  },
+  {
    "detail": "Adriatic League Liga ABA KK Partizan 94, KK Mega Bemax 79",
    "detected_at": "2026-12-20 12:38:32",
    "source": "SCORES",
@@ -10365,13 +10372,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://drive.google.com/file/d/17xbWzI5kQXPF-m6MLH_c-e12_N1VD1FZ/view"
-  },
-  {
-   "detail": "Uruguayan LUB MALVIN 91, ATENAS 86",
-   "detected_at": "2026-12-15 02:04:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919739/summary"
   }
  ],
  "feeds": {
@@ -10400,8 +10400,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22939,
-   "last": "2026-12-20 12:38:32"
+   "count": 22940,
+   "last": "2026-12-20 12:45:36"
   },
   "SHEETS": {
    "count": 5482,
@@ -10420,6 +10420,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T12:39:22",
- "total": 63077
+ "generated_at": "2026-12-20T12:48:19",
+ "total": 63078
 }
