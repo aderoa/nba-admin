@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Mount St Marys 122, Central Penn 37",
+   "detected_at": "2026-12-20 14:02:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Central-Penn-at-Mount-St-Marys/540296"
+  },
+  {
+   "detail": "NCAA Colgate 102, Siena 82",
+   "detected_at": "2026-12-20 14:01:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Siena-at-Colgate/540294"
+  },
+  {
    "detail": "NCAA Florida International 93, Lehigh 71",
    "detected_at": "2026-12-20 13:45:35",
    "source": "SCORES",
@@ -138,20 +152,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6649672"
-  },
-  {
-   "detail": "NCAA Colgate 102, Siena 82",
-   "detected_at": "2026-12-20 11:15:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653285"
-  },
-  {
-   "detail": "NCAA Mount St Marys 122, Central Penn 37",
-   "detected_at": "2026-12-20 11:15:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653832"
   },
   {
    "detail": "NCAA Boston College 82, New Haven 46",
@@ -10400,7 +10400,7 @@
   },
   "SCORES": {
    "count": 22947,
-   "last": "2026-12-20 13:45:35"
+   "last": "2026-12-20 14:02:05"
   },
   "SHEETS": {
    "count": 5482,
@@ -10419,6 +10419,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T13:47:23",
+ "generated_at": "2026-12-20T14:02:12",
  "total": 63086
 }
