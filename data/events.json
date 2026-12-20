@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "NBA TOR 108, HOU 106",
+   "detected_at": "2026-12-20 15:16:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600401"
+  },
+  {
+   "detail": "NCAA California 101, Southern 57",
+   "detected_at": "2026-12-20 15:16:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651728"
+  },
+  {
+   "detail": "NCAA Nebraska 99, Fairleigh Dickinson 57",
+   "detected_at": "2026-12-20 15:16:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650057"
+  },
+  {
+   "detail": "NCAA Tennessee 62, Marist 33",
+   "detected_at": "2026-12-20 15:16:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653110"
+  },
+  {
+   "detail": "NCAA Northern Kentucky 66, Harvard 58",
+   "detected_at": "2026-12-20 15:16:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654494"
+  },
+  {
+   "detail": "NCAA Northern Colorado 92, Regis CO 44",
+   "detected_at": "2026-12-20 15:16:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654687"
+  },
+  {
+   "detail": "NCAA Bethune Cookman 66, North Texas 62",
+   "detected_at": "2026-12-20 15:16:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656018"
+  },
+  {
    "detail": "NBA BKN 105, WAS 102",
    "detected_at": "2026-12-20 14:46:18",
    "source": "SCORES",
@@ -10322,55 +10371,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/RCOP-SDUSHOR-at-RGUOR-Minsk/544977"
-  },
-  {
-   "detail": "Ukrainian Superleague MBC Mykolaiv 88, BC Khmelnytskyi 67",
-   "detected_at": "2026-12-15 09:42:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/BC-Khmelnytskyi-at-MBC-Mykolaiv/546750"
-  },
-  {
-   "detail": "Turkish BSL Cayirova 88, Socar Petkimspor 81",
-   "detected_at": "2026-12-15 09:42:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Socar-Petkimspor-at-Cayirova/542245"
-  },
-  {
-   "detail": "Bulgarian NBL BC Rilski Sportist 105, Shumen 83",
-   "detected_at": "2026-12-15 09:42:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Shumen-at-BC-Rilski-Sportist/539911"
-  },
-  {
-   "detail": "Bosnian BiH Liga Drina Princip 77, Promo Donji Vakuf 73",
-   "detected_at": "2026-12-15 09:42:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/Promo-Donji-Vakuf-at-Drina-Princip/540980"
-  },
-  {
-   "detail": "Slovenian SKL KK Tajfun Sentjur 83, Sencur Gorenjska Gradbena Druzba Kranj 80",
-   "detected_at": "2026-12-15 09:41:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/KK-Tajfun-Sentjur-at-Sencur-Gorenjska-Gradbena-Druzba-Kranj/537278"
-  },
-  {
-   "detail": "Bosnian BiH Liga OKK Sloboda Tuzla 100, KK Radnik Bijeljina 84",
-   "detected_at": "2026-12-15 09:41:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/KK-Radnik-Bijeljina-at-OKK-Sloboda-Tuzla/540982"
-  },
-  {
-   "detail": "Montenegrin Prva A Liga KK Lim Berane 107, KK Jedinstvo Bijelo Polje 63",
-   "detected_at": "2026-12-15 09:41:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-12/KK-Jedinstvo-Bijelo-Polje-at-KK-Lim-Berane/546187"
   }
  ],
  "feeds": {
@@ -10399,8 +10399,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22952,
-   "last": "2026-12-20 14:46:18"
+   "count": 22959,
+   "last": "2026-12-20 15:16:19"
   },
   "SHEETS": {
    "count": 5482,
@@ -10419,6 +10419,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T15:15:24",
- "total": 63091
+ "generated_at": "2026-12-20T15:16:42",
+ "total": 63098
 }
