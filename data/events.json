@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA LAL 114, DEN 106",
+   "detected_at": "2026-12-19 21:04:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600399"
+  },
+  {
    "detail": "G League Greensboro Swarm 121, San Diego Clippers 116",
    "detected_at": "2026-12-19 20:42:32",
    "source": "SCORES",
@@ -10361,13 +10368,6 @@
    "detected_at": "2026-12-14 06:53:30",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "NBA NOP 122, SAC 110",
-   "detected_at": "2026-12-13 22:45:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600354"
   }
  ],
  "feeds": {
@@ -10396,8 +10396,8 @@
    "last": "2026-12-19 20:11:51"
   },
   "SCORES": {
-   "count": 22846,
-   "last": "2026-12-19 20:42:32"
+   "count": 22847,
+   "last": "2026-12-19 21:04:51"
   },
   "SHEETS": {
    "count": 5482,
@@ -10416,6 +10416,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T21:04:31",
- "total": 62940
+ "generated_at": "2026-12-19T21:06:28",
+ "total": 62941
 }
