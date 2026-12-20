@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Florida International 93, Lehigh 71",
+   "detected_at": "2026-12-20 13:45:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655234"
+  },
+  {
    "detail": "G League Westchester Knicks 114, Iowa Wolves 103",
    "detected_at": "2026-12-20 13:27:06",
    "source": "SCORES",
@@ -10364,13 +10371,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/UMEA-Bskt-at-Norrkoping/524674"
-  },
-  {
-   "detail": "Swedish Basketligan Koping Stars 111, Hogsbo 100",
-   "detected_at": "2026-12-15 09:40:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-11/Hogsbo-at-Koping-Stars/524672"
   }
  ],
  "feeds": {
@@ -10399,8 +10399,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22946,
-   "last": "2026-12-20 13:27:06"
+   "count": 22947,
+   "last": "2026-12-20 13:45:35"
   },
   "SHEETS": {
    "count": 5482,
@@ -10419,6 +10419,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T13:45:22",
- "total": 63085
+ "generated_at": "2026-12-20T13:47:23",
+ "total": 63086
 }
