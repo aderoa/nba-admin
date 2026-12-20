@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Oklahoma State 96, Northwestern 71",
+   "detected_at": "2026-12-20 12:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652921"
+  },
+  {
+   "detail": "NCAA Boston University 84, UMass Lowell 61",
+   "detected_at": "2026-12-20 12:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655596"
+  },
+  {
    "detail": "Spanish ACB Real Madrid 90, Casademont Zaragoza 84",
    "detected_at": "2026-12-20 12:00:35",
    "source": "SCORES",
@@ -10358,20 +10372,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600365"
-  },
-  {
-   "detail": "Icelandic Premier League KR 87, Tindastoll 83",
-   "detected_at": "2026-12-14 21:11:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Icelandic Premier League Stjarnan 99, Sindri 96",
-   "detected_at": "2026-12-14 21:11:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10400,8 +10400,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22935,
-   "last": "2026-12-20 12:00:35"
+   "count": 22937,
+   "last": "2026-12-20 12:15:34"
   },
   "SHEETS": {
    "count": 5482,
@@ -10420,6 +10420,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T12:14:21",
- "total": 63073
+ "generated_at": "2026-12-20T12:16:24",
+ "total": 63075
 }
