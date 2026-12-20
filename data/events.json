@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Baylor 79, Washington 70",
+   "detected_at": "2026-12-19 21:30:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652766"
+  },
+  {
+   "detail": "NCAA San Diego State 70, Brigham Young 69",
+   "detected_at": "2026-12-19 21:30:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650989"
+  },
+  {
    "detail": "2026-12-19  Toronto Raptors signed guard Tyreke Key to a Two-Way Contract.",
    "detected_at": "2026-12-19 21:22:15",
    "source": "TRANSACTIONS",
@@ -10364,20 +10378,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/London-Lions-at-Liverpool-Basketball/535587"
-  },
-  {
-   "detail": "Super League Basketball Surrey 89ers 94, Manchester Basketball 89",
-   "detected_at": "2026-12-14 07:03:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Surrey-89ers-at-Manchester-Basketball/535585"
-  },
-  {
-   "detail": "Super League Basketball Newcastle Eagles 84, Bristol Flyers 74",
-   "detected_at": "2026-12-14 07:03:22",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Newcastle-Eagles-at-Bristol-Flyers/535584"
   }
  ],
  "feeds": {
@@ -10406,8 +10406,8 @@
    "last": "2026-12-19 20:11:51"
   },
   "SCORES": {
-   "count": 22872,
-   "last": "2026-12-19 21:20:32"
+   "count": 22874,
+   "last": "2026-12-19 21:30:52"
   },
   "SHEETS": {
    "count": 5482,
@@ -10426,6 +10426,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-19T21:29:27",
- "total": 62972
+ "generated_at": "2026-12-19T21:38:23",
+ "total": 62974
 }
