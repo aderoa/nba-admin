@@ -1,6 +1,76 @@
 {
  "events": [
   {
+   "detail": "NCAA Montana State 82, North Dakota 55",
+   "detected_at": "2026-12-20 17:08:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/North-Dakota-at-Montana-State/543147"
+  },
+  {
+   "detail": "NCAA Northern Kentucky 66, Harvard 58",
+   "detected_at": "2026-12-20 17:08:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Northern-Kentucky-at-Harvard/539815"
+  },
+  {
+   "detail": "NCAA California 101, Southern 57",
+   "detected_at": "2026-12-20 17:08:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Southern-at-California/538551"
+  },
+  {
+   "detail": "NCAA Saint Louis 79, Jackson State 63",
+   "detected_at": "2026-12-20 17:08:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Jackson-State-at-Saint-Louis/532381"
+  },
+  {
+   "detail": "NCAA Florida International 93, Lehigh 71",
+   "detected_at": "2026-12-20 17:08:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Lehigh-at-Florida-International/543770"
+  },
+  {
+   "detail": "NCAA Nebraska 99, Fairleigh Dickinson 57",
+   "detected_at": "2026-12-20 17:08:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Fairleigh-Dickinson-at-Nebraska/539362"
+  },
+  {
+   "detail": "NCAA Virginia 70, UConn 59",
+   "detected_at": "2026-12-20 17:08:01",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Virginia-at-UConn/539814"
+  },
+  {
+   "detail": "Derrick White  ~ weight_lb: 210 -> 200",
+   "detected_at": "2026-12-20 17:07:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Derrick_White"
+  },
+  {
+   "detail": "Baylor Scheierman  ~ CAREER  + 2024–2025 →Maine Celtics",
+   "detected_at": "2026-12-20 17:07:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Baylor_Scheierman"
+  },
+  {
+   "detail": "Amari Williams  ~ position: Center -> Center / power forward",
+   "detected_at": "2026-12-20 17:07:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Amari_Williams"
+  },
+  {
    "detail": "G League Long Island Nets 114, Rio Grande Valley Vipers 96",
    "detected_at": "2026-12-20 16:28:06",
    "source": "SCORES",
@@ -113,32 +183,11 @@
    "url": "https://www.nba.com/game/0022600401"
   },
   {
-   "detail": "NCAA California 101, Southern 57",
-   "detected_at": "2026-12-20 15:16:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651728"
-  },
-  {
-   "detail": "NCAA Nebraska 99, Fairleigh Dickinson 57",
-   "detected_at": "2026-12-20 15:16:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650057"
-  },
-  {
    "detail": "NCAA Tennessee 62, Marist 33",
    "detected_at": "2026-12-20 15:16:02",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6653110"
-  },
-  {
-   "detail": "NCAA Northern Kentucky 66, Harvard 58",
-   "detected_at": "2026-12-20 15:16:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654494"
   },
   {
    "detail": "NCAA Northern Colorado 92, Regis CO 44",
@@ -176,20 +225,6 @@
    "url": ""
   },
   {
-   "detail": "NCAA Virginia 70, UConn 59",
-   "detected_at": "2026-12-20 14:30:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651370"
-  },
-  {
-   "detail": "NCAA Saint Louis 79, Jackson State 63",
-   "detected_at": "2026-12-20 14:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655051"
-  },
-  {
    "detail": "NCAA Mount St Marys 122, Central Penn 37",
    "detected_at": "2026-12-20 14:02:05",
    "source": "SCORES",
@@ -202,13 +237,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Siena-at-Colgate/540294"
-  },
-  {
-   "detail": "NCAA Florida International 93, Lehigh 71",
-   "detected_at": "2026-12-20 13:45:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655234"
   },
   {
    "detail": "G League Westchester Knicks 114, Iowa Wolves 103",
@@ -10348,30 +10376,6 @@
    "detected_at": "2026-12-15 15:03:20",
    "source": "DOCS",
    "type": "ADDED"
-  },
-  {
-   "detail": "2026-27 Veteran Signings  + ADDED  Drew Peterson Chicago Bulls",
-   "detected_at": "2026-12-15 15:03:20",
-   "source": "DOCS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "2026-27 Veteran Signings  + ADDED  26-27 $1,750,018",
-   "detected_at": "2026-12-15 15:03:20",
-   "source": "DOCS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "2026-27 Veteran Signings  + ADDED  27-28 $2,756,912",
-   "detected_at": "2026-12-15 15:03:20",
-   "source": "DOCS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "2026-27 Veteran Signings  + ADDED  2 Years for $4,506,930. Rest of Season. Minimum Salary Exception. Team option to extend the contract to include the 2027-28 Season. Compensation protection for 2026-27 Season is none. Compensation for 2027-28 season is none.",
-   "detected_at": "2026-12-15 15:03:20",
-   "source": "DOCS",
-   "type": "ADDED"
   }
  ],
  "feeds": {
@@ -10400,8 +10404,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22967,
-   "last": "2026-12-20 16:28:06"
+   "count": 22968,
+   "last": "2026-12-20 17:08:50"
   },
   "SHEETS": {
    "count": 5482,
@@ -10412,14 +10416,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11472,
-   "last": "2026-12-20 11:39:03"
+   "count": 11475,
+   "last": "2026-12-20 17:07:25"
   },
   "WIKIWATCH": {
    "count": 777,
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T16:57:48",
- "total": 63106
+ "generated_at": "2026-12-20T17:08:58",
+ "total": 63110
 }
