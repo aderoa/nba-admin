@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Grambling State 68, Appalachian State 62",
+   "detected_at": "2026-12-21 13:15:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654379"
+  },
+  {
+   "detail": "NCAA Merrimack College 72, Maine 56",
+   "detected_at": "2026-12-21 13:15:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655693"
+  },
+  {
    "detail": "Naz Reid  ~ CAREER  + 2019 →Iowa Wolves",
    "detected_at": "2026-12-21 13:01:26",
    "source": "WIKI",
@@ -10368,20 +10382,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Milwaukee-at-Little-Rock/543765"
-  },
-  {
-   "detail": "NCAA Drake 79, Evansville 74",
-   "detected_at": "2026-12-15 23:04:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Drake-at-Evansville/541547"
-  },
-  {
-   "detail": "NCAA Tulsa 86, Jackson State 66",
-   "detected_at": "2026-12-15 23:04:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Jackson-State-at-Tulsa/540257"
   }
  ],
  "feeds": {
@@ -10410,8 +10410,8 @@
    "last": "2026-12-21 10:55:55"
   },
   "SCORES": {
-   "count": 23099,
-   "last": "2026-12-21 12:15:54"
+   "count": 23101,
+   "last": "2026-12-21 13:15:46"
   },
   "SHEETS": {
    "count": 5485,
@@ -10430,6 +10430,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T13:15:46",
- "total": 63344
+ "generated_at": "2026-12-21T13:23:29",
+ "total": 63346
 }
