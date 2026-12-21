@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Luka Brajkovic  ~ position: Center / Power forward -> Center / power forward",
+   "detected_at": "2026-12-21 15:22:51",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Luka_Brajkovic"
+  },
+  {
+   "detail": "NCAA Michigan 106, Detroit Mercy 74",
+   "detected_at": "2026-12-21 15:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653185"
+  },
+  {
+   "detail": "NCAA Tulsa 77, San Francisco 48",
+   "detected_at": "2026-12-21 15:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653572"
+  },
+  {
    "detail": "Super League Basketball Cheshire Phoenix 100, Leicester Riders 77",
    "detected_at": "2026-12-21 15:11:45",
    "source": "SCORES",
@@ -10362,26 +10383,6 @@
    "detected_at": "2026-12-16 11:19:11",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-16  Recalled: Johnny Furphy (Boom)",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "Ben Saraf  ~ 183472: team -> Brooklyn Nets",
-   "detected_at": "2026-12-15 23:07:00",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Long Island Nets"
-  },
-  {
-   "detail": "Ben Saraf  ~ 183472: league -> NBA",
-   "detected_at": "2026-12-15 23:07:00",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "NBA G League"
   }
  ],
  "feeds": {
@@ -10410,8 +10411,8 @@
    "last": "2026-12-21 15:11:40"
   },
   "SCORES": {
-   "count": 23110,
-   "last": "2026-12-21 15:11:45"
+   "count": 23112,
+   "last": "2026-12-21 15:15:53"
   },
   "SHEETS": {
    "count": 5485,
@@ -10422,14 +10423,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11501,
-   "last": "2026-12-21 14:33:25"
+   "count": 11502,
+   "last": "2026-12-21 15:22:51"
   },
   "WIKIWATCH": {
    "count": 780,
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T15:14:34",
- "total": 63357
+ "generated_at": "2026-12-21T15:22:58",
+ "total": 63360
 }
