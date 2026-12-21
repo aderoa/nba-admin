@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA MIA 119, SAC 107",
+   "detected_at": "2026-12-20 17:39:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600404"
+  },
+  {
+   "detail": "G League Delaware Blue Coats 115, Texas Legends 92",
+   "detected_at": "2026-12-20 17:39:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Tremont Waters  ~ weight_lb: 175 -> -",
    "detected_at": "2026-12-20 17:31:25",
    "source": "WIKI",
@@ -10373,18 +10387,6 @@
    "detected_at": "2026-12-15 15:03:31",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-14  Waived: Cameron Parker (Hustle)",
-   "detected_at": "2026-12-15 15:03:31",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "CHI  + ADDED  Peterson, Drew",
-   "detected_at": "2026-12-15 15:03:27",
-   "source": "SHEETS",
-   "type": "ADDED"
   }
  ],
  "feeds": {
@@ -10413,8 +10415,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22968,
-   "last": "2026-12-20 17:08:50"
+   "count": 22970,
+   "last": "2026-12-20 17:39:58"
   },
   "SHEETS": {
    "count": 5482,
@@ -10433,6 +10435,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T17:38:43",
- "total": 63119
+ "generated_at": "2026-12-20T17:40:25",
+ "total": 63121
 }
