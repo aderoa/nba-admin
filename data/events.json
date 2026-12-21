@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Nevada 89, Loyola IL 86",
+   "detected_at": "2026-12-20 20:00:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651221"
+  },
+  {
    "detail": "NBA BOS 118, DET 115",
    "detected_at": "2026-12-20 19:57:45",
    "source": "SCORES",
@@ -10387,13 +10394,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Aishin-Sea-Horses-at-Hiroshima-Dragonflies/524925"
-  },
-  {
-   "detail": "Japanese B.League Nagasaki Velca 89, Shiga Lakestars 68",
-   "detected_at": "2026-12-15 15:14:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Shiga-Lakestars-at-Nagasaki-Velca/524926"
   }
  ],
  "feeds": {
@@ -10422,8 +10422,8 @@
    "last": "2026-12-20 19:14:36"
   },
   "SCORES": {
-   "count": 23005,
-   "last": "2026-12-20 19:57:45"
+   "count": 23006,
+   "last": "2026-12-20 20:00:55"
   },
   "SHEETS": {
    "count": 5482,
@@ -10442,6 +10442,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T20:00:48",
- "total": 63179
+ "generated_at": "2026-12-20T20:02:49",
+ "total": 63180
 }
