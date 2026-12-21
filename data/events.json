@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA GSW 116, MIL 101",
+   "detected_at": "2026-12-20 19:41:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600408"
+  },
+  {
    "detail": "NCAA Illinois 103, Missouri 91",
    "detected_at": "2026-12-20 19:15:50",
    "source": "SCORES",
@@ -10387,13 +10394,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Kobe-Storks-at-Kyoto-Hannaryz/524920"
-  },
-  {
-   "detail": "Basketball Champions League Americas Gimnasia Indalo 74, Club Bigua de Villa Biarritz 69",
-   "detected_at": "2026-12-15 15:14:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-14/Gimnasia-Indalo-at-Club-Bigua-de-Villa-Biarritz/546733"
   }
  ],
  "feeds": {
@@ -10422,8 +10422,8 @@
    "last": "2026-12-20 19:14:36"
   },
   "SCORES": {
-   "count": 23003,
-   "last": "2026-12-20 19:15:50"
+   "count": 23004,
+   "last": "2026-12-20 19:41:03"
   },
   "SHEETS": {
    "count": 5482,
@@ -10442,6 +10442,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T19:38:53",
- "total": 63177
+ "generated_at": "2026-12-20T19:41:29",
+ "total": 63178
 }
