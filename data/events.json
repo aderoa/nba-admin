@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "Brazilian NBB Franca 82, Basquete Cearense 54",
+   "detected_at": "2026-12-21 08:47:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Basquete-Cearense-at-Franca/545476"
+  },
+  {
+   "detail": "Brazilian NBB + Vlithor Dornelles → Franca",
+   "detected_at": "2026-12-21 08:47:45",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Belarusian BPL Brest Region II 76, RGUOR Minsk 75",
+   "detected_at": "2026-12-21 08:47:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/RGUOR-Minsk-at-Brest-Region-II/544979"
+  },
+  {
+   "detail": "Belarusian BPL ~ RETURN Alexander Oliferuk → Brest Region II (from Brest Region)",
+   "detected_at": "2026-12-21 08:47:37",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Belarusian BPL ~ RETURN Dmitry Kontsevich → Brest Region II (from Brest Region)",
+   "detected_at": "2026-12-21 08:47:37",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Belarusian BPL ~ MOVED Vladyslav Bondarchyk → Brest Region II (from Brest Region)",
+   "detected_at": "2026-12-21 08:47:37",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Lithuanian LKL Neptunas 103, Taurages 71",
+   "detected_at": "2026-12-21 08:47:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Neptunas-at-Taurages/532766"
+  },
+  {
+   "detail": "Lithuanian LKL ~ RETURN Simas Sarakauskas → Neptunas (from Neptuans Akvaservis Klaipeda)",
+   "detected_at": "2026-12-21 08:47:30",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
    "detail": "CHI  CHANGED Jones, Kam  -  col9: 1075459 -> 1075459.0",
    "detected_at": "2026-12-21 08:45:22",
    "source": "SHEETS",
@@ -10326,62 +10382,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Basket-Zivinice-at-KK-Gradina-Srebrenik/540977"
-  },
-  {
-   "detail": "Bosnian BiH Liga + Benjamin Nisic → Basket Zivinice",
-   "detected_at": "2026-12-15 23:01:54",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "French NM1 Union Rennes Basket 92, Laval US 85",
-   "detected_at": "2026-12-15 23:01:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Union-Rennes-Basket-at-Laval-US/535887"
-  },
-  {
-   "detail": "French NM1 Toulouse Basket Club 80, Union Tarbes Lourdes Pyrennes Basket 63",
-   "detected_at": "2026-12-15 23:01:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Union-Tarbes-Lourdes-Pyrennes-Basket-at-Toulouse-Basket-Club/535889"
-  },
-  {
-   "detail": "French NM1 ~ MOVED Eddy Djedje → Union Tarbes Lourdes Pyrennes Basket (from BC Avenir du Rail)",
-   "detected_at": "2026-12-15 23:01:36",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Eurocup Bahcesehir Koleji 77, BAXI Manresa 65",
-   "detected_at": "2026-12-15 23:01:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Bahcesehir-Koleji-at-BAXI-Manresa/527296"
-  },
-  {
-   "detail": "French NM1 CEP Lorient 77, Aurore de Vitre 75",
-   "detected_at": "2026-12-15 23:01:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/CEP-Lorient-at-Aurore-de-Vitre/535890"
-  },
-  {
-   "detail": "French NM1 JSA Bordeaux Basket 84, Union Tours Metropole Basket 67",
-   "detected_at": "2026-12-15 23:01:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Union-Tours-Metropole-Basket-at-JSA-Bordeaux-Basket/535885"
-  },
-  {
-   "detail": "NBA SAS 117, CLE 113",
-   "detected_at": "2026-12-15 23:01:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600366"
   }
  ],
  "feeds": {
@@ -10406,12 +10406,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12746,
-   "last": "2026-12-21 07:45:02"
+   "count": 12751,
+   "last": "2026-12-21 08:47:45"
   },
   "SCORES": {
-   "count": 23080,
-   "last": "2026-12-21 07:46:13"
+   "count": 23083,
+   "last": "2026-12-21 08:47:49"
   },
   "SHEETS": {
    "count": 5485,
@@ -10430,6 +10430,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T08:45:33",
- "total": 63314
+ "generated_at": "2026-12-21T08:48:23",
+ "total": 63322
 }
