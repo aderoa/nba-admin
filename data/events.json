@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NBA OKC 120, ATL 110",
+   "detected_at": "2026-12-20 18:39:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600405"
+  },
+  {
+   "detail": "NBA SAS 109, NOP 96",
+   "detected_at": "2026-12-20 18:39:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600406"
+  },
+  {
+   "detail": "G League Cleveland Charge 123, Oklahoma City Blue 103",
+   "detected_at": "2026-12-20 18:39:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Arizona State 78, San Diego 59",
    "detected_at": "2026-12-20 18:15:42",
    "source": "SCORES",
@@ -10373,27 +10394,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "BNXT League Kangoeroes Basket Willebroek 92, Donar Groningen 75",
-   "detected_at": "2026-12-15 15:11:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Kangoeroes-Basket-Willebroek-at-Donar-Groningen/528006"
-  },
-  {
-   "detail": "Chinese CBA Shandong 84, Shenzhen 81",
-   "detected_at": "2026-12-15 15:11:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Shandong-at-Shenzhen/545358"
-  },
-  {
-   "detail": "Chinese CBA Qingdao 90, Xinjiang Guanghui 75",
-   "detected_at": "2026-12-15 15:11:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Xinjiang-Guanghui-at-Qingdao/545357"
   }
  ],
  "feeds": {
@@ -10422,8 +10422,8 @@
    "last": "2026-12-20 18:11:21"
   },
   "SCORES": {
-   "count": 22987,
-   "last": "2026-12-20 18:15:42"
+   "count": 22990,
+   "last": "2026-12-20 18:39:00"
   },
   "SHEETS": {
    "count": 5482,
@@ -10442,6 +10442,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T18:34:51",
- "total": 63156
+ "generated_at": "2026-12-20T18:44:31",
+ "total": 63159
 }
