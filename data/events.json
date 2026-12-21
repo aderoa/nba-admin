@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Qatari QBL Al Sadd 82, Al Wakrah 72",
+   "detected_at": "2026-12-21 09:06:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2882011/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALITTEHAD 103, ALSALAM 71",
+   "detected_at": "2026-12-21 09:04:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947354/boxscore"
+  },
+  {
    "detail": "Brazilian NBB Franca 82, Basquete Cearense 54",
    "detected_at": "2026-12-21 08:47:49",
    "source": "SCORES",
@@ -10368,20 +10382,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Delaware-State-at-UConn/540263"
-  },
-  {
-   "detail": "NCAA Duke 80, Campbell 69",
-   "detected_at": "2026-12-15 23:02:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Campbell-at-Duke/530559"
-  },
-  {
-   "detail": "Bosnian BiH Liga Basket Zivinice 90, KK Gradina Srebrenik 67",
-   "detected_at": "2026-12-15 23:01:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Basket-Zivinice-at-KK-Gradina-Srebrenik/540977"
   }
  ],
  "feeds": {
@@ -10410,8 +10410,8 @@
    "last": "2026-12-21 08:47:45"
   },
   "SCORES": {
-   "count": 23083,
-   "last": "2026-12-21 08:47:49"
+   "count": 23085,
+   "last": "2026-12-21 09:06:07"
   },
   "SHEETS": {
    "count": 5485,
@@ -10430,6 +10430,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T08:58:24",
- "total": 63322
+ "generated_at": "2026-12-21T09:06:28",
+ "total": 63324
 }
