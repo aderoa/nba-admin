@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Cal State Fullerton 96, Utah Tech 74",
+   "detected_at": "2026-12-20 20:18:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Utah-Tech-at-Cal-State-Fullerton/539816"
+  },
+  {
+   "detail": "NCAA Arizona State 78, San Diego 59",
+   "detected_at": "2026-12-20 20:18:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/San-Diego-at-Arizona-State/538056"
+  },
+  {
    "detail": "G League Wisconsin Herd 119, Mexico City Capitanes 112",
    "detected_at": "2026-12-20 20:12:58",
    "source": "SCORES",
@@ -202,13 +216,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "NCAA Arizona State 78, San Diego 59",
-   "detected_at": "2026-12-20 18:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653739"
   },
   {
    "detail": "NCAA Kent State 63, Omaha 56",
@@ -601,13 +608,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "NCAA Cal State Fullerton 96, Utah Tech 74",
-   "detected_at": "2026-12-20 16:15:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649137"
   },
   {
    "detail": "NCAA Youngstown State 104, Bethany WV 71",
@@ -10423,7 +10423,7 @@
   },
   "SCORES": {
    "count": 23007,
-   "last": "2026-12-20 20:12:58"
+   "last": "2026-12-20 20:18:26"
   },
   "SHEETS": {
    "count": 5482,
@@ -10442,6 +10442,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T20:14:58",
+ "generated_at": "2026-12-20T20:18:39",
  "total": 63181
 }
