@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "Tremont Waters  ~ weight_lb: 175 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Tremont_Waters"
+  },
+  {
+   "detail": "Jae Crowder  ~ weight_lb: 235 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jae_Crowder"
+  },
+  {
+   "detail": "Yves Pons  ~ height_ft: 6 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
+  },
+  {
+   "detail": "Yves Pons  ~ height_in: 5 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
+  },
+  {
+   "detail": "Yves Pons  ~ weight_lb: 215 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Yves_Pons"
+  },
+  {
+   "detail": "Edwin Jackson (basketball)  ~ height_ft: 6 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
+  },
+  {
+   "detail": "Edwin Jackson (basketball)  ~ height_in: 3 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
+  },
+  {
+   "detail": "Edwin Jackson (basketball)  ~ weight_lb: 200 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Edwin_Jackson_(basketball)"
+  },
+  {
+   "detail": "David Lighty  ~ weight_lb: 216 -> -",
+   "detected_at": "2026-12-20 17:31:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/David_Lighty"
+  },
+  {
    "detail": "NCAA Montana State 82, North Dakota 55",
    "detected_at": "2026-12-20 17:08:50",
    "source": "SCORES",
@@ -10322,60 +10385,6 @@
    "detected_at": "2026-12-15 15:03:27",
    "source": "SHEETS",
    "type": "ADDED"
-  },
-  {
-   "detail": "CHI  CHANGED Robinson, Orlando  -  col9: 211257.3867 -> 1075459.0",
-   "detected_at": "2026-12-15 15:03:27",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "CHI  CHANGED Jones, Kam  -  col9: 1075459.0 -> 1075459",
-   "detected_at": "2026-12-15 15:03:27",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "CHI  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 165981340.4 -> 167731358.4, col4: 143261042.7 -> 146017954.7, col9: 400926894.3 -> 406298025.9",
-   "detected_at": "2026-12-15 15:03:27",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "CHI  CHANGED Players Under Contract  -  col3: 164694624 -> 166444642, col4: 143261042.7 -> 146017954.7",
-   "detected_at": "2026-12-15 15:03:27",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "CHI  CHANGED Rest of Season Contracts  -  col3: 0 -> 1750018, col4: 0 -> 2756912",
-   "detected_at": "2026-12-15 15:03:27",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "CHI  CHANGED Avg, Salary (Mean) (ALL Compensation Obligations)  -  col6: 14 -> 15",
-   "detected_at": "2026-12-15 15:03:27",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "CHI  CHANGED Avg, Salary (Mean) (No 10-Day K's)  -  col6: 1 -> 0",
-   "detected_at": "2026-12-15 15:03:27",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "2026-27 Veteran Signings  - REMOVED Update 1.4 (10/20/26 - 12/1/26): L. Lovering, K. Porter Jr., M. Plumlee, O. Robinson, D. Terry, C. Thomas, G. Vincent, B. Wesley",
-   "detected_at": "2026-12-15 15:03:20",
-   "source": "DOCS",
-   "type": "REMOVED"
-  },
-  {
-   "detail": "2026-27 Veteran Signings  + ADDED  Update 1.4 (10/20/26 - 12/1/26): L. Lovering, D. Peterson, K. Porter Jr., M. Plumlee, O. Robinson, D. Terry, C. Thomas, G. Vincent, B. Wesley",
-   "detected_at": "2026-12-15 15:03:20",
-   "source": "DOCS",
-   "type": "ADDED"
   }
  ],
  "feeds": {
@@ -10416,14 +10425,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11475,
-   "last": "2026-12-20 17:07:25"
+   "count": 11484,
+   "last": "2026-12-20 17:31:25"
   },
   "WIKIWATCH": {
    "count": 777,
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T17:22:24",
- "total": 63110
+ "generated_at": "2026-12-20T17:31:30",
+ "total": 63119
 }
