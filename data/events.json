@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "Chinese CBA Zhejiang Guangsha 83, Beijing BeiKong 68",
+   "detected_at": "2026-12-21 10:56:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Zhejiang-Guangsha-at-Beijing-BeiKong/545423"
+  },
+  {
+   "detail": "Chinese CBA Fujian 98, Nanjing Tongxi Monkey King 87",
+   "detected_at": "2026-12-21 10:56:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Nanjing-Tongxi-Monkey-King-at-Fujian/545424"
+  },
+  {
+   "detail": "Chinese CBA ~ RETURN Nate Williams, Jr. → Nanjing Tongxi Monkey King (from Chiba Jets)",
+   "detected_at": "2026-12-21 10:55:55",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA Guangdong Dongguan 86, Sichuan Blue Whales 70",
+   "detected_at": "2026-12-21 10:55:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Guangdong-Dongguan-at-Sichuan-Blue-Whales/545425"
+  },
+  {
+   "detail": "Chinese CBA + Mengjun Xu → Sichuan Blue Whales",
+   "detected_at": "2026-12-21 10:55:47",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Chinese CBA + Pengyudi Chen → Sichuan Blue Whales",
+   "detected_at": "2026-12-21 10:55:47",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "G League Valley Suns 127, Grand Rapids Gold 109",
    "detected_at": "2026-12-21 10:48:29",
    "source": "SCORES",
@@ -10340,48 +10382,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Lesley-at-Holy-Cross/540254"
-  },
-  {
-   "detail": "NCAA VCU 67, Central Connecticut State 38",
-   "detected_at": "2026-12-15 23:03:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Central-Connecticut-State-at-VCU/539800"
-  },
-  {
-   "detail": "NCAA Ohio State 99, Stony Brook 76",
-   "detected_at": "2026-12-15 23:03:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Stony-Brook-at-Ohio-State/537571"
-  },
-  {
-   "detail": "NCAA Siena 78, Monmouth 77",
-   "detected_at": "2026-12-15 23:03:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Siena-at-Monmouth/542599"
-  },
-  {
-   "detail": "NCAA Clemson 66, South Carolina 57",
-   "detected_at": "2026-12-15 23:03:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Clemson-at-South-Carolina/538543"
-  },
-  {
-   "detail": "NCAA Seton Hall 76, UNC Greensboro 61",
-   "detected_at": "2026-12-15 23:03:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/UNC-Greensboro-at-Seton-Hall/540260"
-  },
-  {
-   "detail": "NCAA Pittsburgh 93, Drexel 67",
-   "detected_at": "2026-12-15 23:03:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Drexel-at-Pittsburgh/530558"
   }
  ],
  "feeds": {
@@ -10406,12 +10406,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12751,
-   "last": "2026-12-21 08:47:45"
+   "count": 12754,
+   "last": "2026-12-21 10:55:55"
   },
   "SCORES": {
-   "count": 23089,
-   "last": "2026-12-21 10:48:29"
+   "count": 23092,
+   "last": "2026-12-21 10:56:10"
   },
   "SHEETS": {
    "count": 5485,
@@ -10430,6 +10430,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T10:54:25",
- "total": 63330
+ "generated_at": "2026-12-21T10:56:54",
+ "total": 63336
 }
