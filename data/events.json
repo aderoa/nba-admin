@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA IND 132, LAC 124",
+   "detected_at": "2026-12-20 21:46:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600409"
+  },
+  {
    "detail": "NCAA Nevada 89, Loyola IL 86",
    "detected_at": "2026-12-20 21:23:13",
    "source": "SCORES",
@@ -10387,13 +10394,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Hitachi-Sun-Rockers-at-Link-Tochigi-Brex/524922"
-  },
-  {
-   "detail": "Japanese B.League Toyota Alvark 89, Levanga Hokkaido 77",
-   "detected_at": "2026-12-15 15:14:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-13/Levanga-Hokkaido-at-Toyota-Alvark/524923"
   }
  ],
  "feeds": {
@@ -10422,8 +10422,8 @@
    "last": "2026-12-20 19:14:36"
   },
   "SCORES": {
-   "count": 23008,
-   "last": "2026-12-20 21:23:13"
+   "count": 23009,
+   "last": "2026-12-20 21:46:40"
   },
   "SHEETS": {
    "count": 5482,
@@ -10442,6 +10442,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T21:46:26",
- "total": 63182
+ "generated_at": "2026-12-20T21:48:26",
+ "total": 63183
 }
