@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Miami FL 97, USC Upstate 69",
+   "detected_at": "2026-12-21 12:15:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650266"
+  },
+  {
    "detail": "G League Maine Celtics 116, Coachella Valley Lakers 113",
    "detected_at": "2026-12-21 12:02:26",
    "source": "SCORES",
@@ -10375,13 +10382,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/UC-San-Diego-at-St-Thomas/539801"
-  },
-  {
-   "detail": "NCAA Maryland 95, Morgan State 51",
-   "detected_at": "2026-12-15 23:04:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Morgan-State-at-Maryland/537455"
   }
  ],
  "feeds": {
@@ -10410,8 +10410,8 @@
    "last": "2026-12-21 10:55:55"
   },
   "SCORES": {
-   "count": 23098,
-   "last": "2026-12-21 12:02:26"
+   "count": 23099,
+   "last": "2026-12-21 12:15:54"
   },
   "SHEETS": {
    "count": 5485,
@@ -10430,6 +10430,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T12:14:32",
- "total": 63342
+ "generated_at": "2026-12-21T12:16:29",
+ "total": 63343
 }
