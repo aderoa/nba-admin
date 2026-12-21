@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Incarnate Word 68, New Orleans 62",
+   "detected_at": "2026-12-21 11:15:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652952"
+  },
+  {
    "detail": "Saudi Basketball League ALKHALEEJ 67, ALKHEWAILDIA 63",
    "detected_at": "2026-12-21 11:04:52",
    "source": "SCORES",
@@ -10375,13 +10382,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Bluefield-at-Radford/541531"
-  },
-  {
-   "detail": "NCAA Charlotte 84, Iona 71",
-   "detected_at": "2026-12-15 23:04:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Iona-at-Charlotte/540255"
   }
  ],
  "feeds": {
@@ -10410,8 +10410,8 @@
    "last": "2026-12-21 10:55:55"
   },
   "SCORES": {
-   "count": 23093,
-   "last": "2026-12-21 11:04:52"
+   "count": 23094,
+   "last": "2026-12-21 11:15:30"
   },
   "SHEETS": {
    "count": 5485,
@@ -10430,6 +10430,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T11:14:42",
- "total": 63337
+ "generated_at": "2026-12-21T11:15:44",
+ "total": 63338
 }
