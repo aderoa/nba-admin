@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Illinois 103, Missouri 91",
+   "detected_at": "2026-12-20 19:15:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650711"
+  },
+  {
    "detail": "NCAA Northern Colorado 92, Regis CO 44",
    "detected_at": "2026-12-20 19:15:38",
    "source": "SCORES",
@@ -10387,13 +10394,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-14/Gimnasia-Indalo-at-Club-Bigua-de-Villa-Biarritz/546733"
-  },
-  {
-   "detail": "Basketball Champions League Americas + Joaquin Gonzalez Jimenez → Club Bigua de Villa Biarritz",
-   "detected_at": "2026-12-15 15:14:03",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10422,8 +10422,8 @@
    "last": "2026-12-20 19:14:36"
   },
   "SCORES": {
-   "count": 23002,
-   "last": "2026-12-20 19:15:38"
+   "count": 23003,
+   "last": "2026-12-20 19:15:50"
   },
   "SHEETS": {
    "count": 5482,
@@ -10442,6 +10442,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T19:15:49",
- "total": 63176
+ "generated_at": "2026-12-20T19:18:31",
+ "total": 63177
 }
