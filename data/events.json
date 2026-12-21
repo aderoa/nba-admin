@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Sioux Falls Skyforce 109, Greensboro Swarm 106",
+   "detected_at": "2026-12-21 15:36:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Luka Brajkovic  ~ position: Center / Power forward -> Center / power forward",
    "detected_at": "2026-12-21 15:22:51",
    "source": "WIKI",
@@ -10377,12 +10384,6 @@
    "detected_at": "2026-12-16 11:19:11",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-15  Recalled: Dailyn Swain (Bulls)",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
   }
  ],
  "feeds": {
@@ -10411,8 +10412,8 @@
    "last": "2026-12-21 15:11:40"
   },
   "SCORES": {
-   "count": 23112,
-   "last": "2026-12-21 15:15:53"
+   "count": 23113,
+   "last": "2026-12-21 15:36:37"
   },
   "SHEETS": {
    "count": 5485,
@@ -10431,6 +10432,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T15:35:30",
- "total": 63360
+ "generated_at": "2026-12-21T15:37:27",
+ "total": 63361
 }
