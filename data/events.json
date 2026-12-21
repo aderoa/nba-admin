@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Super League Basketball Cheshire Phoenix 100, Leicester Riders 77",
+   "detected_at": "2026-12-21 15:11:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Cheshire-Phoenix-at-Leicester-Riders/535594"
+  },
+  {
+   "detail": "Super League Basketball ~ MOVED Isaiah Kelly → Cheshire Phoenix (from Chabeb El Batroun)",
+   "detected_at": "2026-12-21 15:11:40",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Super League Basketball Liverpool Basketball 94, Bristol Flyers 62",
+   "detected_at": "2026-12-21 15:11:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Bristol-Flyers-at-Liverpool-Basketball/535595"
+  },
+  {
    "detail": "Fabricio Vay  ~ CAREER  + 2004–2005 →Castelló",
    "detected_at": "2026-12-21 14:33:25",
    "source": "WIKI",
@@ -10361,27 +10382,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "NBA G League"
-  },
-  {
-   "detail": "NCAA Sam Houston State 71, Omaha 67",
-   "detected_at": "2026-12-15 23:06:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Sam-Houston-State-at-Omaha/544496"
-  },
-  {
-   "detail": "NCAA Alabama AM 82, LeMoyne Owen College 34",
-   "detected_at": "2026-12-15 23:06:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/LeMoyne-Owen-College-at-Alabama-AM-/543127"
-  },
-  {
-   "detail": "NCAA Lindenwood 104, Westminster MO 48",
-   "detected_at": "2026-12-15 23:05:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Westminster-MO-at-Lindenwood/544495"
   }
  ],
  "feeds": {
@@ -10406,12 +10406,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12754,
-   "last": "2026-12-21 10:55:55"
+   "count": 12755,
+   "last": "2026-12-21 15:11:40"
   },
   "SCORES": {
-   "count": 23108,
-   "last": "2026-12-21 14:15:52"
+   "count": 23110,
+   "last": "2026-12-21 15:11:45"
   },
   "SHEETS": {
    "count": 5485,
@@ -10430,6 +10430,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T15:09:27",
- "total": 63354
+ "generated_at": "2026-12-21T15:12:45",
+ "total": 63357
 }
