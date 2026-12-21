@@ -1,6 +1,90 @@
 {
  "events": [
   {
+   "detail": "NCAA Youngstown State 104, Bethany WV 71",
+   "detected_at": "2026-12-20 16:05:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Bethany-WV-at-Youngstown-State/540295"
+  },
+  {
+   "detail": "NCAA Dartmouth 89, Sacred Heart 63",
+   "detected_at": "2026-12-20 16:05:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Sacred-Heart-at-Dartmouth/539813"
+  },
+  {
+   "detail": "NCAA Fordham 75, Central Connecticut State 57",
+   "detected_at": "2026-12-20 16:05:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Central-Connecticut-State-at-Fordham/532382"
+  },
+  {
+   "detail": "NCAA Middle Tennessee State 97, UT Southern 49",
+   "detected_at": "2026-12-20 16:04:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/UT-Southern-at-Middle-Tennessee-State/543148"
+  },
+  {
+   "detail": "NCAA Niagara 79, Duquesne 76",
+   "detected_at": "2026-12-20 16:04:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Niagara-at-Duquesne/542611"
+  },
+  {
+   "detail": "NCAA North Dakota State 89, Idaho State 68",
+   "detected_at": "2026-12-20 16:04:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Idaho-State-at-North-Dakota-State/541185"
+  },
+  {
+   "detail": "NCAA Vermont 74, Robert Morris 43",
+   "detected_at": "2026-12-20 16:04:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Vermont-at-Robert-Morris/540298"
+  },
+  {
+   "detail": "NCAA Minnesota 113, Alcorn State 59",
+   "detected_at": "2026-12-20 16:04:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Alcorn-State-at-Minnesota/537460"
+  },
+  {
+   "detail": "NCAA Georgia 71, Gardner Webb 50",
+   "detected_at": "2026-12-20 16:04:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Gardner-Webb-at-Georgia/529019"
+  },
+  {
+   "detail": "NCAA Manhattan 64, New Hampshire 55",
+   "detected_at": "2026-12-20 16:04:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Manhattan-at-New-Hampshire/542179"
+  },
+  {
+   "detail": "NCAA Houston 81, Florida State 70",
+   "detected_at": "2026-12-20 16:03:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Houston-at-Florida-State/530574"
+  },
+  {
+   "detail": "NCAA Oregon 86, Portland State 76",
+   "detected_at": "2026-12-20 16:00:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654438"
+  },
+  {
    "detail": "NBA PHX 105, MEM 96",
    "detected_at": "2026-12-20 15:36:55",
    "source": "SCORES",
@@ -126,41 +210,6 @@
    "type": "Signing"
   },
   {
-   "detail": "NCAA Georgia 71, Gardner Webb 50",
-   "detected_at": "2026-12-20 13:15:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649528"
-  },
-  {
-   "detail": "NCAA Dartmouth 89, Sacred Heart 63",
-   "detected_at": "2026-12-20 13:15:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650292"
-  },
-  {
-   "detail": "NCAA Niagara 79, Duquesne 76",
-   "detected_at": "2026-12-20 13:15:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656180"
-  },
-  {
-   "detail": "NCAA Fordham 75, Central Connecticut State 57",
-   "detected_at": "2026-12-20 13:15:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6660576"
-  },
-  {
-   "detail": "NCAA Vermont 74, Robert Morris 43",
-   "detected_at": "2026-12-20 13:00:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653519"
-  },
-  {
    "detail": "NCAA Bryant 99, Delaware 94",
    "detected_at": "2026-12-20 12:45:36",
    "source": "SCORES",
@@ -173,13 +222,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/KK-Mega-Bemax-at-KK-Partizan/537502"
-  },
-  {
-   "detail": "NCAA Houston 81, Florida State 70",
-   "detected_at": "2026-12-20 12:30:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652261"
   },
   {
    "detail": "NCAA Oklahoma State 96, Northwestern 71",
@@ -201,13 +243,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Real-Madrid-at-Casademont-Zaragoza/533528"
-  },
-  {
-   "detail": "NCAA Manhattan 64, New Hampshire 55",
-   "detected_at": "2026-12-20 12:00:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649418"
   },
   {
    "detail": "Stefan Joksimović  ~ position: Shooting guard -> Guard / small forward",
@@ -10336,41 +10371,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://drive.google.com/file/d/1NhF1TRco7VbHqqD91c68-WU-o52DA2VX/view"
-  },
-  {
-   "detail": "Tunisian Pro A US Monastir 67, ES Goulette 65",
-   "detected_at": "2026-12-15 13:19:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://drive.google.com/file/d/1JSS3ON3DsM5ZwZixHLFB3dxlIuM0OrUA/view"
-  },
-  {
-   "detail": "Tunisian Pro A JS Kairouan 75, US Ansar 31",
-   "detected_at": "2026-12-15 13:19:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://drive.google.com/file/d/1FzWkYoh6Pxe0o5fg99s5Fvo9V5z89MpC/view"
-  },
-  {
-   "detail": "EASL Goyang Sono Skygunners 82, TSG Ghosthawks 73",
-   "detected_at": "2026-12-15 12:54:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.easl.basketball/schedules/cc6f53b5-b040-11f1-b70f-b96d450b2cd5"
-  },
-  {
-   "detail": "European North Basketball League CSO VOLUNTARI 86, TRIA EKA AEL B.C. 79",
-   "detected_at": "2026-12-15 12:54:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ENBL/en/match/2910572/summary"
-  },
-  {
-   "detail": "G League San Diego Clippers 136, Rip City Remix 109",
-   "detected_at": "2026-12-15 12:54:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10399,8 +10399,8 @@
    "last": "2026-12-20 08:40:24"
   },
   "SCORES": {
-   "count": 22960,
-   "last": "2026-12-20 15:36:55"
+   "count": 22965,
+   "last": "2026-12-20 16:05:20"
   },
   "SHEETS": {
    "count": 5482,
@@ -10419,6 +10419,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T16:00:43",
- "total": 63099
+ "generated_at": "2026-12-20T16:05:30",
+ "total": 63104
 }
