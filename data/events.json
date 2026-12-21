@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Arizona State 78, San Diego 59",
+   "detected_at": "2026-12-20 18:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653739"
+  },
+  {
+   "detail": "NCAA Kent State 63, Omaha 56",
+   "detected_at": "2026-12-20 18:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6664142"
+  },
+  {
    "detail": "Hungarian NBIA Atomeromu SE 97, Oroszlanyi Sporteglet E Lions 70",
    "detected_at": "2026-12-20 18:11:25",
    "source": "SCORES",
@@ -10380,20 +10394,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Xinjiang-Guanghui-at-Qingdao/545357"
-  },
-  {
-   "detail": "Shaquielle McKissic  ~ team: Türk Telekom -> Olympiacos",
-   "detected_at": "2026-12-15 15:11:20",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Shaquielle_McKissic"
-  },
-  {
-   "detail": "Shaquielle McKissic  ~ league: BSL EuroCup -> GBL EuroLeague",
-   "detected_at": "2026-12-15 15:11:20",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Shaquielle_McKissic"
   }
  ],
  "feeds": {
@@ -10422,8 +10422,8 @@
    "last": "2026-12-20 18:11:21"
   },
   "SCORES": {
-   "count": 22985,
-   "last": "2026-12-20 18:11:25"
+   "count": 22987,
+   "last": "2026-12-20 18:15:42"
   },
   "SHEETS": {
    "count": 5482,
@@ -10442,6 +10442,6 @@
    "last": "2026-12-18 21:25:28"
   }
  },
- "generated_at": "2026-12-20T18:11:57",
- "total": 63154
+ "generated_at": "2026-12-20T18:20:30",
+ "total": 63156
 }
