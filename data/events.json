@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALKHALEEJ 67, ALKHEWAILDIA 63",
+   "detected_at": "2026-12-21 11:04:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947398/boxscore"
+  },
+  {
    "detail": "Chinese CBA Zhejiang Guangsha 83, Beijing BeiKong 68",
    "detected_at": "2026-12-21 10:56:10",
    "source": "SCORES",
@@ -10375,13 +10382,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Iona-at-Charlotte/540255"
-  },
-  {
-   "detail": "NCAA Holy Cross 90, Lesley 42",
-   "detected_at": "2026-12-15 23:03:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-15/Lesley-at-Holy-Cross/540254"
   }
  ],
  "feeds": {
@@ -10410,8 +10410,8 @@
    "last": "2026-12-21 10:55:55"
   },
   "SCORES": {
-   "count": 23092,
-   "last": "2026-12-21 10:56:10"
+   "count": 23093,
+   "last": "2026-12-21 11:04:52"
   },
   "SHEETS": {
    "count": 5485,
@@ -10430,6 +10430,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T10:56:54",
- "total": 63336
+ "generated_at": "2026-12-21T11:06:31",
+ "total": 63337
 }
