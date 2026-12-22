@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Euroleague Hapoel Tel Aviv 101, KK Partizan 90",
+   "detected_at": "2026-12-22 12:58:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/KK-Partizan-at-Hapoel-Tel-Aviv/526970"
+  },
+  {
+   "detail": "Euroleague Barca 93, ASVEL Basket 85",
+   "detected_at": "2026-12-22 12:58:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Barca-at-ASVEL-Basket/526971"
+  },
+  {
+   "detail": "Euroleague Olympiacos 94, Bayern Munich 71",
+   "detected_at": "2026-12-22 12:58:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Olympiacos-at-Bayern-Munich/526973"
+  },
+  {
    "detail": "FIBA Europe Cup Gence BC 83, SCM CSU Craiova 80",
    "detected_at": "2026-12-22 12:35:43",
    "source": "SCORES",
@@ -10356,27 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600370"
-  },
-  {
-   "detail": "NBA IND 129, GSW 106",
-   "detected_at": "2026-12-16 19:16:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600371"
-  },
-  {
-   "detail": "NBA CLE 130, ORL 112",
-   "detected_at": "2026-12-16 19:16:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600372"
-  },
-  {
-   "detail": "NBA SAS 106, TOR 93",
-   "detected_at": "2026-12-16 19:16:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600374"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23234,
-   "last": "2026-12-22 12:35:43"
+   "count": 23237,
+   "last": "2026-12-22 12:58:07"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T12:49:28",
- "total": 63526
+ "generated_at": "2026-12-22T12:58:33",
+ "total": 63529
 }
