@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Brazilian NBB Bauru 80, Uniceub BRB Brasilia 76",
+   "detected_at": "2026-12-22 07:13:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Bauru-at-Uniceub-BRB-Brasilia/545482"
+  },
+  {
+   "detail": "Brazilian NBB ~ RETURN Anthony Harris → Bauru (from Osasco Basquete)",
+   "detected_at": "2026-12-22 07:13:44",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Argentinian Liga A Gimnasia Indalo 81, Quimsa 72",
+   "detected_at": "2026-12-22 07:13:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Gimnasia-Indalo-at-Quimsa/545820"
+  },
+  {
+   "detail": "Argentinian Liga A Ferrocarril Oeste Buenos Aires 82, Boca Juniors 71",
+   "detected_at": "2026-12-22 07:13:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Ferrocarril-Oeste-Buenos-Aires-at-Boca-Juniors/545821"
+  },
+  {
+   "detail": "Bandja Sy  ~ number: - -> 35",
+   "detected_at": "2026-12-22 07:13:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Bandja_Sy"
+  },
+  {
    "detail": "2026-12-20  NBA Call-Up: Blake Wesley (Clippers)",
    "detected_at": "2026-12-22 06:09:26",
    "source": "GLEAGUE",
@@ -10349,41 +10384,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Umana-Venezia-at-Turk-Telekom/527303"
-  },
-  {
-   "detail": "Ignas Brazdeikis  ~ team: Unicaja -> Unicaja Málaga",
-   "detected_at": "2026-12-16 16:52:03",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Ignas_Brazdeikis"
-  },
-  {
-   "detail": "Ignas Brazdeikis  ~ height_ft: 6 -> -",
-   "detected_at": "2026-12-16 16:52:03",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Ignas_Brazdeikis"
-  },
-  {
-   "detail": "Ignas Brazdeikis  ~ height_in: 7 -> -",
-   "detected_at": "2026-12-16 16:52:03",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Ignas_Brazdeikis"
-  },
-  {
-   "detail": "Ignas Brazdeikis  ~ weight_lb: 221 -> -",
-   "detected_at": "2026-12-16 16:52:03",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Ignas_Brazdeikis"
-  },
-  {
-   "detail": "Ignas Brazdeikis  ~ CAREER  + 2026–present Unicaja Málaga",
-   "detected_at": "2026-12-16 16:52:03",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Ignas_Brazdeikis"
   }
  ],
  "feeds": {
@@ -10408,12 +10408,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12768,
-   "last": "2026-12-22 06:06:00"
+   "count": 12769,
+   "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23214,
-   "last": "2026-12-22 06:06:33"
+   "count": 23217,
+   "last": "2026-12-22 07:13:48"
   },
   "SHEETS": {
    "count": 5485,
@@ -10424,14 +10424,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11516,
-   "last": "2026-12-22 06:05:25"
+   "count": 11517,
+   "last": "2026-12-22 07:13:25"
   },
   "WIKIWATCH": {
    "count": 780,
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T07:04:32",
- "total": 63496
+ "generated_at": "2026-12-22T07:14:24",
+ "total": 63501
 }
