@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "NCAA Santa Clara 83, Boise State 75",
+   "detected_at": "2026-12-21 17:26:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Santa-Clara-at-Boise-State/538058"
+  },
+  {
+   "detail": "NCAA Western Illinois 112, East West University 71",
+   "detected_at": "2026-12-21 17:26:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/East-West-University-at-Western-Illinois/544504"
+  },
+  {
+   "detail": "NCAA Massachusetts 105, UMass Boston 51",
+   "detected_at": "2026-12-21 17:25:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/UMass-Boston-at-Massachusetts/532025"
+  },
+  {
+   "detail": "NCAA Vanderbilt 93, Milwaukee 62",
+   "detected_at": "2026-12-21 17:24:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Milwaukee-at-Vanderbilt/541187"
+  },
+  {
+   "detail": "Bulgarian NBL Spartak Pleven 86, BC Levski Lukoil 67",
+   "detected_at": "2026-12-21 17:23:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Spartak-Pleven-at-BC-Levski-Lukoil/539923"
+  },
+  {
+   "detail": "Bulgarian NBL + Georgi Georgiev → BC Levski Lukoil",
+   "detected_at": "2026-12-21 17:21:29",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "NCAA Virginia Tech 77, Virginia Military 54",
    "detected_at": "2026-12-21 17:15:49",
    "source": "SCORES",
@@ -69,13 +111,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/College-of-the-Ozarks-at-Baylor/530578"
-  },
-  {
-   "detail": "NCAA Vanderbilt 93, Milwaukee 62",
-   "detected_at": "2026-12-21 16:19:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651792"
   },
   {
    "detail": "NCAA Grambling State 68, Appalachian State 62",
@@ -10356,41 +10391,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Stefan_Peno"
-  },
-  {
-   "detail": "Stefan Peno  ~ CAREER  + 2026–present SSV Lokomotive Bernau",
-   "detected_at": "2026-12-16 11:26:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Stefan_Peno"
-  },
-  {
-   "detail": "Gabriele Procida  ~ height_ft: 6 -> -",
-   "detected_at": "2026-12-16 11:26:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Gabriele_Procida"
-  },
-  {
-   "detail": "Gabriele Procida  ~ height_in: 7 -> -",
-   "detected_at": "2026-12-16 11:26:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Gabriele_Procida"
-  },
-  {
-   "detail": "Baba Miller  ~ team: San Diego Clippers -> Los Angeles Clippers",
-   "detected_at": "2026-12-16 11:26:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Baba_Miller"
-  },
-  {
-   "detail": "Baba Miller  ~ league: NBA G League -> NBA",
-   "detected_at": "2026-12-16 11:26:46",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Baba_Miller"
   }
  ],
  "feeds": {
@@ -10415,12 +10415,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12755,
-   "last": "2026-12-21 15:11:40"
+   "count": 12756,
+   "last": "2026-12-21 17:21:29"
   },
   "SCORES": {
-   "count": 23121,
-   "last": "2026-12-21 17:15:49"
+   "count": 23125,
+   "last": "2026-12-21 17:26:31"
   },
   "SHEETS": {
    "count": 5485,
@@ -10439,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T17:19:44",
- "total": 63369
+ "generated_at": "2026-12-21T17:26:54",
+ "total": 63374
 }
