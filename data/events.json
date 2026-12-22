@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Davidson 98, Tennessee Martin 79",
+   "detected_at": "2026-12-22 13:16:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653961"
+  },
+  {
    "detail": "Euroleague Hapoel Tel Aviv 101, KK Partizan 90",
    "detected_at": "2026-12-22 12:58:07",
    "source": "SCORES",
@@ -10370,13 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600369"
-  },
-  {
-   "detail": "NBA PHX 120, DET 108",
-   "detected_at": "2026-12-16 19:16:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600370"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23237,
-   "last": "2026-12-22 12:58:07"
+   "count": 23238,
+   "last": "2026-12-22 13:16:00"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T13:11:31",
- "total": 63529
+ "generated_at": "2026-12-22T13:20:32",
+ "total": 63530
 }
