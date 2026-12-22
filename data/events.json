@@ -1,6 +1,97 @@
 {
  "events": [
   {
+   "detail": "NCAA Florida International 123, Trinity College of Jacksonville 48",
+   "detected_at": "2026-12-21 16:20:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Trinity-College-of-Jacksonville-at-Florida-International/546354"
+  },
+  {
+   "detail": "NCAA Merrimack College 72, Maine 56",
+   "detected_at": "2026-12-21 16:20:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Merrimack-College-at-Maine/542182"
+  },
+  {
+   "detail": "NCAA Bellarmine 100, IU Columbus 49",
+   "detected_at": "2026-12-21 16:20:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/IU-Columbus-at-Bellarmine/540299"
+  },
+  {
+   "detail": "NCAA Morehead State 119, Kentucky Christian 56",
+   "detected_at": "2026-12-21 16:20:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Kentucky-Christian-at-Morehead-State/540302"
+  },
+  {
+   "detail": "NCAA Incarnate Word 68, New Orleans 62",
+   "detected_at": "2026-12-21 16:19:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/New-Orleans-at-Incarnate-Word/542613"
+  },
+  {
+   "detail": "NCAA UAB 65, UNC Asheville 55",
+   "detected_at": "2026-12-21 16:19:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/UNC-Asheville-at-UAB/539154"
+  },
+  {
+   "detail": "NCAA Air Force 111, Eastern Kentucky 95",
+   "detected_at": "2026-12-21 16:19:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Eastern-Kentucky-at-Air-Force/532554"
+  },
+  {
+   "detail": "NCAA Baylor 83, College of the Ozarks 49",
+   "detected_at": "2026-12-21 16:19:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/College-of-the-Ozarks-at-Baylor/530578"
+  },
+  {
+   "detail": "NCAA Vanderbilt 93, Milwaukee 62",
+   "detected_at": "2026-12-21 16:19:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651792"
+  },
+  {
+   "detail": "NCAA Grambling State 68, Appalachian State 62",
+   "detected_at": "2026-12-21 16:19:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Appalachian-State-at-Grambling-State/544368"
+  },
+  {
+   "detail": "NCAA Notre Dame 81, Le Moyne 66",
+   "detected_at": "2026-12-21 16:18:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Le-Moyne-at-Notre-Dame/539363"
+  },
+  {
+   "detail": "NCAA Troy 81, William Carey 67",
+   "detected_at": "2026-12-21 16:17:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/William-Carey-at-Troy/544657"
+  },
+  {
+   "detail": "NCAA Texas AM 95, North Florida 73",
+   "detected_at": "2026-12-21 16:15:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/North-Florida-at-Texas-AM/540305"
+  },
+  {
    "detail": "G League Sioux Falls Skyforce 109, Greensboro Swarm 106",
    "detected_at": "2026-12-21 15:36:37",
    "source": "SCORES",
@@ -57,34 +148,6 @@
    "url": "https://en.wikipedia.org/wiki/Fabricio_Vay"
   },
   {
-   "detail": "NCAA Texas AM 95, North Florida 73",
-   "detected_at": "2026-12-21 14:15:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649612"
-  },
-  {
-   "detail": "NCAA Notre Dame 81, Le Moyne 66",
-   "detected_at": "2026-12-21 14:15:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652995"
-  },
-  {
-   "detail": "NCAA Florida International 123, Trinity College of Jacksonville 48",
-   "detected_at": "2026-12-21 14:15:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654508"
-  },
-  {
-   "detail": "NCAA Air Force 111, Eastern Kentucky 95",
-   "detected_at": "2026-12-21 14:15:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650579"
-  },
-  {
    "detail": "NCAA UMKC 64, SIU Edwardsville 60",
    "detected_at": "2026-12-21 14:15:52",
    "source": "SCORES",
@@ -104,20 +167,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "NCAA Grambling State 68, Appalachian State 62",
-   "detected_at": "2026-12-21 13:15:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654379"
-  },
-  {
-   "detail": "NCAA Merrimack College 72, Maine 56",
-   "detected_at": "2026-12-21 13:15:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655693"
   },
   {
    "detail": "Naz Reid  ~ CAREER  + 2019 →Iowa Wolves",
@@ -160,13 +209,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Studentski-Centar-Podgorica-at-Ilirija/537504"
-  },
-  {
-   "detail": "NCAA Incarnate Word 68, New Orleans 62",
-   "detected_at": "2026-12-21 11:15:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652952"
   },
   {
    "detail": "Saudi Basketball League ALKHALEEJ 67, ALKHEWAILDIA 63",
@@ -10348,42 +10390,6 @@
    "detected_at": "2026-12-16 11:19:11",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-15  Waivers Cleared: Conor Enright",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-15  Waivers Cleared: Jamar Brown",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-15  Assigned: Drew Peterson (Bulls)",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-15  Assigned: Dailyn Swain (Bulls)",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-15  Recalled: Mouhamed Gueye (Skyhawks)",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-15  Recalled: Yanic Konan Niederhauser (Clippers)",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
   }
  ],
  "feeds": {
@@ -10412,8 +10418,8 @@
    "last": "2026-12-21 15:11:40"
   },
   "SCORES": {
-   "count": 23113,
-   "last": "2026-12-21 15:36:37"
+   "count": 23119,
+   "last": "2026-12-21 16:20:44"
   },
   "SHEETS": {
    "count": 5485,
@@ -10432,6 +10438,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T16:09:29",
- "total": 63361
+ "generated_at": "2026-12-21T16:21:03",
+ "total": 63367
 }
