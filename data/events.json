@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA Kent State 65, UTEP 61",
+   "detected_at": "2026-12-21 21:55:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Kent-State-at-UTEP/544692"
+  },
+  {
+   "detail": "NCAA Illinois State 75, Belmont 67",
+   "detected_at": "2026-12-21 21:55:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Belmont-at-Illinois-State/541553"
+  },
+  {
+   "detail": "Japanese B.League Hiroshima Dragonflies 92, Shinshu Brave Warriors 74",
+   "detected_at": "2026-12-21 21:54:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Shinshu-Brave-Warriors-at-Hiroshima-Dragonflies/524958"
+  },
+  {
+   "detail": "Japanese B.League Nagasaki Velca 101, Toyama Grouses 59",
+   "detected_at": "2026-12-21 21:54:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Nagasaki-Velca-at-Toyama-Grouses/524957"
+  },
+  {
+   "detail": "Japanese B.League Saga Ballooners 75, Kyoto Hannaryz 73",
+   "detected_at": "2026-12-21 21:54:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Kyoto-Hannaryz-at-Saga-Ballooners/524959"
+  },
+  {
    "detail": "Uruguayan LUB PEÑAROL 89, HEBRAICA Y MACABI 82",
    "detected_at": "2026-12-21 21:35:21",
    "source": "SCORES",
@@ -195,13 +230,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Jordan_Miller_(basketball)"
-  },
-  {
-   "detail": "NCAA Illinois State 75, Belmont 67",
-   "detected_at": "2026-12-21 20:15:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652277"
   },
   {
    "detail": "NBA MIA 128, CHI 122",
@@ -10363,34 +10391,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/ASVEL-Basket-at-Virtus-Bologna/526938"
-  },
-  {
-   "detail": "Portuguese LPB UD Oliveirense Cacarola 111, Queluz Sintra 82",
-   "detected_at": "2026-12-16 11:32:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Queluz-Sintra-at-UD-Oliveirense-Cacarola/534858"
-  },
-  {
-   "detail": "Basketball Champions League Europe Unicaja 74, Grissin Bon Reggio Emilia 73",
-   "detected_at": "2026-12-16 11:32:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Unicaja-at-Grissin-Bon-Reggio-Emilia/534193"
-  },
-  {
-   "detail": "Basketball Champions League Europe AEK Athens 79, Salon Vilpas 70",
-   "detected_at": "2026-12-16 11:32:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/AEK-Athens-at-Salon-Vilpas/534190"
-  },
-  {
-   "detail": "Basketball Champions League Europe + KeyShawn Feazell → AEK Athens",
-   "detected_at": "2026-12-16 11:32:09",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10419,8 +10419,8 @@
    "last": "2026-12-21 20:46:49"
   },
   "SCORES": {
-   "count": 23184,
-   "last": "2026-12-21 21:35:21"
+   "count": 23188,
+   "last": "2026-12-21 21:55:40"
   },
   "SHEETS": {
    "count": 5485,
@@ -10439,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T21:45:26",
- "total": 63447
+ "generated_at": "2026-12-21T21:55:55",
+ "total": 63451
 }
