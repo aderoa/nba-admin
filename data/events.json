@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Western Kentucky 93, Tulane 88",
+   "detected_at": "2026-12-22 12:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654158"
+  },
+  {
+   "detail": "NCAA Kentucky 91, Sacred Heart 66",
+   "detected_at": "2026-12-22 12:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650659"
+  },
+  {
+   "detail": "NCAA UCF 83, Towson 48",
+   "detected_at": "2026-12-22 12:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651913"
+  },
+  {
    "detail": "Eurocup Aris Midea Thessaloniki 95, Rostock Seawolves 93",
    "detected_at": "2026-12-22 12:12:57",
    "source": "SCORES",
@@ -10356,27 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Fisher-at-UMass-Lowell/542176"
-  },
-  {
-   "detail": "NCAA Alabama State 58, West Florida 57",
-   "detected_at": "2026-12-16 19:05:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Alabama-State-at-West-Florida/541170"
-  },
-  {
-   "detail": "NCAA Arkansas Pine Bluff 128, Ecclesia College 70",
-   "detected_at": "2026-12-16 19:05:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Ecclesia-College-at-Arkansas-Pine-Bluff-/544366"
-  },
-  {
-   "detail": "NCAA Jacksonville State 93, Reinhardt 50",
-   "detected_at": "2026-12-16 19:04:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Reinhardt-at-Jacksonville-State/543767"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23230,
-   "last": "2026-12-22 12:12:57"
+   "count": 23233,
+   "last": "2026-12-22 12:15:57"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T12:15:27",
- "total": 63521
+ "generated_at": "2026-12-22T12:19:00",
+ "total": 63524
 }
