@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "LAL  CHANGED Doncic, Luka  -  col3: 51033600.0 -> 49488300.0, col4: 55116288.0 -> 53447364, col5: 59198976.0 -> 57406428, col9: 165348864 -> 160342092",
+   "detected_at": "2026-12-22 07:17:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAL  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 202442622 -> 200897322, col4: 194299733.5 -> 192630809.5, col5: 170567566 -> 168775018, col9: 687562299.7 -> 682555527.7",
+   "detected_at": "2026-12-22 07:17:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAL  CHANGED Players Under Contract  -  col3: 198241542 -> 196696242, col4: 194299733.5 -> 192630809.5, col5: 170567566 -> 168775018",
+   "detected_at": "2026-12-22 07:17:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "LAL  CHANGED Full Season Contracts  -  col3: 198241542 -> 196696242, col4: 194299733.5 -> 192630809.5, col5: 170567566 -> 168775018",
+   "detected_at": "2026-12-22 07:17:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED Luxury Tax  -  col15: 2014622 -> 469322",
+   "detected_at": "2026-12-22 07:17:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED 1st Incremental Tax Bracket  -  col15: 6043866 -> 1407966",
+   "detected_at": "2026-12-22 07:17:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
+   "detail": "Luxury Tax Calculator  CHANGED Tax Liability  -  col15: 6043866 -> 1407966",
+   "detected_at": "2026-12-22 07:17:19",
+   "source": "SHEETS",
+   "type": "CHANGED"
+  },
+  {
    "detail": "Brazilian NBB Bauru 80, Uniceub BRB Brasilia 76",
    "detected_at": "2026-12-22 07:13:48",
    "source": "SCORES",
@@ -10335,55 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/7Bet-Lietkabelis-Panevezys-at-PAOK-BC/527294"
-  },
-  {
-   "detail": "Eurocup Buducnost Voli Podgorica 103, Tofas SC 90",
-   "detected_at": "2026-12-16 18:02:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Tofas-SC-at-Buducnost-Voli-Podgorica/527299"
-  },
-  {
-   "detail": "Finnish Korisliiga Joensuun Kataja 78, Lahti Basketball 75",
-   "detected_at": "2026-12-16 18:02:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Lahti-Basketball-at-Joensuun-Kataja/537419"
-  },
-  {
-   "detail": "Swiss LNA BBC Nyon 75, Starwings Basket Regio Basel 73",
-   "detected_at": "2026-12-16 18:02:01",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/BBC-Nyon-at-Starwings-Basket-Regio-Basel/534387"
-  },
-  {
-   "detail": "PBA - Governors Cup NLEX Road Warriors 97, Talk N Text Tropang Texters 86",
-   "detected_at": "2026-12-16 18:01:53",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/NLEX-Road-Warriors-at-Talk-N-Text-Tropang-Texters/546787"
-  },
-  {
-   "detail": "Eurocup KK Cedevita Olimpija Ljubljana 76, Rigas Zelli 48",
-   "detected_at": "2026-12-16 17:00:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Rigas-Zelli-at-KK-Cedevita-Olimpija-Ljubljana/527307"
-  },
-  {
-   "detail": "Eurocup + Uros Stjepanovic → KK Cedevita Olimpija Ljubljana",
-   "detected_at": "2026-12-16 17:00:31",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Eurocup Umana Venezia 100, Turk Telekom 97",
-   "detected_at": "2026-12-16 17:00:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Umana-Venezia-at-Turk-Telekom/527303"
   }
  ],
  "feeds": {
@@ -10416,8 +10409,8 @@
    "last": "2026-12-22 07:13:48"
   },
   "SHEETS": {
-   "count": 5485,
-   "last": "2026-12-21 08:45:22"
+   "count": 5492,
+   "last": "2026-12-22 07:17:19"
   },
   "TRANSACTIONS": {
    "count": 747,
@@ -10432,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T07:15:44",
- "total": 63501
+ "generated_at": "2026-12-22T07:17:26",
+ "total": 63508
 }
