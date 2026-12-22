@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA BKN 112, POR 95",
+   "detected_at": "2026-12-21 19:22:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600413"
+  },
+  {
    "detail": "NCAA Duke 68, Texas Tech 48",
    "detected_at": "2026-12-21 19:15:54",
    "source": "SCORES",
@@ -10384,13 +10391,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "Euroleague Fenerbahce Beko 75, Hapoel Tel Aviv 65",
-   "detected_at": "2026-12-16 11:29:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Hapoel-Tel-Aviv-at-Fenerbahce-Beko/526936"
   }
  ],
  "feeds": {
@@ -10419,8 +10419,8 @@
    "last": "2026-12-21 18:29:06"
   },
   "SCORES": {
-   "count": 23159,
-   "last": "2026-12-21 19:15:54"
+   "count": 23160,
+   "last": "2026-12-21 19:22:41"
   },
   "SHEETS": {
    "count": 5485,
@@ -10439,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T19:21:29",
- "total": 63413
+ "generated_at": "2026-12-21T19:22:46",
+ "total": 63414
 }
