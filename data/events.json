@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "G League Maine Celtics 116, Coachella Valley Lakers 113",
+   "detected_at": "2026-12-22 13:29:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Westchester Knicks 87, Texas Legends 78",
+   "detected_at": "2026-12-22 13:29:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Davidson 98, Tennessee Martin 79",
    "detected_at": "2026-12-22 13:16:00",
    "source": "SCORES",
@@ -1329,13 +1343,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Naz_Reid"
-  },
-  {
-   "detail": "G League Maine Celtics 116, Coachella Valley Lakers 113",
-   "detected_at": "2026-12-21 12:02:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "Chinese CBA Shanxi Zhongyu 0, Zhejiang Chouzhou 0",
@@ -10370,13 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600368"
-  },
-  {
-   "detail": "NBA CHA 109, LAC 86",
-   "detected_at": "2026-12-16 19:16:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600369"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23238,
-   "last": "2026-12-22 13:16:00"
+   "count": 23239,
+   "last": "2026-12-22 13:29:23"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T13:28:41",
- "total": 63530
+ "generated_at": "2026-12-22T13:29:51",
+ "total": 63531
 }
