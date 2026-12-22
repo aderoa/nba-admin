@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "2026-12-20  NBA Call-Up: Blake Wesley (Clippers)",
+   "detected_at": "2026-12-22 06:09:26",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-21  Recalled: Bruce Thornton (Vipers)",
+   "detected_at": "2026-12-22 06:09:26",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-21  Recalled: Joshua Jefferson (Nets)",
+   "detected_at": "2026-12-22 06:09:26",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-21  Acquired from Player Pool: Jordan Derkack (Raptors)",
+   "detected_at": "2026-12-22 06:09:26",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-21  Recalled: Drew Peterson (Bulls)",
+   "detected_at": "2026-12-22 06:09:26",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-22  Recalled: Ben Saraf (Nets)",
+   "detected_at": "2026-12-22 06:09:26",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-22  Recalled: Drake Powell (Nets)",
+   "detected_at": "2026-12-22 06:09:26",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
    "detail": "Brazilian NBB Pinheiros Sky 87, Botafogo FR 82",
    "detected_at": "2026-12-22 06:06:33",
    "source": "SCORES",
@@ -10342,55 +10384,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Ignas_Brazdeikis"
-  },
-  {
-   "detail": "C. J. Massinburg  ~ CAREER  + 2022–2024 Brescia",
-   "detected_at": "2026-12-16 16:52:03",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/C._J._Massinburg"
-  },
-  {
-   "detail": "C. J. Massinburg  ~ CAREER  + 2025–2026 Brescia",
-   "detected_at": "2026-12-16 16:52:03",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/C._J._Massinburg"
-  },
-  {
-   "detail": "G League Cleveland Charge 106, Motor City Cruise 102",
-   "detected_at": "2026-12-16 15:58:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Mike Tobey  ~ CAREER  + 2026–present Tezenis Verona",
-   "detected_at": "2026-12-16 13:26:08",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Mike_Tobey"
-  },
-  {
-   "detail": "Izaiah Brockington  ~ CAREER  + 2026 Liaoning Bengang",
-   "detected_at": "2026-12-16 13:26:08",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Izaiah_Brockington"
-  },
-  {
-   "detail": "Izaiah Brockington  ~ CAREER  + 2026–present Tezenis Verona",
-   "detected_at": "2026-12-16 13:26:08",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Izaiah_Brockington"
-  },
-  {
-   "detail": "Jermaine Samuels  ~ CAREER  + 2026–present Tezenis Verona",
-   "detected_at": "2026-12-16 13:04:21",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Jermaine_Samuels"
   }
  ],
  "feeds": {
@@ -10403,8 +10396,8 @@
    "last": "2026-12-04 15:23:24"
   },
   "GLEAGUE": {
-   "count": 1604,
-   "last": "2026-12-21 07:28:16"
+   "count": 1611,
+   "last": "2026-12-22 06:09:26"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10439,6 +10432,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T06:07:12",
- "total": 63489
+ "generated_at": "2026-12-22T06:09:33",
+ "total": 63496
 }
