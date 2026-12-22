@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Lamar 72, Texas RGV 70",
+   "detected_at": "2026-12-21 19:00:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6661622"
+  },
+  {
    "detail": "NBA CHA 107, PHI 96",
    "detected_at": "2026-12-21 18:49:31",
    "source": "SCORES",
@@ -10384,13 +10391,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Melbourne-at-Perth/524464"
-  },
-  {
-   "detail": "Chinese CBA Shanghai Dongfang 82, Ningbo Rockets 76",
-   "detected_at": "2026-12-16 11:27:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Ningbo-Rockets-at-Shanghai-Dongfang/545363"
   }
  ],
  "feeds": {
@@ -10419,8 +10419,8 @@
    "last": "2026-12-21 18:29:06"
   },
   "SCORES": {
-   "count": 23150,
-   "last": "2026-12-21 18:49:31"
+   "count": 23151,
+   "last": "2026-12-21 19:00:53"
   },
   "SHEETS": {
    "count": 5485,
@@ -10439,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T19:00:31",
- "total": 63404
+ "generated_at": "2026-12-21T19:01:55",
+ "total": 63405
 }
