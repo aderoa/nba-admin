@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA North Alabama 87, West Florida 77",
+   "detected_at": "2026-12-21 18:31:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649344"
+  },
+  {
+   "detail": "NCAA McNeese State 78, East Texas AM 69",
+   "detected_at": "2026-12-21 18:31:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654113"
+  },
+  {
    "detail": "Israeli BSL Ironi Nes Ziona 93, Hapoel Eilat 52",
    "detected_at": "2026-12-21 18:29:11",
    "source": "SCORES",
@@ -10377,20 +10391,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Beijing-Shougang-at-Liaoning/545361"
-  },
-  {
-   "detail": "Chinese CBA + Penghui Zhang → Beijing Shougang",
-   "detected_at": "2026-12-16 11:27:27",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Chinese CBA Zhejiang Guangsha 87, Jiangsu Kendia 77",
-   "detected_at": "2026-12-16 11:27:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Zhejiang-Guangsha-at-Jiangsu-Kendia/545360"
   }
  ],
  "feeds": {
@@ -10419,8 +10419,8 @@
    "last": "2026-12-21 18:29:06"
   },
   "SCORES": {
-   "count": 23143,
-   "last": "2026-12-21 18:29:11"
+   "count": 23145,
+   "last": "2026-12-21 18:31:03"
   },
   "SHEETS": {
    "count": 5485,
@@ -10439,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T18:29:59",
- "total": 63397
+ "generated_at": "2026-12-21T18:32:31",
+ "total": 63399
 }
