@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Eurocup BV Chemnitz 99 90, WKS Slask Wroclaw 81",
+   "detected_at": "2026-12-22 11:58:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/BV-Chemnitz-99-at-WKS-Slask-Wroclaw/527397"
+  },
+  {
    "detail": "G League Salt Lake City Stars 129, Wisconsin Herd 81",
    "detected_at": "2026-12-22 11:46:44",
    "source": "SCORES",
@@ -10370,13 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Siblo-San-Pablo-Burgos-at-Hapoel-Bank-Yahav-Jerusalem/527306"
-  },
-  {
-   "detail": "G League Long Island Nets 128, Westchester Knicks 117",
-   "detected_at": "2026-12-16 18:47:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23226,
-   "last": "2026-12-22 11:46:44"
+   "count": 23227,
+   "last": "2026-12-22 11:58:41"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T11:57:46",
- "total": 63517
+ "generated_at": "2026-12-22T12:00:28",
+ "total": 63518
 }
