@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Wake Forest 94, Presbyterian 76",
+   "detected_at": "2026-12-22 15:30:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651547"
+  },
+  {
+   "detail": "NCAA Brown 78, Stony Brook 71",
+   "detected_at": "2026-12-22 15:30:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652026"
+  },
+  {
    "detail": "NCAA Montana State 115, Northwest WA 50",
    "detected_at": "2026-12-22 15:15:48",
    "source": "SCORES",
@@ -10363,20 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Morehead-State-at-Tennessee/529012"
-  },
-  {
-   "detail": "NCAA West Virginia 82, Northern Arizona 65",
-   "detected_at": "2026-12-16 20:07:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Northern-Arizona-at-West-Virginia/541172"
-  },
-  {
-   "detail": "NCAA Miami FL 119, Alcorn State 56",
-   "detected_at": "2026-12-16 20:07:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Alcorn-State-at-Miami-FL/541174"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23253,
-   "last": "2026-12-22 15:15:48"
+   "count": 23255,
+   "last": "2026-12-22 15:30:44"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T15:28:44",
- "total": 63547
+ "generated_at": "2026-12-22T15:37:28",
+ "total": 63549
 }
