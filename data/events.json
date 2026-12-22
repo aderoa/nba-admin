@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Tyson Carter  ~ weight_lb: 150 -> 175",
+   "detected_at": "2026-12-22 14:28:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Tyson_Carter"
+  },
+  {
+   "detail": "Eurocup Roma SPQR 85, BAXI Manresa 68",
+   "detected_at": "2026-12-22 14:28:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/BAXI-Manresa-at-Roma-SPQR/527402"
+  },
+  {
    "detail": "NCAA James Madison 70, Coppin State 57",
    "detected_at": "2026-12-22 14:15:55",
    "source": "SCORES",
@@ -10363,20 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600373"
-  },
-  {
-   "detail": "G League Austin Spurs 115, Texas Legends 102",
-   "detected_at": "2026-12-16 19:27:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "European North Basketball League Anwil Wloclawek 97, BC Spartak Pleven 94",
-   "detected_at": "2026-12-16 19:16:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ENBL/en/match/2910570/summary"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23245,
-   "last": "2026-12-22 14:15:55"
+   "count": 23246,
+   "last": "2026-12-22 14:28:11"
   },
   "SHEETS": {
    "count": 5492,
@@ -10417,14 +10417,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11519,
-   "last": "2026-12-22 14:05:24"
+   "count": 11520,
+   "last": "2026-12-22 14:28:26"
   },
   "WIKIWATCH": {
    "count": 780,
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T14:19:32",
- "total": 63538
+ "generated_at": "2026-12-22T14:28:31",
+ "total": 63540
 }
