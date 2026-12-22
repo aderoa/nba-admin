@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA Duke 68, Texas Tech 48",
+   "detected_at": "2026-12-21 19:15:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654178"
+  },
+  {
+   "detail": "NCAA Northwestern State 81, Southeastern Louisiana 55",
+   "detected_at": "2026-12-21 19:15:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649826"
+  },
+  {
+   "detail": "NCAA Kansas State 89, Lindenwood 62",
+   "detected_at": "2026-12-21 19:15:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6648909"
+  },
+  {
+   "detail": "NCAA North Carolina 85, The Citadel 54",
+   "detected_at": "2026-12-21 19:15:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651642"
+  },
+  {
+   "detail": "NCAA New Mexico 83, Oregon State 79",
+   "detected_at": "2026-12-21 19:15:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655214"
+  },
+  {
+   "detail": "NCAA West Virginia 89, South Carolina State 64",
+   "detected_at": "2026-12-21 19:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649069"
+  },
+  {
+   "detail": "NCAA Northern Iowa 69, Bradley 66",
+   "detected_at": "2026-12-21 19:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652306"
+  },
+  {
+   "detail": "NCAA Abilene Christian 74, Florida Gulf Coast 66",
+   "detected_at": "2026-12-21 19:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653757"
+  },
+  {
    "detail": "NCAA Lamar 72, Texas RGV 70",
    "detected_at": "2026-12-21 19:00:53",
    "source": "SCORES",
@@ -10335,62 +10391,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Hapoel-Tel-Aviv-at-Fenerbahce-Beko/526936"
-  },
-  {
-   "detail": "Euroleague Anadolu Efes 89, KK Partizan 76",
-   "detected_at": "2026-12-16 11:28:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/KK-Partizan-at-Anadolu-Efes/526947"
-  },
-  {
-   "detail": "FIBA Europe Cup Merkezefendi Belediyesi Denizli Basket 96, Landau Lions 75",
-   "detected_at": "2026-12-16 11:28:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Landau-Lions-at-Merkezefendi-Belediyesi-Denizli-Basket/545284"
-  },
-  {
-   "detail": "FIBA Europe Cup VEF Riga 111, Mykonos 87",
-   "detected_at": "2026-12-16 11:28:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/VEF-Riga-at-Mykonos/545285"
-  },
-  {
-   "detail": "Basketball Champions League Europe Port of Antwerp Giants 81, Falco Vulcano Energia KC Szombathely 80",
-   "detected_at": "2026-12-16 11:28:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Port-of-Antwerp-Giants-at-Falco-Vulcano-Energia-KC-Szombathely/534194"
-  },
-  {
-   "detail": "Basketball Champions League Europe ~ MOVED Andy Van Vliet → Port of Antwerp Giants (from CB Granada)",
-   "detected_at": "2026-12-16 11:28:18",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Champions League Europe ~ MOVED Javon Bess → Port of Antwerp Giants (from U Banca Transilvania Cluj Napoca)",
-   "detected_at": "2026-12-16 11:28:18",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Champions League Europe Juventus 96, BK JIP Pardubice 91",
-   "detected_at": "2026-12-16 11:28:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Juventus-at-BK-JIP-Pardubice/534195"
-  },
-  {
-   "detail": "Australian NBL Melbourne 123, Perth 113",
-   "detected_at": "2026-12-16 11:28:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Melbourne-at-Perth/524464"
   }
  ],
  "feeds": {
@@ -10419,8 +10419,8 @@
    "last": "2026-12-21 18:29:06"
   },
   "SCORES": {
-   "count": 23151,
-   "last": "2026-12-21 19:00:53"
+   "count": 23159,
+   "last": "2026-12-21 19:15:54"
   },
   "SHEETS": {
    "count": 5485,
@@ -10439,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T19:14:54",
- "total": 63405
+ "generated_at": "2026-12-21T19:17:34",
+ "total": 63413
 }
