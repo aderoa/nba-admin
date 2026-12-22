@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "NCAA Montana State 115, Northwest WA 50",
+   "detected_at": "2026-12-22 15:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655818"
+  },
+  {
+   "detail": "NCAA Liberty 97, Maryland Eastern Shore 50",
+   "detected_at": "2026-12-22 15:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650593"
+  },
+  {
+   "detail": "NCAA South Carolina 98, North Carolina Central 62",
+   "detected_at": "2026-12-22 15:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653236"
+  },
+  {
+   "detail": "NCAA Ole Miss 85, Southern Mississippi 56",
+   "detected_at": "2026-12-22 15:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653403"
+  },
+  {
+   "detail": "NCAA UCLA 82, UC Riverside 50",
+   "detected_at": "2026-12-22 15:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654403"
+  },
+  {
+   "detail": "NCAA Ohio State 74, Mississippi Valley State 55",
+   "detected_at": "2026-12-22 15:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6660631"
+  },
+  {
    "detail": "NCAA Syracuse 92, Binghamton 44",
    "detected_at": "2026-12-22 15:00:48",
    "source": "SCORES",
@@ -10335,48 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Alcorn-State-at-Miami-FL/541174"
-  },
-  {
-   "detail": "Swedish Basketligan Jamtland Basket 116, Uppsala Basket 89",
-   "detected_at": "2026-12-16 20:06:43",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Uppsala-Basket-at-Jamtland-Basket/524679"
-  },
-  {
-   "detail": "Swedish Basketligan + Jakob Kinigi → Uppsala Basket",
-   "detected_at": "2026-12-16 20:06:36",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Swedish Basketligan + Adam Johansson → Jamtland Basket",
-   "detected_at": "2026-12-16 20:06:36",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Aaron Gordon  ~ team: Los Angeles Lakers -> Los Angeles Clippers",
-   "detected_at": "2026-12-16 20:01:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
-  },
-  {
-   "detail": "Adrien Moerman  ~ number: - -> 18",
-   "detected_at": "2026-12-16 20:01:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Adrien_Moerman"
-  },
-  {
-   "detail": "Aaron Gordon  ~ team: Denver Nuggets -> Los Angeles Lakers",
-   "detected_at": "2026-12-16 19:38:40",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23247,
-   "last": "2026-12-22 15:00:48"
+   "count": 23253,
+   "last": "2026-12-22 15:15:48"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T15:15:18",
- "total": 63541
+ "generated_at": "2026-12-22T15:17:24",
+ "total": 63547
 }
