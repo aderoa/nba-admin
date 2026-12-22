@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NBA CHA 107, PHI 96",
+   "detected_at": "2026-12-21 18:49:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600410"
+  },
+  {
+   "detail": "NBA CLE 107, NYK 100",
+   "detected_at": "2026-12-21 18:49:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600411"
+  },
+  {
+   "detail": "NBA ORL 136, SAC 103",
+   "detected_at": "2026-12-21 18:49:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600412"
+  },
+  {
    "detail": "G League Motor City Cruise 120, College Park Skyhawks 96",
    "detected_at": "2026-12-21 18:37:28",
    "source": "SCORES",
@@ -10370,27 +10391,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Ningbo-Rockets-at-Shanghai-Dongfang/545363"
-  },
-  {
-   "detail": "Chinese CBA + Dereon Seabron → Shanghai Dongfang",
-   "detected_at": "2026-12-16 11:27:50",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Chinese CBA Nanjing Tongxi Monkey King 104, Jilin Northeast 95",
-   "detected_at": "2026-12-16 11:27:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Jilin-Northeast-at-Nanjing-Tongxi-Monkey-King/545362"
-  },
-  {
-   "detail": "Chinese CBA + Hangyuan Zhang → Jilin Northeast",
-   "detected_at": "2026-12-16 11:27:38",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10419,8 +10419,8 @@
    "last": "2026-12-21 18:29:06"
   },
   "SCORES": {
-   "count": 23147,
-   "last": "2026-12-21 18:37:28"
+   "count": 23150,
+   "last": "2026-12-21 18:49:31"
   },
   "SHEETS": {
    "count": 5485,
@@ -10439,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T18:42:36",
- "total": 63401
+ "generated_at": "2026-12-21T18:50:06",
+ "total": 63404
 }
