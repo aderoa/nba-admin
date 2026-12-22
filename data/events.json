@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Qatari QBL Al Ahli 106, Al Khor 73",
+   "detected_at": "2026-12-22 09:21:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2963304/boxscore"
+  },
+  {
    "detail": "LAL  CHANGED Doncic, Luka  -  col3: 51033600.0 -> 49488300.0, col4: 55116288.0 -> 53447364, col5: 59198976.0 -> 57406428, col9: 165348864 -> 160342092",
    "detected_at": "2026-12-22 07:17:19",
    "source": "SHEETS",
@@ -10370,13 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Dolomiti-Energia-Trento-at-BV-Chemnitz-99/527301"
-  },
-  {
-   "detail": "Eurocup PAOK BC 88, 7Bet Lietkabelis Panevezys 78",
-   "detected_at": "2026-12-16 18:02:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/7Bet-Lietkabelis-Panevezys-at-PAOK-BC/527294"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23217,
-   "last": "2026-12-22 07:13:48"
+   "count": 23218,
+   "last": "2026-12-22 09:21:08"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T09:20:27",
- "total": 63508
+ "generated_at": "2026-12-22T09:22:27",
+ "total": 63509
 }
