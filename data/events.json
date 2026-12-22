@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NBA MIA 128, CHI 122",
+   "detected_at": "2026-12-21 19:59:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600414"
+  },
+  {
+   "detail": "NBA PHX 119, MIN 113",
+   "detected_at": "2026-12-21 19:59:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600415"
+  },
+  {
+   "detail": "NBA MEM 102, NOP 90",
+   "detected_at": "2026-12-21 19:59:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600416"
+  },
+  {
+   "detail": "NBA SAS 118, MIL 103",
+   "detected_at": "2026-12-21 19:59:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600417"
+  },
+  {
    "detail": "NCAA Southern Indiana 107, Wright State Lake 62",
    "detected_at": "2026-12-21 19:39:54",
    "source": "SCORES",
@@ -10363,34 +10391,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Khimki-2-at-Yenisei-2/543484"
-  },
-  {
-   "detail": "VTB Youth United League + Egor Yakshin → Yenisei 2",
-   "detected_at": "2026-12-16 11:30:02",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "VTB Youth United League Dynamo M2 74, Nizhny Novgorod 2 57",
-   "detected_at": "2026-12-16 11:29:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/Nizhny-Novgorod-2-at-Dynamo-M2/543491"
-  },
-  {
-   "detail": "Slovenian SKL Sencur Gorenjska Gradbena Druzba Kranj 77, ECE Triglav 63",
-   "detected_at": "2026-12-16 11:29:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-15/ECE-Triglav-at-Sencur-Gorenjska-Gradbena-Druzba-Kranj/537251"
-  },
-  {
-   "detail": "Slovenian SKL + Max Logar → Sencur Gorenjska Gradbena Druzba Kranj",
-   "detected_at": "2026-12-16 11:29:40",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10419,8 +10419,8 @@
    "last": "2026-12-21 18:29:06"
   },
   "SCORES": {
-   "count": 23168,
-   "last": "2026-12-21 19:39:54"
+   "count": 23172,
+   "last": "2026-12-21 19:59:23"
   },
   "SHEETS": {
    "count": 5485,
@@ -10439,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T19:50:24",
- "total": 63422
+ "generated_at": "2026-12-21T19:59:32",
+ "total": 63426
 }
