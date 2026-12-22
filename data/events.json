@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Virginia Tech 77, Virginia Military 54",
+   "detected_at": "2026-12-21 17:15:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653482"
+  },
+  {
+   "detail": "NCAA Iowa State 75, Northern Arizona 52",
+   "detected_at": "2026-12-21 17:15:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655375"
+  },
+  {
    "detail": "NCAA Florida International 123, Trinity College of Jacksonville 48",
    "detected_at": "2026-12-21 16:20:44",
    "source": "SCORES",
@@ -10377,19 +10391,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Baba_Miller"
-  },
-  {
-   "detail": "Baba Miller  ~ CAREER  + 2026 →San Diego Clippers",
-   "detected_at": "2026-12-16 11:26:46",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Baba_Miller"
-  },
-  {
-   "detail": "2026-12-15  Assigned: Jaden Bradley (Raptors)",
-   "detected_at": "2026-12-16 11:19:11",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10418,8 +10419,8 @@
    "last": "2026-12-21 15:11:40"
   },
   "SCORES": {
-   "count": 23119,
-   "last": "2026-12-21 16:20:44"
+   "count": 23121,
+   "last": "2026-12-21 17:15:49"
   },
   "SHEETS": {
    "count": 5485,
@@ -10438,6 +10439,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-21T17:09:28",
- "total": 63367
+ "generated_at": "2026-12-21T17:18:32",
+ "total": 63369
 }
