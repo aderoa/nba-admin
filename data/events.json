@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "G League Salt Lake City Stars 129, Wisconsin Herd 81",
+   "detected_at": "2026-12-22 11:46:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Noblesville Boom 140, Oklahoma City Blue 106",
+   "detected_at": "2026-12-22 11:46:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA William Mary 88, Coastal Carolina 80",
    "detected_at": "2026-12-22 11:30:50",
    "source": "SCORES",
@@ -10363,20 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "G League Maine Celtics 103, Raptors 905 81",
-   "detected_at": "2026-12-16 18:47:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Eurocup Lenovo Tenerife 85, Maxima Roma 80",
-   "detected_at": "2026-12-16 18:02:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Lenovo-Tenerife-at-Maxima-Roma/527302"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 07:13:44"
   },
   "SCORES": {
-   "count": 23224,
-   "last": "2026-12-22 11:30:50"
+   "count": 23226,
+   "last": "2026-12-22 11:46:44"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T11:39:42",
- "total": 63515
+ "generated_at": "2026-12-22T11:47:38",
+ "total": 63517
 }
