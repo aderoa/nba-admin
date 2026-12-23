@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA TCU 99, Houston Christian 79",
+   "detected_at": "2026-12-22 20:16:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650693"
+  },
+  {
+   "detail": "NCAA Southern Methodist 73, Oklahoma 51",
+   "detected_at": "2026-12-22 20:16:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651161"
+  },
+  {
+   "detail": "NCAA Auburn 90, Lehigh 59",
+   "detected_at": "2026-12-22 20:16:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654625"
+  },
+  {
+   "detail": "NCAA Brigham Young 78, La Salle 49",
+   "detected_at": "2026-12-22 20:16:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650991"
+  },
+  {
+   "detail": "NCAA Saint Marys 87, Harvard 72",
+   "detected_at": "2026-12-22 20:16:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653473"
+  },
+  {
    "detail": "NBA DET 127, OKC 117",
    "detected_at": "2026-12-22 20:01:35",
    "source": "SCORES",
@@ -10348,41 +10383,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Kris_Dunn"
-  },
-  {
-   "detail": "Kris Dunn  ~ CAREER  + – Los Angeles Clippers",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Kris_Dunn"
-  },
-  {
-   "detail": "Kris Dunn  ~ CAREER  + –present Denver Nuggets",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Kris_Dunn"
-  },
-  {
-   "detail": "Derrick Jones Jr.  ~ team: Los Angeles Clippers -> Denver Nuggets",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Derrick_Jones_Jr."
-  },
-  {
-   "detail": "Derrick Jones Jr.  ~ number: 5 -> -",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Derrick_Jones_Jr."
-  },
-  {
-   "detail": "Derrick Jones Jr.  ~ CAREER  + – Los Angeles Clippers",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Derrick_Jones_Jr."
   }
  ],
  "feeds": {
@@ -10411,8 +10411,8 @@
    "last": "2026-12-22 16:01:30"
   },
   "SCORES": {
-   "count": 23311,
-   "last": "2026-12-22 20:01:35"
+   "count": 23316,
+   "last": "2026-12-22 20:16:35"
   },
   "SHEETS": {
    "count": 5492,
@@ -10431,6 +10431,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T20:16:27",
- "total": 63608
+ "generated_at": "2026-12-22T20:18:33",
+ "total": 63613
 }
