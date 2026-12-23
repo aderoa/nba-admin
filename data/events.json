@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Enrique Freeman  ~ height_in: 8 -> 7",
+   "detected_at": "2026-12-22 19:48:18",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Enrique_Freeman"
+  },
+  {
+   "detail": "Uruguayan LUB NACIONAL 93, LARRAÑAGA 76",
+   "detected_at": "2026-12-22 19:41:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919719/summary"
+  },
+  {
+   "detail": "Uruguayan LUB AGUADA 88, MALVIN 81",
+   "detected_at": "2026-12-22 19:41:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919724/summary"
+  },
+  {
    "detail": "G League Mexico City Capitanes 109, Cleveland Charge 108",
    "detected_at": "2026-12-22 19:32:42",
    "source": "SCORES",
@@ -10362,27 +10383,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Zeke_Nnaji"
-  },
-  {
-   "detail": "Zeke Nnaji  ~ number: 22 -> -",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Zeke_Nnaji"
-  },
-  {
-   "detail": "Zeke Nnaji  ~ CAREER  + – Denver Nuggets",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Zeke_Nnaji"
-  },
-  {
-   "detail": "Zeke Nnaji  ~ CAREER  + –present Los Angeles Clippers",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Zeke_Nnaji"
   }
  ],
  "feeds": {
@@ -10411,8 +10411,8 @@
    "last": "2026-12-22 16:01:30"
   },
   "SCORES": {
-   "count": 23306,
-   "last": "2026-12-22 19:32:42"
+   "count": 23308,
+   "last": "2026-12-22 19:41:26"
   },
   "SHEETS": {
    "count": 5492,
@@ -10423,14 +10423,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11521,
-   "last": "2026-12-22 16:47:25"
+   "count": 11522,
+   "last": "2026-12-22 19:48:18"
   },
   "WIKIWATCH": {
    "count": 780,
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T19:40:32",
- "total": 63602
+ "generated_at": "2026-12-22T19:48:23",
+ "total": 63605
 }
