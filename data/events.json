@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "Joe Ragland  ~ team: Maccabi Ra'anana -> Neptūnas Klaipėda",
+   "detected_at": "2026-12-23 12:53:00",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Joe_Ragland"
+  },
+  {
+   "detail": "Joe Ragland  ~ league: Liga Leumit -> LKL EuroCup",
+   "detected_at": "2026-12-23 12:53:00",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Joe_Ragland"
+  },
+  {
+   "detail": "Joe Ragland  ~ CAREER  + 2025–2026 Maccabi Ra'anana",
+   "detected_at": "2026-12-23 12:53:00",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Joe_Ragland"
+  },
+  {
+   "detail": "Joe Ragland  ~ CAREER  + 2026–present Neptūnas Klaipėda",
+   "detected_at": "2026-12-23 12:53:00",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Joe_Ragland"
+  },
+  {
+   "detail": "Nemanja Đurišić  ~ team: Tindastóll -> Euvic GTK Gliwice",
+   "detected_at": "2026-12-23 12:53:00",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
+  },
+  {
+   "detail": "Nemanja Đurišić  ~ league: Úrvalsdeild karla ENBL -> PLK",
+   "detected_at": "2026-12-23 12:53:00",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
+  },
+  {
+   "detail": "Nemanja Đurišić  ~ CAREER  + 2026 Tindastóll",
+   "detected_at": "2026-12-23 12:53:00",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
+  },
+  {
+   "detail": "Nemanja Đurišić  ~ CAREER  + 2026–present GTK Gliwice",
+   "detected_at": "2026-12-23 12:53:00",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
+  },
+  {
    "detail": "NCAA Wagner 71, NJIT 69",
    "detected_at": "2026-12-23 12:15:44",
    "source": "SCORES",
@@ -10364,54 +10420,6 @@
    "detected_at": "2026-12-17 08:24:36",
    "source": "SHEETS",
    "type": "REMOVED"
-  },
-  {
-   "detail": "DEN  - REMOVED Nnaji, Zeke",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "REMOVED"
-  },
-  {
-   "detail": "DEN  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col3: 235008820.7 -> 225725106.7, col4: 190648704.6 -> 162645757.7, col5: 122984236.6 -> 85889713.67, col9: 606732324.9 -> 532351141",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "DEN  CHANGED Players Under Contract  -  col3: 217460512 -> 208176798, col4: 189982038 -> 161979091, col5: 122317569.9 -> 85223047",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "DEN  CHANGED Full Season Contracts  -  col3: 217460512 -> 208176798, col4: 189982038 -> 161979091, col5: 122317569.9 -> 85223047",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "DEN  CHANGED Avg, Salary (Mean) (ALL Compensation Obligations)  -  col6: 14 -> 15",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "DEN  CHANGED Avg, Salary (Mean) (No 10-Day K's)  -  col6: 1 -> 0",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "LAC  + ADDED  Gordon, Aaron",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "ADDED"
-  },
-  {
-   "detail": "LAC  + ADDED  Nnaji, Zeke",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "ADDED"
   }
  ],
  "feeds": {
@@ -10452,14 +10460,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11538,
-   "last": "2026-12-23 10:05:25"
+   "count": 11546,
+   "last": "2026-12-23 12:53:00"
   },
   "WIKIWATCH": {
    "count": 780,
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T12:38:08",
- "total": 63762
+ "generated_at": "2026-12-23T12:53:07",
+ "total": 63770
 }
