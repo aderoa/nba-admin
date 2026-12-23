@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA UConn 87, Georgetown 63",
+   "detected_at": "2026-12-23 15:15:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651372"
+  },
+  {
    "detail": "Israeli BSL Hapoel Eilat 92, Hapoel Tel Aviv 85",
    "detected_at": "2026-12-23 15:09:29",
    "source": "SCORES",
@@ -10423,13 +10430,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Justin_Cobbs"
-  },
-  {
-   "detail": "Justin Cobbs  ~ number: 1 -> 3",
-   "detected_at": "2026-12-17 14:50:22",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Justin_Cobbs"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 12:02:53"
   },
   "SCORES": {
-   "count": 23441,
-   "last": "2026-12-23 15:09:29"
+   "count": 23442,
+   "last": "2026-12-23 15:15:44"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T15:14:27",
- "total": 63810
+ "generated_at": "2026-12-23T15:16:25",
+ "total": 63811
 }
