@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA Oral Roberts 105, Central Baptist 57",
+   "detected_at": "2026-12-22 21:44:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Central-Baptist-at-Oral-Roberts/544663"
+  },
+  {
+   "detail": "NCAA DePaul 81, Canisius 44",
+   "detected_at": "2026-12-22 21:43:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Canisius-at-DePaul/530588"
+  },
+  {
+   "detail": "German Pro A Artland Dragons 93, Eisbaren Bremerhaven 71",
+   "detected_at": "2026-12-22 21:43:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Artland-Dragons-at-Eisbaren-Bremerhaven/528202"
+  },
+  {
+   "detail": "German Pro A Gartenzaun24 Baskets Paderborn 84, ETB Miners Essen 82",
+   "detected_at": "2026-12-22 21:43:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Gartenzaun24-Baskets-Paderborn-at-ETB-Miners-Essen/528203"
+  },
+  {
+   "detail": "German Pro A Giessen 46ers 92, Orange Academy Ratiopharm 85",
+   "detected_at": "2026-12-22 21:42:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Giessen-46ers-at-Orange-Academy-Ratiopharm/528201"
+  },
+  {
+   "detail": "German Pro A Rhein Stars Koeln 81, MLP Academics Heidelberg 73",
+   "detected_at": "2026-12-22 21:42:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Rhein-Stars-Koeln-at-MLP-Academics-Heidelberg/528199"
+  },
+  {
+   "detail": "German Pro A + Trevor Lacey → MLP Academics Heidelberg",
+   "detected_at": "2026-12-22 21:42:43",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "German Pro A Bozic Estriche Knights Kirchheim 84, BG Gottingen 77",
+   "detected_at": "2026-12-22 21:42:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/BG-Gottingen-at-Bozic-Estriche-Knights-Kirchheim/528200"
+  },
+  {
    "detail": "Barış Güney  ~ team: Tofaş -> -",
    "detected_at": "2026-12-22 21:20:26",
    "source": "WIKI",
@@ -10346,54 +10402,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://tpbl.basketball/schedule/38278"
-  },
-  {
-   "detail": "2026-12-16  Acquired from Player Pool: Cameron Smith (Spurs)",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-16  Waivers Cleared: Cameron Parker",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-16  Waived: Juan Reyna (Capitanes)",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-16  Acquired from Player Pool: Paul Otieno (Capitanes)",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-16  Waived: Tj Bickerstaff (Vipers)",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-16  Assigned: Caleb Wilson (Bulls)",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-16  Buyout: Dain Dainja (Nets)",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-16  Waived: Jaden Henderson (Kings)",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
   }
  ],
  "feeds": {
@@ -10418,12 +10426,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12770,
-   "last": "2026-12-22 16:01:30"
+   "count": 12771,
+   "last": "2026-12-22 21:42:43"
   },
   "SCORES": {
-   "count": 23328,
-   "last": "2026-12-22 21:16:05"
+   "count": 23335,
+   "last": "2026-12-22 21:44:03"
   },
   "SHEETS": {
    "count": 5492,
@@ -10442,6 +10450,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T21:34:24",
- "total": 63629
+ "generated_at": "2026-12-22T21:44:11",
+ "total": 63637
 }
