@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "Israeli BSL Hapoel Eilat 92, Hapoel Tel Aviv 85",
+   "detected_at": "2026-12-23 15:09:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-07/Hapoel-Tel-Aviv-at-Hapoel-Eilat/536921"
+  },
+  {
+   "detail": "Bulgarian NBL Minyor 2015 101, Polytechnica 94",
+   "detected_at": "2026-12-23 15:09:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Polytechnica-at-Minyor-2015/539919"
+  },
+  {
+   "detail": "Bulgarian NBL CSKA Sofia 82, Tundja Yambol 70",
+   "detected_at": "2026-12-23 15:08:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/CSKA-Sofia-at-Tundja-Yambol/539921"
+  },
+  {
+   "detail": "Jordan Adams (basketball, born 1994)  ~ team: Free agent -> Bogor Hornbills",
+   "detected_at": "2026-12-23 15:08:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Adams_(basketball,_born_1994)"
+  },
+  {
+   "detail": "Jordan Adams (basketball, born 1994)  ~ league: - -> IBL",
+   "detected_at": "2026-12-23 15:08:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Adams_(basketball,_born_1994)"
+  },
+  {
+   "detail": "Jordan Adams (basketball, born 1994)  ~ number: - -> 23",
+   "detected_at": "2026-12-23 15:08:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Adams_(basketball,_born_1994)"
+  },
+  {
+   "detail": "Jordan Adams (basketball, born 1994)  ~ CAREER  + 2026–present Bogor Hornbills",
+   "detected_at": "2026-12-23 15:08:24",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Adams_(basketball,_born_1994)"
+  },
+  {
    "detail": "NCAA New Mexico 73, Boise State 61",
    "detected_at": "2026-12-23 14:45:44",
    "source": "SCORES",
@@ -10381,55 +10430,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Justin_Cobbs"
-  },
-  {
-   "detail": "Justin Cobbs  ~ CAREER  + 2026 Jilin Northeast Tigers",
-   "detected_at": "2026-12-17 14:50:22",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Justin_Cobbs"
-  },
-  {
-   "detail": "Justin Cobbs  ~ CAREER  + 2026–present Hapoel HaEmek",
-   "detected_at": "2026-12-17 14:50:22",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Justin_Cobbs"
-  },
-  {
-   "detail": "Dominique Jones  ~ team: Free agent -> Nanjing Monkey Kings",
-   "detected_at": "2026-12-17 14:02:44",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Dominique_Jones"
-  },
-  {
-   "detail": "Dominique Jones  ~ league: - -> CBA",
-   "detected_at": "2026-12-17 14:02:44",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Dominique_Jones"
-  },
-  {
-   "detail": "Dominique Jones  ~ number: - -> 55",
-   "detected_at": "2026-12-17 14:02:44",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Dominique_Jones"
-  },
-  {
-   "detail": "Dominique Jones  ~ CAREER  + 2026–present Nanjing Monkey Kings",
-   "detected_at": "2026-12-17 14:02:44",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Dominique_Jones"
-  },
-  {
-   "detail": "Nate Williams (basketball, born 1999)  ~ team: Chiba Jets -> Nanjing Monkey Kings",
-   "detected_at": "2026-12-17 14:02:44",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Nate_Williams_(basketball,_born_1999)"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 12:02:53"
   },
   "SCORES": {
-   "count": 23438,
-   "last": "2026-12-23 14:45:44"
+   "count": 23441,
+   "last": "2026-12-23 15:09:29"
   },
   "SHEETS": {
    "count": 5492,
@@ -10470,14 +10470,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11563,
-   "last": "2026-12-23 13:38:26"
+   "count": 11567,
+   "last": "2026-12-23 15:08:24"
   },
   "WIKIWATCH": {
    "count": 780,
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T14:59:47",
- "total": 63803
+ "generated_at": "2026-12-23T15:09:52",
+ "total": 63810
 }
