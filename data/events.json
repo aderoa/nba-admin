@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA USC 82, Western Michigan 62",
+   "detected_at": "2026-12-22 21:46:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649868"
+  },
+  {
    "detail": "NCAA Oral Roberts 105, Central Baptist 57",
    "detected_at": "2026-12-22 21:44:03",
    "source": "SCORES",
@@ -10395,13 +10402,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Alpha_Diallo_(basketball,_born_1997)"
-  },
-  {
-   "detail": "Taiwanese TPBL Taipei Taishin Mars 94, New Taipei CTBC DEA 83",
-   "detected_at": "2026-12-17 08:06:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://tpbl.basketball/schedule/38278"
   }
  ],
  "feeds": {
@@ -10430,8 +10430,8 @@
    "last": "2026-12-22 21:42:43"
   },
   "SCORES": {
-   "count": 23335,
-   "last": "2026-12-22 21:44:03"
+   "count": 23336,
+   "last": "2026-12-22 21:46:04"
   },
   "SHEETS": {
    "count": 5492,
@@ -10450,6 +10450,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T21:45:44",
- "total": 63637
+ "generated_at": "2026-12-22T21:46:43",
+ "total": 63638
 }
