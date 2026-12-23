@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague Dubai 73, Panathinaikos 70",
+   "detected_at": "2026-12-23 10:12:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Panathinaikos-at-Dubai/526974"
+  },
+  {
    "detail": "Grayson Allen  ~ weight_lb: 198 -> 218",
    "detected_at": "2026-12-23 10:05:25",
    "source": "WIKI",
@@ -10389,13 +10396,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Danish Basketligaen Copenhagen Basketball 89, BMS Herlev Wolfpack 84",
-   "detected_at": "2026-12-17 08:17:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/BMS-Herlev-Wolfpack-at-Copenhagen-Basketball/531740"
   }
  ],
  "feeds": {
@@ -10424,8 +10424,8 @@
    "last": "2026-12-23 06:37:29"
   },
   "SCORES": {
-   "count": 23389,
-   "last": "2026-12-23 08:10:50"
+   "count": 23390,
+   "last": "2026-12-23 10:12:47"
   },
   "SHEETS": {
    "count": 5492,
@@ -10444,6 +10444,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T10:12:27",
- "total": 63719
+ "generated_at": "2026-12-23T10:14:28",
+ "total": 63720
 }
