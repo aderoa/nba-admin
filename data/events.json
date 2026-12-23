@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NBA DET 127, OKC 117",
+   "detected_at": "2026-12-22 20:01:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600421"
+  },
+  {
+   "detail": "NCAA Utah 68, Southern Utah 58",
+   "detected_at": "2026-12-22 20:01:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650352"
+  },
+  {
+   "detail": "NCAA Xavier 71, Creighton 65",
+   "detected_at": "2026-12-22 20:01:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653781"
+  },
+  {
    "detail": "Enrique Freeman  ~ height_in: 8 -> 7",
    "detected_at": "2026-12-22 19:48:18",
    "source": "WIKI",
@@ -10362,27 +10383,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Derrick_Jones_Jr."
-  },
-  {
-   "detail": "Derrick Jones Jr.  ~ CAREER  + –present Denver Nuggets",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Derrick_Jones_Jr."
-  },
-  {
-   "detail": "Zeke Nnaji  ~ team: Denver Nuggets -> Los Angeles Clippers",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Zeke_Nnaji"
-  },
-  {
-   "detail": "Zeke Nnaji  ~ position: Power forward / center -> Power forward",
-   "detected_at": "2026-12-16 22:18:13",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Zeke_Nnaji"
   }
  ],
  "feeds": {
@@ -10411,8 +10411,8 @@
    "last": "2026-12-22 16:01:30"
   },
   "SCORES": {
-   "count": 23308,
-   "last": "2026-12-22 19:41:26"
+   "count": 23311,
+   "last": "2026-12-22 20:01:35"
   },
   "SHEETS": {
    "count": 5492,
@@ -10431,6 +10431,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T19:59:51",
- "total": 63605
+ "generated_at": "2026-12-22T20:02:30",
+ "total": 63608
 }
