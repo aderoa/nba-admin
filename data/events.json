@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Washington State 65, Eastern Washington 59",
+   "detected_at": "2026-12-22 22:16:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654645"
+  },
+  {
    "detail": "NCAA USC 82, Western Michigan 62",
    "detected_at": "2026-12-22 21:46:04",
    "source": "SCORES",
@@ -10395,13 +10402,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Elias_Valtonen"
-  },
-  {
-   "detail": "Alpha Diallo (basketball, born 1997)  ~ position: Shooting guard -> Shooting guard / small forward",
-   "detected_at": "2026-12-17 08:11:48",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Alpha_Diallo_(basketball,_born_1997)"
   }
  ],
  "feeds": {
@@ -10430,8 +10430,8 @@
    "last": "2026-12-22 21:42:43"
   },
   "SCORES": {
-   "count": 23336,
-   "last": "2026-12-22 21:46:04"
+   "count": 23337,
+   "last": "2026-12-22 22:16:06"
   },
   "SHEETS": {
    "count": 5492,
@@ -10450,6 +10450,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T22:15:45",
- "total": 63638
+ "generated_at": "2026-12-22T22:16:44",
+ "total": 63639
 }
