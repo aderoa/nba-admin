@@ -1,6 +1,42 @@
 {
  "events": [
   {
+   "detail": "2026-12-22  Recalled: Liam Mcneeley (Swarm)",
+   "detected_at": "2026-12-23 06:01:22",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-22  Recalled: Hannes Steinbach (Swarm)",
+   "detected_at": "2026-12-23 06:01:22",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-22  Recalled: Daron Holmes Ii (Gold)",
+   "detected_at": "2026-12-23 06:01:22",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-22  Waived: Jordan Derkack (Raptors)",
+   "detected_at": "2026-12-23 06:01:22",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-22  Waivers Cleared: Jordan Derkack",
+   "detected_at": "2026-12-23 06:01:22",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-23  Recalled: Khalifa Diop (Charge)",
+   "detected_at": "2026-12-23 06:01:22",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
    "detail": "Kristupas Žemaitis  ~ team: Neptūnas Klaipėda -> Free agent",
    "detected_at": "2026-12-23 05:48:26",
    "source": "WIKI",
@@ -10360,48 +10396,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Pasta-Reggia-JuveCaserta-at-Elachem-Vigevano/529934"
-  },
-  {
-   "detail": "FIBA Europe Cup Sporting Clube de Portugal 81, Gence BC 66",
-   "detected_at": "2026-12-17 08:14:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Gence-BC-at-Sporting-Clube-de-Portugal/545293"
-  },
-  {
-   "detail": "Serbian KLS KK Nis 76, KK Cacak 94 73",
-   "detected_at": "2026-12-17 08:14:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/KK-Cacak-94-at-KK-Nis/545668"
-  },
-  {
-   "detail": "Serbian KLS ~ RETURN Luka Roganovic → KK Cacak 94 (from KK Borac Cacak)",
-   "detected_at": "2026-12-17 08:14:47",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Serbian KLS Zlatibor Cajetina 90, KK Mladost Admiral Zemun 75",
-   "detected_at": "2026-12-17 08:14:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/KK-Mladost-Admiral-Zemun-at-Zlatibor-Cajetina/545674"
-  },
-  {
-   "detail": "Serbian KLS + Matija Pavelic → KK Mladost Admiral Zemun",
-   "detected_at": "2026-12-17 08:14:40",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Serbian KLS + Vuk Vulikic → Zlatibor Cajetina",
-   "detected_at": "2026-12-17 08:14:40",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10414,8 +10408,8 @@
    "last": "2026-12-04 15:23:24"
   },
   "GLEAGUE": {
-   "count": 1611,
-   "last": "2026-12-22 06:09:26"
+   "count": 1617,
+   "last": "2026-12-23 06:01:22"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10450,6 +10444,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T05:59:27",
- "total": 63691
+ "generated_at": "2026-12-23T06:01:31",
+ "total": 63697
 }
