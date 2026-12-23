@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA William Mary 88, Coastal Carolina 80",
+   "detected_at": "2026-12-22 16:02:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Coastal-Carolina-at-William-Mary/538838"
+  },
+  {
+   "detail": "NCAA Syracuse 92, Binghamton 44",
+   "detected_at": "2026-12-22 16:02:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Binghamton-at-Syracuse/530585"
+  },
+  {
+   "detail": "NCAA Kentucky 91, Sacred Heart 66",
+   "detected_at": "2026-12-22 16:02:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Sacred-Heart-at-Kentucky/541193"
+  },
+  {
+   "detail": "NCAA Ole Miss 85, Southern Mississippi 56",
+   "detected_at": "2026-12-22 16:02:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Southern-Mississippi-at-Ole-Miss/544661"
+  },
+  {
+   "detail": "NCAA UCLA 82, UC Riverside 50",
+   "detected_at": "2026-12-22 16:02:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/UC-Riverside-at-UCLA/543153"
+  },
+  {
+   "detail": "Eurocup Buducnost Voli Podgorica 96, Neptunas 75",
+   "detected_at": "2026-12-22 16:01:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Buducnost-Voli-Podgorica-at-Neptunas/527399"
+  },
+  {
+   "detail": "Eurocup KK Bosna 95, Bahcesehir Koleji 93",
+   "detected_at": "2026-12-22 16:01:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/KK-Bosna-at-Bahcesehir-Koleji/527403"
+  },
+  {
+   "detail": "Eurocup + Miljan Kljestan → KK Bosna",
+   "detected_at": "2026-12-22 16:01:30",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "G League Santa Cruz Warriors 146, Grand Rapids Gold 120",
    "detected_at": "2026-12-22 15:39:00",
    "source": "SCORES",
@@ -50,32 +106,11 @@
    "url": "https://www.ncaa.com/game/6653236"
   },
   {
-   "detail": "NCAA Ole Miss 85, Southern Mississippi 56",
-   "detected_at": "2026-12-22 15:15:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653403"
-  },
-  {
-   "detail": "NCAA UCLA 82, UC Riverside 50",
-   "detected_at": "2026-12-22 15:15:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654403"
-  },
-  {
    "detail": "NCAA Ohio State 74, Mississippi Valley State 55",
    "detected_at": "2026-12-22 15:15:48",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6660631"
-  },
-  {
-   "detail": "NCAA Syracuse 92, Binghamton 44",
-   "detected_at": "2026-12-22 15:00:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653998"
   },
   {
    "detail": "Tyson Carter  ~ weight_lb: 150 -> 175",
@@ -204,25 +239,11 @@
    "url": "https://www.ncaa.com/game/6654158"
   },
   {
-   "detail": "NCAA Kentucky 91, Sacred Heart 66",
-   "detected_at": "2026-12-22 12:15:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650659"
-  },
-  {
    "detail": "NCAA UCF 83, Towson 48",
    "detected_at": "2026-12-22 12:15:57",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6651913"
-  },
-  {
-   "detail": "Eurocup Aris Midea Thessaloniki 95, Rostock Seawolves 93",
-   "detected_at": "2026-12-22 12:12:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Rostock-Seawolves-at-Aris-Midea-Thessaloniki/527390"
   },
   {
    "detail": "Eurocup Dolomiti Energia Trento 100, JL Bourg en Bresse 87",
@@ -260,13 +281,6 @@
    "url": ""
   },
   {
-   "detail": "NCAA William Mary 88, Coastal Carolina 80",
-   "detected_at": "2026-12-22 11:30:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654054"
-  },
-  {
    "detail": "NCAA IU Indy 98, Charleston Southern 78",
    "detected_at": "2026-12-22 11:15:45",
    "source": "SCORES",
@@ -281,25 +295,11 @@
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/BC-Balkan-at-7Bet-Lietkabelis-Panevezys/527401"
   },
   {
-   "detail": "Eurocup Buducnost Voli Podgorica 96, Neptunas 75",
-   "detected_at": "2026-12-22 10:58:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Buducnost-Voli-Podgorica-at-Neptunas/527399"
-  },
-  {
    "detail": "Euroleague Fenerbahce Beko 90, Besiktas Icrypex 71",
    "detected_at": "2026-12-22 10:57:53",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Fenerbahce-Beko-at-Besiktas-Icrypex/526969"
-  },
-  {
-   "detail": "Eurocup KK Bosna 95, Bahcesehir Koleji 93",
-   "detected_at": "2026-12-22 10:28:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/KK-Bosna-at-Bahcesehir-Koleji/527403"
   },
   {
    "detail": "Qatari QBL Al Ahli 106, Al Khor 73",
@@ -10401,12 +10401,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12769,
-   "last": "2026-12-22 07:13:44"
+   "count": 12770,
+   "last": "2026-12-22 16:01:30"
   },
   "SCORES": {
-   "count": 23257,
-   "last": "2026-12-22 15:39:00"
+   "count": 23256,
+   "last": "2026-12-22 16:02:45"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T15:52:21",
+ "generated_at": "2026-12-22T16:02:55",
  "total": 63551
 }
