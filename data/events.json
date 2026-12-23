@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA New Mexico 73, Boise State 61",
+   "detected_at": "2026-12-23 14:45:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654901"
+  },
+  {
    "detail": "Eurocup Lenovo Tenerife 89, Fraport Skyliners 76",
    "detected_at": "2026-12-23 13:57:48",
    "source": "SCORES",
@@ -10423,13 +10430,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Nate_Williams_(basketball,_born_1999)"
-  },
-  {
-   "detail": "Nate Williams (basketball, born 1999)  ~ league: B.League -> CBA",
-   "detected_at": "2026-12-17 14:02:44",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Nate_Williams_(basketball,_born_1999)"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 12:02:53"
   },
   "SCORES": {
-   "count": 23437,
-   "last": "2026-12-23 13:57:48"
+   "count": 23438,
+   "last": "2026-12-23 14:45:44"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T14:45:21",
- "total": 63802
+ "generated_at": "2026-12-23T14:47:29",
+ "total": 63803
 }
