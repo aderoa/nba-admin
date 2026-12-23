@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Matt Thomas (basketball)  ~ number: 21 -> 22",
+   "detected_at": "2026-12-23 06:59:28",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Matt_Thomas_(basketball)"
+  },
+  {
    "detail": "German Pro A + Yannik Zupfer → BBC Bayreuth",
    "detected_at": "2026-12-23 06:37:29",
    "source": "REALGM",
@@ -10389,13 +10396,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Joventut-Badalona-at-Telekom-Baskets-Bonn/534196"
-  },
-  {
-   "detail": "Basketball Champions League Europe ~ MOVED Mychael Paulo → Telekom Baskets Bonn (from Dragons Rhoendorf)",
-   "detected_at": "2026-12-17 08:17:07",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10436,14 +10436,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11536,
-   "last": "2026-12-23 05:48:26"
+   "count": 11537,
+   "last": "2026-12-23 06:59:28"
   },
   "WIKIWATCH": {
    "count": 780,
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T06:50:26",
- "total": 63714
+ "generated_at": "2026-12-23T06:59:32",
+ "total": 63715
 }
