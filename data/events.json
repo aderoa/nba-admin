@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Cal State Northridge 90, North Dakota State 74",
+   "detected_at": "2026-12-22 21:00:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651762"
+  },
+  {
    "detail": "French LNB Pro B Champagne Chalons Reims CB 94, STB Le Havre 84",
    "detected_at": "2026-12-22 20:37:26",
    "source": "SCORES",
@@ -10382,12 +10389,6 @@
    "detected_at": "2026-12-17 08:04:42",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-16  Recalled: Drew Peterson (Bulls)",
-   "detected_at": "2026-12-17 08:04:42",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
   }
  ],
  "feeds": {
@@ -10416,8 +10417,8 @@
    "last": "2026-12-22 16:01:30"
   },
   "SCORES": {
-   "count": 23326,
-   "last": "2026-12-22 20:37:26"
+   "count": 23327,
+   "last": "2026-12-22 21:00:57"
   },
   "SHEETS": {
    "count": 5492,
@@ -10436,6 +10437,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T20:59:25",
- "total": 63623
+ "generated_at": "2026-12-22T21:01:26",
+ "total": 63624
 }
