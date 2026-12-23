@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DAL 128, GSW 118",
+   "detected_at": "2026-12-22 22:20:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600422"
+  },
+  {
    "detail": "NCAA Washington State 65, Eastern Washington 59",
    "detected_at": "2026-12-22 22:16:06",
    "source": "SCORES",
@@ -10395,13 +10402,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Elias_Valtonen"
-  },
-  {
-   "detail": "Elias Valtonen  ~ CAREER  + 2026–present Andorra",
-   "detected_at": "2026-12-17 08:11:48",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Elias_Valtonen"
   }
  ],
  "feeds": {
@@ -10430,8 +10430,8 @@
    "last": "2026-12-22 21:42:43"
   },
   "SCORES": {
-   "count": 23337,
-   "last": "2026-12-22 22:16:06"
+   "count": 23338,
+   "last": "2026-12-22 22:20:21"
   },
   "SHEETS": {
    "count": 5492,
@@ -10450,6 +10450,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T22:19:44",
- "total": 63639
+ "generated_at": "2026-12-22T22:28:30",
+ "total": 63640
 }
