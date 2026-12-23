@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Eurocup Siauliai 87, Turk Telekom 84",
+   "detected_at": "2026-12-23 10:43:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Turk-Telekom-at-Siauliai/527395"
+  },
+  {
    "detail": "Euroleague Dubai 73, Panathinaikos 70",
    "detected_at": "2026-12-23 10:12:47",
    "source": "SCORES",
@@ -10389,13 +10396,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Randers-Cimbria-at-BK-Vejen/531741"
-  },
-  {
-   "detail": "Danish Basketligaen + Marcus Andersen → BK Vejen",
-   "detected_at": "2026-12-17 08:18:00",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10424,8 +10424,8 @@
    "last": "2026-12-23 06:37:29"
   },
   "SCORES": {
-   "count": 23390,
-   "last": "2026-12-23 10:12:47"
+   "count": 23391,
+   "last": "2026-12-23 10:43:09"
   },
   "SHEETS": {
    "count": 5492,
@@ -10444,6 +10444,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T10:42:50",
- "total": 63720
+ "generated_at": "2026-12-23T10:51:30",
+ "total": 63721
 }
