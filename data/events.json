@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Samford 78, Chattanooga 74",
+   "detected_at": "2026-12-22 18:00:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652808"
+  },
+  {
    "detail": "NCAA Rhode Island 67, Buffalo 59",
    "detected_at": "2026-12-22 17:30:53",
    "source": "SCORES",
@@ -10370,13 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Toccoa-Falls-at-The-Citadel/543128"
-  },
-  {
-   "detail": "NCAA Queens University 76, UNC Asheville 58",
-   "detected_at": "2026-12-16 20:11:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/UNC-Asheville-at-Queens-University/541175"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 16:01:30"
   },
   "SCORES": {
-   "count": 23283,
-   "last": "2026-12-22 17:30:53"
+   "count": 23284,
+   "last": "2026-12-22 18:00:53"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T17:59:25",
- "total": 63579
+ "generated_at": "2026-12-22T18:01:22",
+ "total": 63580
 }
