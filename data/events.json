@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA Georgia Tech 84, Longwood 74",
+   "detected_at": "2026-12-22 19:16:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653315"
+  },
+  {
+   "detail": "NCAA George Mason 77, Bryant 63",
+   "detected_at": "2026-12-22 19:16:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655153"
+  },
+  {
+   "detail": "NCAA Stanford 72, St Thomas 59",
+   "detected_at": "2026-12-22 19:16:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653923"
+  },
+  {
+   "detail": "NCAA Memphis 102, Little Rock 67",
+   "detected_at": "2026-12-22 19:16:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654620"
+  },
+  {
    "detail": "NBA WAS 109, TOR 102",
    "detected_at": "2026-12-22 18:53:52",
    "source": "SCORES",
@@ -10355,31 +10383,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Aaron_Gordon"
-  },
-  {
-   "detail": "NBA LAL 121, MIN 118",
-   "detected_at": "2026-12-16 21:54:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600380"
-  },
-  {
-   "detail": "2026-12-17  Denver Nuggets received forward Rui Hachimura from LA Clippers.",
-   "detected_at": "2026-12-16 21:19:49",
-   "source": "TRANSACTIONS",
-   "type": "Trade"
-  },
-  {
-   "detail": "2026-12-17  Denver Nuggets received forward Derrick Jones Jr. from LA Clippers.",
-   "detected_at": "2026-12-16 21:19:49",
-   "source": "TRANSACTIONS",
-   "type": "Trade"
-  },
-  {
-   "detail": "2026-12-17  Denver Nuggets received guard Kris Dunn from LA Clippers.",
-   "detected_at": "2026-12-16 21:19:49",
-   "source": "TRANSACTIONS",
-   "type": "Trade"
   }
  ],
  "feeds": {
@@ -10408,8 +10411,8 @@
    "last": "2026-12-22 16:01:30"
   },
   "SCORES": {
-   "count": 23296,
-   "last": "2026-12-22 18:53:52"
+   "count": 23300,
+   "last": "2026-12-22 19:16:08"
   },
   "SHEETS": {
    "count": 5492,
@@ -10428,6 +10431,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T19:15:26",
- "total": 63592
+ "generated_at": "2026-12-22T19:17:25",
+ "total": 63596
 }
