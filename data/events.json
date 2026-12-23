@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Wagner 71, NJIT 69",
+   "detected_at": "2026-12-23 12:15:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656346"
+  },
+  {
    "detail": "Eurocup PAOK BC 81, Ratiopharm Ulm 77",
    "detected_at": "2026-12-23 12:13:16",
    "source": "SCORES",
@@ -10405,12 +10412,6 @@
    "detected_at": "2026-12-17 08:24:36",
    "source": "SHEETS",
    "type": "ADDED"
-  },
-  {
-   "detail": "LAC  - REMOVED Hachimura, Rui",
-   "detected_at": "2026-12-17 08:24:36",
-   "source": "SHEETS",
-   "type": "REMOVED"
   }
  ],
  "feeds": {
@@ -10439,8 +10440,8 @@
    "last": "2026-12-23 12:02:53"
   },
   "SCORES": {
-   "count": 23421,
-   "last": "2026-12-23 12:13:16"
+   "count": 23422,
+   "last": "2026-12-23 12:15:44"
   },
   "SHEETS": {
    "count": 5492,
@@ -10459,6 +10460,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T12:15:27",
- "total": 63761
+ "generated_at": "2026-12-23T12:24:22",
+ "total": 63762
 }
