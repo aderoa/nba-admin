@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Grayson Allen  ~ weight_lb: 198 -> 218",
+   "detected_at": "2026-12-23 10:05:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Grayson_Allen"
+  },
+  {
    "detail": "EASL Ryukyu Golden Kings 92, Hong Kong Eastern 85",
    "detected_at": "2026-12-23 08:10:50",
    "source": "SCORES",
@@ -10389,13 +10396,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/BMS-Herlev-Wolfpack-at-Copenhagen-Basketball/531740"
-  },
-  {
-   "detail": "VTB United League UNICS Kazan 97, Samara 64",
-   "detected_at": "2026-12-17 08:17:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Samara-at-UNICS-Kazan/533346"
   }
  ],
  "feeds": {
@@ -10436,14 +10436,14 @@
    "last": "2026-12-20 13:22:14"
   },
   "WIKI": {
-   "count": 11537,
-   "last": "2026-12-23 06:59:28"
+   "count": 11538,
+   "last": "2026-12-23 10:05:25"
   },
   "WIKIWATCH": {
    "count": 780,
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T09:56:01",
- "total": 63718
+ "generated_at": "2026-12-23T10:05:33",
+ "total": 63719
 }
