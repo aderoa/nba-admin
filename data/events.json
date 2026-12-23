@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Portland 83, Long Beach State 75",
+   "detected_at": "2026-12-22 16:16:01",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653426"
+  },
+  {
    "detail": "NCAA Montana State 115, Northwest WA 50",
    "detected_at": "2026-12-22 16:08:56",
    "source": "SCORES",
@@ -10370,13 +10377,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Charleston-Southern-at-North-Florida/532546"
-  },
-  {
-   "detail": "NCAA Ohio 83, Ball State 78",
-   "detected_at": "2026-12-16 20:09:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-16/Ohio-at-Ball-State/532020"
   }
  ],
  "feeds": {
@@ -10405,8 +10405,8 @@
    "last": "2026-12-22 16:01:30"
   },
   "SCORES": {
-   "count": 23267,
-   "last": "2026-12-22 16:08:56"
+   "count": 23268,
+   "last": "2026-12-22 16:16:01"
   },
   "SHEETS": {
    "count": 5492,
@@ -10425,6 +10425,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-22T16:15:45",
- "total": 63562
+ "generated_at": "2026-12-22T16:24:28",
+ "total": 63563
 }
