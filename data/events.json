@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA CHA 129, ORL 114",
+   "detected_at": "2026-12-23 18:54:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600424"
+  },
+  {
+   "detail": "NBA CLE 125, WAS 112",
+   "detected_at": "2026-12-23 18:54:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600425"
+  },
+  {
    "detail": "NBA ATL 129, DET 102",
    "detected_at": "2026-12-23 18:39:53",
    "source": "SCORES",
@@ -10416,20 +10430,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Bobby_Portis"
-  },
-  {
-   "detail": "Tazé Moore  ~ team: Nanjing Monkey Kings -> Free agent",
-   "detected_at": "2026-12-17 16:46:38",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
-  },
-  {
-   "detail": "Tazé Moore  ~ league: CBA -> -",
-   "detected_at": "2026-12-17 16:46:38",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 18:19:49"
   },
   "SCORES": {
-   "count": 23451,
-   "last": "2026-12-23 18:39:53"
+   "count": 23453,
+   "last": "2026-12-23 18:54:16"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T18:50:40",
- "total": 63831
+ "generated_at": "2026-12-23T18:59:28",
+ "total": 63833
 }
