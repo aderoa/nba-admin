@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DAL 117, SAC 111",
+   "detected_at": "2026-12-23 22:11:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600436"
+  },
+  {
    "detail": "Ante Tomić (basketball)  ~ league: Liga ACB -> Liga ACB Basketball Champions League",
    "detected_at": "2026-12-23 22:04:27",
    "source": "WIKI",
@@ -10423,13 +10430,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951461/boxscore"
-  },
-  {
-   "detail": "Malaysian Major Basketball League NS Matrix Deers 87, KL Titans 64",
-   "detected_at": "2026-12-17 19:11:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951463/boxscore"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 21:31:45"
   },
   "SCORES": {
-   "count": 23472,
-   "last": "2026-12-23 21:50:27"
+   "count": 23473,
+   "last": "2026-12-23 22:11:16"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T22:09:29",
- "total": 63860
+ "generated_at": "2026-12-23T22:11:35",
+ "total": 63861
 }
