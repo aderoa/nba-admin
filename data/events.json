@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA New Mexico 73, Boise State 61",
+   "detected_at": "2026-12-24 01:53:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/New-Mexico-at-Boise-State/544560"
+  },
+  {
+   "detail": "NCAA Ohio 92, Robert Morris 74",
+   "detected_at": "2026-12-24 01:53:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/Ohio-at-Robert-Morris/544506"
+  },
+  {
+   "detail": "NCAA Wagner 71, NJIT 69",
+   "detected_at": "2026-12-24 01:53:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/NJIT-at-Wagner/540316"
+  },
+  {
+   "detail": "NCAA Marquette 80, Butler 77",
+   "detected_at": "2026-12-24 01:53:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/Marquette-at-Butler/540320"
+  },
+  {
+   "detail": "NCAA Santa Clara 100, Oregon State 85",
+   "detected_at": "2026-12-24 01:53:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/Santa-Clara-at-Oregon-State/538063"
+  },
+  {
+   "detail": "NCAA UConn 87, Georgetown 63",
+   "detected_at": "2026-12-24 01:52:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/Georgetown-at-UConn/540318"
+  },
+  {
+   "detail": "VTB Youth United League Tsmoki Minsk III 81, Lokomotiv Kuban 2 65",
+   "detected_at": "2026-12-24 01:52:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Lokomotiv-Kuban-2-at-Tsmoki-Minsk-III/543497"
+  },
+  {
+   "detail": "VTB Youth United League ~ RETURN Stanislav Kozel → Tsmoki Minsk III (from Tsmoki Minsk)",
+   "detected_at": "2026-12-24 01:52:23",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
    "detail": "NBA LAC 114, GSW 109",
    "detected_at": "2026-12-23 22:27:36",
    "source": "SCORES",
@@ -386,13 +442,6 @@
    "url": ""
   },
   {
-   "detail": "NCAA Marquette 80, Butler 77",
-   "detected_at": "2026-12-23 17:15:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652352"
-  },
-  {
    "detail": "Matic Rebec  ~ league: Premijer liga FIBA Europe Cup -> Premijer liga",
    "detected_at": "2026-12-23 15:53:25",
    "source": "WIKI",
@@ -405,13 +454,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Chevez_Goodwin"
-  },
-  {
-   "detail": "NCAA UConn 87, Georgetown 63",
-   "detected_at": "2026-12-23 15:15:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651372"
   },
   {
    "detail": "Israeli BSL Hapoel Eilat 92, Hapoel Tel Aviv 85",
@@ -461,13 +503,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Jordan_Adams_(basketball,_born_1994)"
-  },
-  {
-   "detail": "NCAA New Mexico 73, Boise State 61",
-   "detected_at": "2026-12-23 14:45:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654901"
   },
   {
    "detail": "Euroleague AX Armani Exchange Milan 103, Paris Basketball 94",
@@ -638,13 +673,6 @@
    "url": "https://en.wikipedia.org/wiki/Abdoulaye_N'Doye"
   },
   {
-   "detail": "NCAA Ohio 92, Robert Morris 74",
-   "detected_at": "2026-12-23 13:15:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655618"
-  },
-  {
    "detail": "Adriatic League 2 Zlatibor Cajetina 98, KK Cedevita Junior Zagreb 63",
    "detected_at": "2026-12-23 13:13:23",
    "source": "SCORES",
@@ -720,13 +748,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
-  },
-  {
-   "detail": "NCAA Wagner 71, NJIT 69",
-   "detected_at": "2026-12-23 12:15:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656346"
   },
   {
    "detail": "Euroleague Valencia Basket 96, Zalgiris 89",
@@ -10409,27 +10430,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951453/boxscore"
-  },
-  {
-   "detail": "Malaysian Major Basketball League Selangor Hornbills 84, Penang Sunrise Youngsters 70",
-   "detected_at": "2026-12-17 19:11:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951455/boxscore"
-  },
-  {
-   "detail": "Malaysian Major Basketball League NS Matrix Deers 104, Penang Sunrise Youngsters 84",
-   "detected_at": "2026-12-17 19:11:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951457/boxscore"
-  },
-  {
-   "detail": "Malaysian Major Basketball League Johor Southern Tigers 86, Selangor Hornbills 77",
-   "detected_at": "2026-12-17 19:11:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951459/boxscore"
   }
  ],
  "feeds": {
@@ -10454,12 +10454,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12805,
-   "last": "2026-12-23 21:31:45"
+   "count": 12806,
+   "last": "2026-12-24 01:52:23"
   },
   "SCORES": {
-   "count": 23474,
-   "last": "2026-12-23 22:27:36"
+   "count": 23476,
+   "last": "2026-12-24 01:53:33"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-24T01:43:23",
- "total": 63862
+ "generated_at": "2026-12-24T01:53:40",
+ "total": 63865
 }
