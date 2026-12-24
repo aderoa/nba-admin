@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NBA BOS 107, POR 104",
+   "detected_at": "2026-12-23 19:52:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600426"
+  },
+  {
+   "detail": "NBA MEM 141, TOR 104",
+   "detected_at": "2026-12-23 19:52:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600431"
+  },
+  {
+   "detail": "NBA MIN 104, MIL 96",
+   "detected_at": "2026-12-23 19:52:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600432"
+  },
+  {
+   "detail": "NBA OKC 108, NOP 98",
+   "detected_at": "2026-12-23 19:52:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600433"
+  },
+  {
    "detail": "NBA SAS 94, BKN 90",
    "detected_at": "2026-12-23 19:25:59",
    "source": "SCORES",
@@ -10402,34 +10430,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Siauliai-at-U-Banca-Transilvania-Cluj-Napoca/527304"
-  },
-  {
-   "detail": "Finnish Korisliiga Kipina 113, Nilan Bisons 77",
-   "detected_at": "2026-12-17 17:48:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Nilan-Bisons-at-Kipina/537420"
-  },
-  {
-   "detail": "Icelandic Premier League KR 115, Stjarnan 94",
-   "detected_at": "2026-12-17 17:03:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Icelandic Premier League Alftanes 95, Sindri 81",
-   "detected_at": "2026-12-17 17:03:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Icelandic Premier League Hottur 98, Armann 86",
-   "detected_at": "2026-12-17 17:03:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 19:23:02"
   },
   "SCORES": {
-   "count": 23463,
-   "last": "2026-12-23 19:25:59"
+   "count": 23467,
+   "last": "2026-12-23 19:52:36"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T19:52:26",
- "total": 63846
+ "generated_at": "2026-12-23T19:54:26",
+ "total": 63850
 }
