@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA CHI 143, MIA 110",
+   "detected_at": "2026-12-23 19:09:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600428"
+  },
+  {
    "detail": "NBA CHA 129, ORL 114",
    "detected_at": "2026-12-23 18:54:16",
    "source": "SCORES",
@@ -10423,13 +10430,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://tunisiabasket.com/match/up-fa3a13d907ab5b69"
-  },
-  {
-   "detail": "Bobby Portis  ~ height_in: 9 -> 10",
-   "detected_at": "2026-12-17 16:46:38",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Bobby_Portis"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 18:19:49"
   },
   "SCORES": {
-   "count": 23453,
-   "last": "2026-12-23 18:54:16"
+   "count": 23454,
+   "last": "2026-12-23 19:09:24"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T19:07:45",
- "total": 63833
+ "generated_at": "2026-12-23T19:09:26",
+ "total": 63834
 }
