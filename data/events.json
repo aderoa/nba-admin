@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "French LNB Pro B ADA Blois Basket 83, Caen Basket Calvados 80",
+   "detected_at": "2026-12-23 21:31:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/ADA-Blois-Basket-at-Caen-Basket-Calvados/537951"
+  },
+  {
+   "detail": "French LNB Pro B + Noah Kabeya → ADA Blois Basket",
+   "detected_at": "2026-12-23 21:31:45",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French LNB Pro B + Marcellus Ealington → Caen Basket Calvados",
+   "detected_at": "2026-12-23 21:31:45",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "French NM1 SO Maritime Boulogne 86, Saint Vallier 62",
+   "detected_at": "2026-12-23 21:31:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Saint-Vallier-at-SO-Maritime-Boulogne/535816"
+  },
+  {
+   "detail": "German Pro A PS Karlsruhe Lions 83, SBB Baskets Wolmirstedt 67",
+   "detected_at": "2026-12-23 21:31:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/SBB-Baskets-Wolmirstedt-at-PS-Karlsruhe-Lions/528206"
+  },
+  {
    "detail": "NBA IND 111, PHX 82",
    "detected_at": "2026-12-23 20:40:10",
    "source": "SCORES",
@@ -10395,41 +10430,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Judson-at-IU-Indy/540275"
-  },
-  {
-   "detail": "NCAA Murray State 95, Illinois State 69",
-   "detected_at": "2026-12-17 18:52:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Illinois-State-at-Murray-State/541548"
-  },
-  {
-   "detail": "NBA POR 108, IND 100",
-   "detected_at": "2026-12-17 18:43:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600381"
-  },
-  {
-   "detail": "NBA PHI 111, DAL 108",
-   "detected_at": "2026-12-17 18:43:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600382"
-  },
-  {
-   "detail": "Swiss LNA Lugano Tigers 83, Zurich 70",
-   "detected_at": "2026-12-17 17:49:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Zurich-at-Lugano-Tigers/534399"
-  },
-  {
-   "detail": "Eurocup JL Bourg en Bresse 91, Neptunas 84",
-   "detected_at": "2026-12-17 17:49:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-16/Neptunas-at-JL-Bourg-en-Bresse/527300"
   }
  ],
  "feeds": {
@@ -10454,12 +10454,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12803,
-   "last": "2026-12-23 19:23:02"
+   "count": 12805,
+   "last": "2026-12-23 21:31:45"
   },
   "SCORES": {
-   "count": 23468,
-   "last": "2026-12-23 20:40:10"
+   "count": 23471,
+   "last": "2026-12-23 21:31:49"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T21:29:23",
- "total": 63851
+ "generated_at": "2026-12-23T21:32:27",
+ "total": 63856
 }
