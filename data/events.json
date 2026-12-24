@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA LAC 114, GSW 109",
+   "detected_at": "2026-12-23 22:27:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600437"
+  },
+  {
    "detail": "NBA DAL 117, SAC 111",
    "detected_at": "2026-12-23 22:11:16",
    "source": "SCORES",
@@ -10423,13 +10430,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951459/boxscore"
-  },
-  {
-   "detail": "Malaysian Major Basketball League Johor Southern Tigers 96, Selangor Hornbills 85",
-   "detected_at": "2026-12-17 19:11:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951461/boxscore"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 21:31:45"
   },
   "SCORES": {
-   "count": 23473,
-   "last": "2026-12-23 22:11:16"
+   "count": 23474,
+   "last": "2026-12-23 22:27:36"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T22:27:32",
- "total": 63861
+ "generated_at": "2026-12-23T22:29:31",
+ "total": 63862
 }
