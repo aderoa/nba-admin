@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "detail": "2026-12-24  Chicago Bulls waived forward Drew Peterson.",
+   "detected_at": "2026-12-24 15:26:58",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
    "detail": "Adriatic League 2 KK Vojvodina Novi Sad 82, KK Mornar 53",
    "detected_at": "2026-12-24 13:13:48",
    "source": "SCORES",
@@ -10438,13 +10444,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Johnny_Berhanemeskel"
-  },
-  {
-   "detail": "G League Sioux Falls Skyforce 132, Iowa Wolves 119",
-   "detected_at": "2026-12-18 09:06:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10481,8 +10480,8 @@
    "last": "2026-12-22 07:17:19"
   },
   "TRANSACTIONS": {
-   "count": 747,
-   "last": "2026-12-20 13:22:14"
+   "count": 748,
+   "last": "2026-12-24 15:26:58"
   },
   "WIKI": {
    "count": 11593,
@@ -10493,6 +10492,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-24T15:24:25",
- "total": 63931
+ "generated_at": "2026-12-24T15:27:40",
+ "total": 63932
 }
