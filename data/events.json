@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA ATL 129, DET 102",
+   "detected_at": "2026-12-23 18:39:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600423"
+  },
+  {
    "detail": "Eurocup Lenovo Tenerife 89, Fraport Skyliners 76",
    "detected_at": "2026-12-23 18:20:08",
    "source": "SCORES",
@@ -10423,13 +10430,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
-  },
-  {
-   "detail": "Tazé Moore  ~ number: 4 -> -",
-   "detected_at": "2026-12-17 16:46:38",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 18:19:49"
   },
   "SCORES": {
-   "count": 23450,
-   "last": "2026-12-23 18:20:08"
+   "count": 23451,
+   "last": "2026-12-23 18:39:53"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T18:39:43",
- "total": 63830
+ "generated_at": "2026-12-23T18:40:44",
+ "total": 63831
 }
