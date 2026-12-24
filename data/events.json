@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NBA SAS 94, BKN 90",
+   "detected_at": "2026-12-23 19:25:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600427"
+  },
+  {
+   "detail": "NBA UTA 127, NYK 114",
+   "detected_at": "2026-12-23 19:25:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600429"
+  },
+  {
+   "detail": "NBA HOU 124, PHI 97",
+   "detected_at": "2026-12-23 19:25:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600430"
+  },
+  {
    "detail": "Spanish Liga U Joventut Liga U 100, Valencia Liga U 76",
    "detected_at": "2026-12-23 19:23:08",
    "source": "SCORES",
@@ -10409,27 +10430,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "Icelandic Premier League Njardvik 108, IR 91",
-   "detected_at": "2026-12-17 17:03:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Tunisian Pro A JS Menzah 73, US Ansar 42",
-   "detected_at": "2026-12-17 16:52:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://tunisiabasket.com/match/board-j1-jsm-usa"
-  },
-  {
-   "detail": "Tunisian Pro A Stade Nabeulien 81, ES Goulette 77",
-   "detected_at": "2026-12-17 16:52:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://tunisiabasket.com/match/board-j2-sn-esg"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 19:23:02"
   },
   "SCORES": {
-   "count": 23460,
-   "last": "2026-12-23 19:23:08"
+   "count": 23463,
+   "last": "2026-12-23 19:25:59"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T19:23:49",
- "total": 63843
+ "generated_at": "2026-12-23T19:26:29",
+ "total": 63846
 }
