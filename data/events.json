@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Adriatic League 2 ABS Primorje 1945 79, Basket Zivinice 76",
+   "detected_at": "2026-12-24 11:13:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://druga.aba-liga.com/match-live/31/26/2"
+  },
+  {
    "detail": "Qatari QBL Al Rayyan 107, Qatar Club 98",
    "detected_at": "2026-12-24 10:51:47",
    "source": "SCORES",
@@ -10426,12 +10433,6 @@
    "detected_at": "2026-12-18 09:05:26",
    "source": "GLEAGUE",
    "type": "Waived/Buyout"
-  },
-  {
-   "detail": "2026-12-17  Acquired from Player Pool: Cameron Smith (Spurs)",
-   "detected_at": "2026-12-18 09:05:26",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10460,8 +10461,8 @@
    "last": "2026-12-24 05:16:42"
   },
   "SCORES": {
-   "count": 23502,
-   "last": "2026-12-24 10:51:47"
+   "count": 23503,
+   "last": "2026-12-24 11:13:34"
   },
   "SHEETS": {
    "count": 5492,
@@ -10480,6 +10481,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-24T11:12:51",
- "total": 63918
+ "generated_at": "2026-12-24T11:14:48",
+ "total": 63919
 }
