@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DEN 132, LAL 110",
+   "detected_at": "2026-12-23 21:50:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600435"
+  },
+  {
    "detail": "French LNB Pro B ADA Blois Basket 83, Caen Basket Calvados 80",
    "detected_at": "2026-12-23 21:31:49",
    "source": "SCORES",
@@ -10423,13 +10430,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951468/boxscore"
-  },
-  {
-   "detail": "NCAA IU Indy 122, Judson 61",
-   "detected_at": "2026-12-17 18:52:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-17/Judson-at-IU-Indy/540275"
   }
  ],
  "feeds": {
@@ -10458,8 +10458,8 @@
    "last": "2026-12-23 21:31:45"
   },
   "SCORES": {
-   "count": 23471,
-   "last": "2026-12-23 21:31:49"
+   "count": 23472,
+   "last": "2026-12-23 21:50:27"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T21:50:11",
- "total": 63856
+ "generated_at": "2026-12-23T21:52:21",
+ "total": 63857
 }
