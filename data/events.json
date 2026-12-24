@@ -1,6 +1,146 @@
 {
  "events": [
   {
+   "detail": "Eurocup Lenovo Tenerife 89, Fraport Skyliners 76",
+   "detected_at": "2026-12-23 18:20:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Fraport-Skyliners-at-Lenovo-Tenerife/527393"
+  },
+  {
+   "detail": "Eurocup London Lions 81, U Banca Transilvania Cluj Napoca 79",
+   "detected_at": "2026-12-23 18:20:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/U-Banca-Transilvania-Cluj-Napoca-at-London-Lions/527394"
+  },
+  {
+   "detail": "French Jeep Elite JDA Dijon Basket 100, Chorale Roanne Basket 72",
+   "detected_at": "2026-12-23 18:19:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Chorale-Roanne-Basket-at-JDA-Dijon-Basket/538660"
+  },
+  {
+   "detail": "French Jeep Elite ~ MOVED Ludjian Monrazel → Chorale Roanne Basket (from Espoirs Roanne)",
+   "detected_at": "2026-12-23 18:19:49",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "French Jeep Elite ~ RETURN Anthony Bria → Chorale Roanne Basket (from Espoirs Roanne)",
+   "detected_at": "2026-12-23 18:19:49",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "French Jeep Elite ~ RETURN Karl Chris Zamatta → JDA Dijon Basket (from Espoirs Dijon)",
+   "detected_at": "2026-12-23 18:19:49",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "French Jeep Elite ~ RETURN Emrys Dadeke → JDA Dijon Basket (from Espoirs Dijon)",
+   "detected_at": "2026-12-23 18:19:49",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "French Jeep Elite CSP Limoges 87, BCM Gravelines 77",
+   "detected_at": "2026-12-23 18:19:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/BCM-Gravelines-at-CSP-Limoges/538661"
+  },
+  {
+   "detail": "French Jeep Elite ~ MOVED Cesar Thenawha Nougha → BCM Gravelines (from Espoirs Gravelines Dunkerque)",
+   "detected_at": "2026-12-23 18:19:41",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Eurocup Umana Venezia 86, Maxima Roma 79",
+   "detected_at": "2026-12-23 18:19:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Maxima-Roma-at-Umana-Venezia/527396"
+  },
+  {
+   "detail": "Eurocup Le Mans Sarthe Basket 83, KK Cedevita Olimpija Ljubljana 60",
+   "detected_at": "2026-12-23 18:19:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/KK-Cedevita-Olimpija-Ljubljana-at-Le-Mans-Sarthe-Basket/527391"
+  },
+  {
+   "detail": "German Pro A VfL SparkassenStars Bochum 80, Nurnberg Falcons BC 67",
+   "detected_at": "2026-12-23 18:19:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/VfL-SparkassenStars-Bochum-at-Nurnberg-Falcons-BC/546907"
+  },
+  {
+   "detail": "German Pro A ~ RETURN Dyami Janeck → VfL SparkassenStars Bochum (from EN Baskets Schwelm)",
+   "detected_at": "2026-12-23 18:19:19",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "German Pro A ~ MOVED Nino Neubert → Nurnberg Falcons BC (from Veolia Towers Hamburg Youth)",
+   "detected_at": "2026-12-23 18:19:19",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "German Pro A Walter Tigers Tubingen 96, BBC Bayreuth 84",
+   "detected_at": "2026-12-23 18:19:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/BBC-Bayreuth-at-Walter-Tigers-Tubingen/528204"
+  },
+  {
+   "detail": "Eurocup PAOK BC 81, Ratiopharm Ulm 77",
+   "detected_at": "2026-12-23 18:19:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/PAOK-BC-at-Ratiopharm-Ulm/527404"
+  },
+  {
+   "detail": "Eurocup ~ RETURN Lucas Fischer → Ratiopharm Ulm (from Orange Academy Ratiopharm)",
+   "detected_at": "2026-12-23 18:19:06",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Eurocup Tofas SC 92, Napoli Basket 87",
+   "detected_at": "2026-12-23 18:19:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Napoli-Basket-at-Tofas-SC/527400"
+  },
+  {
+   "detail": "Eurocup Hapoel Bank Yahav Jerusalem 75, Rigas Zelli 58",
+   "detected_at": "2026-12-23 18:18:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Hapoel-Bank-Yahav-Jerusalem-at-Rigas-Zelli/527392"
+  },
+  {
+   "detail": "Eurocup Siauliai 87, Turk Telekom 84",
+   "detected_at": "2026-12-23 18:18:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Turk-Telekom-at-Siauliai/527395"
+  },
+  {
    "detail": "BNXT League Proximus Spirou Charleroi 86, HUBO Limburg United 76",
    "detected_at": "2026-12-23 17:17:52",
    "source": "SCORES",
@@ -104,20 +244,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6654901"
-  },
-  {
-   "detail": "Eurocup Lenovo Tenerife 89, Fraport Skyliners 76",
-   "detected_at": "2026-12-23 13:57:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Fraport-Skyliners-at-Lenovo-Tenerife/527393"
-  },
-  {
-   "detail": "Eurocup London Lions 81, U Banca Transilvania Cluj Napoca 79",
-   "detected_at": "2026-12-23 13:57:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/U-Banca-Transilvania-Cluj-Napoca-at-London-Lions/527394"
   },
   {
    "detail": "Euroleague AX Armani Exchange Milan 103, Paris Basketball 94",
@@ -309,20 +435,6 @@
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Anadolu-Efes-at-Maccabi-FOX-Tel-Aviv/526977"
   },
   {
-   "detail": "Eurocup Le Mans Sarthe Basket 83, KK Cedevita Olimpija Ljubljana 60",
-   "detected_at": "2026-12-23 12:57:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/KK-Cedevita-Olimpija-Ljubljana-at-Le-Mans-Sarthe-Basket/527391"
-  },
-  {
-   "detail": "Eurocup Umana Venezia 86, Maxima Roma 79",
-   "detected_at": "2026-12-23 12:57:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Maxima-Roma-at-Umana-Venezia/527396"
-  },
-  {
    "detail": "Euroleague KK Crvena Zvezda 82, Baskonia 73",
    "detected_at": "2026-12-23 12:57:47",
    "source": "SCORES",
@@ -391,13 +503,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6656346"
-  },
-  {
-   "detail": "Eurocup PAOK BC 81, Ratiopharm Ulm 77",
-   "detected_at": "2026-12-23 12:13:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/PAOK-BC-at-Ratiopharm-Ulm/527404"
   },
   {
    "detail": "Euroleague Valencia Basket 96, Zalgiris 89",
@@ -547,13 +652,6 @@
    "url": ""
   },
   {
-   "detail": "Eurocup Tofas SC 92, Napoli Basket 87",
-   "detected_at": "2026-12-23 11:27:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Napoli-Basket-at-Tofas-SC/527400"
-  },
-  {
    "detail": "Basketball Champions League Europe Bilbao Basket 98, BC Igokea 93",
    "detected_at": "2026-12-23 10:58:22",
    "source": "SCORES",
@@ -671,13 +769,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Shenzhen-at-Tianjin-Ronggang/545512"
-  },
-  {
-   "detail": "Eurocup Siauliai 87, Turk Telekom 84",
-   "detected_at": "2026-12-23 10:43:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Turk-Telekom-at-Siauliai/527395"
   },
   {
    "detail": "Euroleague Dubai 73, Panathinaikos 70",
@@ -10339,97 +10430,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
-  },
-  {
-   "detail": "Tazé Moore  ~ CAREER  + 2026 Nanjing Monkey Kings",
-   "detected_at": "2026-12-17 16:46:38",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Taz%C3%A9_Moore"
-  },
-  {
-   "detail": "Eric Moreland  ~ team: Free agent -> Zhejiang Lions",
-   "detected_at": "2026-12-17 16:24:01",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Eric_Moreland"
-  },
-  {
-   "detail": "Eric Moreland  ~ league: - -> CBA",
-   "detected_at": "2026-12-17 16:24:01",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Eric_Moreland"
-  },
-  {
-   "detail": "Eric Moreland  ~ number: - -> 25",
-   "detected_at": "2026-12-17 16:24:01",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Eric_Moreland"
-  },
-  {
-   "detail": "Eric Moreland  ~ height_in: 11 -> 10",
-   "detected_at": "2026-12-17 16:24:01",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Eric_Moreland"
-  },
-  {
-   "detail": "Eric Moreland  ~ weight_lb: 240 -> 220",
-   "detected_at": "2026-12-17 16:24:01",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Eric_Moreland"
-  },
-  {
-   "detail": "Eric Moreland  ~ CAREER  + 2026–present Zhejiang Lions",
-   "detected_at": "2026-12-17 16:24:01",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Eric_Moreland"
-  },
-  {
-   "detail": "Landry Nnoko  ~ number: - -> 35",
-   "detected_at": "2026-12-17 16:24:01",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Landry_Nnoko"
-  },
-  {
-   "detail": "Saudi Basketball League ALKHALEEJ 70, MUDHAR 65",
-   "detected_at": "2026-12-17 16:05:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947408/boxscore"
-  },
-  {
-   "detail": "French LNB Espoirs Espoirs Le Mans 90, Espoirs Nanterre 71",
-   "detected_at": "2026-12-17 15:41:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Espoirs-Le-Mans-at-Espoirs-Nanterre/537649"
-  },
-  {
-   "detail": "French Jeep Elite Nanterre 92 96, Le Mans Sarthe Basket 89",
-   "detected_at": "2026-12-17 15:41:12",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Le-Mans-Sarthe-Basket-at-Nanterre-92/538664"
-  },
-  {
-   "detail": "Lebanese Division A Chabeb El Batroun 96, Atlas Ferzol 90",
-   "detected_at": "2026-12-17 15:41:05",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-17/Chabeb-El-Batroun-at-Atlas-Ferzol/546246"
-  },
-  {
-   "detail": "Bulgarian NBL + Olin Carter III → Euroins Cherno More",
-   "detected_at": "2026-12-17 15:40:54",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10454,12 +10454,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12792,
-   "last": "2026-12-23 17:17:33"
+   "count": 12800,
+   "last": "2026-12-23 18:19:49"
   },
   "SCORES": {
-   "count": 23445,
-   "last": "2026-12-23 17:17:52"
+   "count": 23450,
+   "last": "2026-12-23 18:20:08"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T18:17:25",
- "total": 63817
+ "generated_at": "2026-12-23T18:20:50",
+ "total": 63830
 }
