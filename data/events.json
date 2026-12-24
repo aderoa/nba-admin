@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Adriatic League 2 KK Vojvodina Novi Sad 82, KK Mornar 53",
+   "detected_at": "2026-12-24 13:13:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://druga.aba-liga.com/match-live/26/26/2"
+  },
+  {
    "detail": "Kamar Baldwin  ~ league: Israeli Premier League EuroLeague -> Ligat HaAl EuroLeague",
    "detected_at": "2026-12-24 13:01:26",
    "source": "WIKI",
@@ -10438,12 +10445,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "2026-12-16  Waived: Cameron Smith (Spurs)",
-   "detected_at": "2026-12-18 09:05:26",
-   "source": "GLEAGUE",
-   "type": "Waived/Buyout"
   }
  ],
  "feeds": {
@@ -10472,8 +10473,8 @@
    "last": "2026-12-24 11:55:25"
   },
   "SCORES": {
-   "count": 23511,
-   "last": "2026-12-24 11:55:53"
+   "count": 23512,
+   "last": "2026-12-24 13:13:48"
   },
   "SHEETS": {
    "count": 5492,
@@ -10492,6 +10493,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-24T13:12:54",
- "total": 63930
+ "generated_at": "2026-12-24T13:14:50",
+ "total": 63931
 }
