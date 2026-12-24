@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "BNXT League Proximus Spirou Charleroi 86, HUBO Limburg United 76",
+   "detected_at": "2026-12-23 17:17:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/HUBO-Limburg-United-at-Proximus-Spirou-Charleroi/528014"
+  },
+  {
+   "detail": "BNXT League Basic Fit Brussels Basketball 76, Rotterdam City Basketball 70",
+   "detected_at": "2026-12-23 17:17:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Rotterdam-City-Basketball-at-Basic-Fit-Brussels-Basketball/528015"
+  },
+  {
+   "detail": "BNXT League + Derek St. Hilaire → Basic Fit Brussels Basketball",
+   "detected_at": "2026-12-23 17:17:33",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "NCAA Marquette 80, Butler 77",
+   "detected_at": "2026-12-23 17:15:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652352"
+  },
+  {
    "detail": "Matic Rebec  ~ league: Premijer liga FIBA Europe Cup -> Premijer liga",
    "detected_at": "2026-12-23 15:53:25",
    "source": "WIKI",
@@ -10402,34 +10430,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Talen Horton-Tucker  ~ position: Shooting guard -> Point guard / shooting guard",
-   "detected_at": "2026-12-17 15:35:33",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Talen_Horton-Tucker"
-  },
-  {
-   "detail": "Talen Horton-Tucker  ~ 121522: position -> Shooting guard",
-   "detected_at": "2026-12-17 15:27:53",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Point guard / shooting guard"
-  },
-  {
-   "detail": "Mārtiņš Laksa  ~ CAREER  + 2026 Miasto Szkła Krosno",
-   "detected_at": "2026-12-17 14:50:22",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/M%C4%81rti%C5%86%C5%A1_Laksa"
-  },
-  {
-   "detail": "Mārtiņš Laksa  ~ CAREER  + 2026-present Álftanes",
-   "detected_at": "2026-12-17 14:50:22",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/M%C4%81rti%C5%86%C5%A1_Laksa"
   }
  ],
  "feeds": {
@@ -10454,12 +10454,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12791,
-   "last": "2026-12-23 12:02:53"
+   "count": 12792,
+   "last": "2026-12-23 17:17:33"
   },
   "SCORES": {
-   "count": 23442,
-   "last": "2026-12-23 15:15:44"
+   "count": 23445,
+   "last": "2026-12-23 17:17:52"
   },
   "SHEETS": {
    "count": 5492,
@@ -10478,6 +10478,6 @@
    "last": "2026-12-21 07:46:29"
   }
  },
- "generated_at": "2026-12-23T17:15:30",
- "total": 63813
+ "generated_at": "2026-12-23T17:18:48",
+ "total": 63817
 }
