@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Dwight Powell  ~ 9346: team -> Fenerbahçe",
+   "detected_at": "2026-12-25 12:40:27",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "Fenerbahçe Tarfin"
+  },
+  {
    "detail": "Stephen Zimmerman  ~ number: - -> 32",
    "detected_at": "2026-12-25 12:17:24",
    "source": "WIKI",
@@ -10437,13 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Saint-Chamond-NM1-at-AS-Loon-Plage-Basket/535809"
-  },
-  {
-   "detail": "French NM1 ~ RETURN Pape Moustapha Diop → Saint Chamond NM1 (from Saint Chamond Pro B)",
-   "detected_at": "2026-12-18 19:00:22",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10488,10 +10488,10 @@
    "last": "2026-12-25 12:17:24"
   },
   "WIKIWATCH": {
-   "count": 784,
-   "last": "2026-12-25 08:30:48"
+   "count": 785,
+   "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T12:40:20",
- "total": 64030
+ "generated_at": "2026-12-25T12:41:49",
+ "total": 64031
 }
