@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Taiwanese TPBL New Taipei CTBC DEA 99, Taoyuan Taiwan Beer Leopards 84",
+   "detected_at": "2026-12-25 06:34:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://tpbl.basketball/schedule/27577"
+  },
+  {
+   "detail": "Bosnian BiH Liga OKK Sloboda Tuzla 86, Promo Donji Vakuf 58",
+   "detected_at": "2026-12-25 06:34:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Promo-Donji-Vakuf-at-OKK-Sloboda-Tuzla/540995"
+  },
+  {
+   "detail": "Bosnian BiH Liga + Danis Odobasic → OKK Sloboda Tuzla",
+   "detected_at": "2026-12-25 06:33:59",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "BNXT League Heroes Den Bosch 94, ZZ Leiden 76",
+   "detected_at": "2026-12-25 06:33:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/ZZ-Leiden-at-Heroes-Den-Bosch/528013"
+  },
+  {
+   "detail": "BNXT League + Relja Varagic → Heroes Den Bosch",
+   "detected_at": "2026-12-25 06:33:52",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "South Korean KBL Jeonju KCC Egis 101, Wonju Dongbu Promy 84",
    "detected_at": "2026-12-25 06:33:40",
    "source": "SCORES",
@@ -349,13 +384,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/ABS/en/competition/50174/match/2969262/boxscore"
-  },
-  {
-   "detail": "BNXT League Heroes Den Bosch 94, ZZ Leiden 76",
-   "detected_at": "2026-12-24 20:03:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/ZZ-Leiden-at-Heroes-Den-Bosch/528013"
   },
   {
    "detail": "Czech NBL SLUNETA Usti nad Labem 87, Olomoucko Prostejov 69",
@@ -10416,34 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/MLP-Academics-Heidelberg-at-Gartenzaun24-Baskets-Paderborn/528191"
-  },
-  {
-   "detail": "German Pro A SBB Baskets Wolmirstedt 81, Walter Tigers Tubingen 78",
-   "detected_at": "2026-12-18 17:49:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Walter-Tigers-Tubingen-at-SBB-Baskets-Wolmirstedt/528192"
-  },
-  {
-   "detail": "German Pro B BBC Coburg 80, CATL Basketball Lowen 77",
-   "detected_at": "2026-12-18 17:49:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/CATL-Basketball-Lowen-at-BBC-Coburg/525759"
-  },
-  {
-   "detail": "BNXT League HUBO Limburg United 92, Telenet BC Oostende 72",
-   "detected_at": "2026-12-18 16:41:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Telenet-BC-Oostende-at-HUBO-Limburg-United/528008"
-  },
-  {
-   "detail": "French LNB Pro B Denain ASC Voltaire 82, Alliance Sport Alsace 78",
-   "detected_at": "2026-12-18 16:41:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Alliance-Sport-Alsace-at-Denain-ASC-Voltaire/537942"
   }
  ],
  "feeds": {
@@ -10468,12 +10468,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12812,
-   "last": "2026-12-24 11:55:25"
+   "count": 12814,
+   "last": "2026-12-25 06:33:59"
   },
   "SCORES": {
-   "count": 23571,
-   "last": "2026-12-25 06:33:40"
+   "count": 23573,
+   "last": "2026-12-25 06:34:12"
   },
   "SHEETS": {
    "count": 5492,
@@ -10492,6 +10492,6 @@
    "last": "2026-12-25 05:34:21"
   }
  },
- "generated_at": "2026-12-25T06:33:43",
- "total": 64004
+ "generated_at": "2026-12-25T06:35:42",
+ "total": 64008
 }
