@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA BOS 131, MIA 85",
+   "detected_at": "2026-12-25 14:12:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600011"
+  },
+  {
    "detail": "Chinese CBA Sichuan Blue Whales 97, Guangzhou Loong Lions 82",
    "detected_at": "2026-12-25 13:02:48",
    "source": "SCORES",
@@ -10437,13 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/Delaware-Valley-at-La-Salle/543138"
-  },
-  {
-   "detail": "NCAA Fairleigh Dickinson 68, Loyola MD 60",
-   "detected_at": "2026-12-18 19:01:30",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/Fairleigh-Dickinson-at-Loyola-MD/539360"
   }
  ],
  "feeds": {
@@ -10472,8 +10472,8 @@
    "last": "2026-12-25 06:33:59"
   },
   "SCORES": {
-   "count": 23582,
-   "last": "2026-12-25 13:02:48"
+   "count": 23583,
+   "last": "2026-12-25 14:12:52"
   },
   "SHEETS": {
    "count": 5492,
@@ -10492,6 +10492,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T14:03:43",
- "total": 64035
+ "generated_at": "2026-12-25T14:13:12",
+ "total": 64036
 }
