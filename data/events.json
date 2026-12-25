@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "Drew Peterson (basketball)  ~ league: NBA -> -",
+   "detected_at": "2026-12-25 05:45:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Drew_Peterson_(basketball)"
+  },
+  {
+   "detail": "Jontay Porter  ~ CAREER  + 2021 → Memphis Hustle",
+   "detected_at": "2026-12-25 05:45:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jontay_Porter"
+  },
+  {
+   "detail": "Jontay Porter  ~ CAREER  + 2023–2024 → Raptors 905",
+   "detected_at": "2026-12-25 05:45:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jontay_Porter"
+  },
+  {
+   "detail": "Jordan Loyd  ~ team: Anadolu Efes -> Olympiacos B.C.",
+   "detected_at": "2026-12-25 05:45:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Loyd"
+  },
+  {
+   "detail": "Jordan Loyd  ~ number: 3 -> 2",
+   "detected_at": "2026-12-25 05:45:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Loyd"
+  },
+  {
+   "detail": "Maodo Lô  ~ CAREER  + 2018–2020 FC Bayern Munich",
+   "detected_at": "2026-12-25 05:45:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Maodo_L%C3%B4"
+  },
+  {
+   "detail": "Jordan Loyd  ~ 31657: team -> Anadolu Efes",
+   "detected_at": "2026-12-25 05:34:21",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "Olympiacos B.C."
+  },
+  {
+   "detail": "Jordan Loyd  ~ 31657: number -> 3",
+   "detected_at": "2026-12-25 05:34:21",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "2"
+  },
+  {
    "detail": "Drew Peterson (basketball)  ~ team: Chicago Bulls -> Free agent",
    "detected_at": "2026-12-24 22:53:27",
    "source": "WIKI",
@@ -10388,62 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/ALM-Evreux-Basket-at-Quimper/537945"
-  },
-  {
-   "detail": "French LNB Pro B Antibes 74, Saint Chamond Pro B 55",
-   "detected_at": "2026-12-18 16:40:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Saint-Chamond-Pro-B-at-Antibes/537946"
-  },
-  {
-   "detail": "French LNB Pro B ~ RETURN Pape Moustapha Diop → Saint Chamond Pro B (from Saint Chamond NM1)",
-   "detected_at": "2026-12-18 16:40:28",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "French LNB Pro B ~ RETURN Zakaria Mechergui → Saint Chamond Pro B (from Saint Chamond NM1)",
-   "detected_at": "2026-12-18 16:40:28",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "French LNB Espoirs Espoirs Boulazac 103, Espoirs Saint Quentin 75",
-   "detected_at": "2026-12-18 16:40:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Espoirs-Saint-Quentin-at-Espoirs-Boulazac/537670"
-  },
-  {
-   "detail": "French LNB Pro B Fos Sur Mer Byers 88, Caen Basket Calvados 86",
-   "detected_at": "2026-12-18 16:40:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Caen-Basket-Calvados-at-Fos-Sur-Mer-Byers/537948"
-  },
-  {
-   "detail": "French LNB Pro B ~ MOVED Darel Poirier → Fos Sur Mer Byers (from Caen Basket Calvados)",
-   "detected_at": "2026-12-18 16:40:13",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "French Jeep Elite Chorale Roanne Basket 93, Nancy Basket 87",
-   "detected_at": "2026-12-18 16:40:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Nancy-Basket-at-Chorale-Roanne-Basket/538656"
-  },
-  {
-   "detail": "French Jeep Elite + Shabazz Napier → Chorale Roanne Basket",
-   "detected_at": "2026-12-18 16:40:06",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10484,14 +10484,14 @@
    "last": "2026-12-24 15:26:58"
   },
   "WIKI": {
-   "count": 11597,
-   "last": "2026-12-24 22:53:27"
+   "count": 11603,
+   "last": "2026-12-25 05:45:26"
   },
   "WIKIWATCH": {
-   "count": 780,
-   "last": "2026-12-21 07:46:29"
+   "count": 782,
+   "last": "2026-12-25 05:34:21"
   }
  },
- "generated_at": "2026-12-25T05:34:08",
- "total": 63991
+ "generated_at": "2026-12-25T05:45:30",
+ "total": 63999
 }
