@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALQADSIAH 84, ALSALAM 68",
+   "detected_at": "2026-12-25 08:34:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2966079/boxscore"
+  },
+  {
    "detail": "Jordan Loyd  ~ 31657: team -> Olympiacos B.C.",
    "detected_at": "2026-12-25 08:30:48",
    "source": "WIKIWATCH",
@@ -10437,13 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/Colorado-State-at-Nevada/532549"
-  },
-  {
-   "detail": "NCAA Loyola IL 72, Florida Atlantic 50",
-   "detected_at": "2026-12-18 17:51:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/Florida-Atlantic--at-Loyola-IL/533391"
   }
  ],
  "feeds": {
@@ -10472,8 +10472,8 @@
    "last": "2026-12-25 06:33:59"
   },
   "SCORES": {
-   "count": 23576,
-   "last": "2026-12-25 07:04:47"
+   "count": 23577,
+   "last": "2026-12-25 08:34:40"
   },
   "SHEETS": {
    "count": 5492,
@@ -10492,6 +10492,6 @@
    "last": "2026-12-25 08:30:48"
   }
  },
- "generated_at": "2026-12-25T08:34:23",
- "total": 64017
+ "generated_at": "2026-12-25T08:36:21",
+ "total": 64018
 }
