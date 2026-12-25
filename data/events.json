@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA SAS 93, NYK 91",
+   "detected_at": "2026-12-25 12:03:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600010"
+  },
+  {
    "detail": "Jared Butler  ~ league: Israeli Basketball Premier League EuroLeague -> Ligat HaAl EuroLeague",
    "detected_at": "2026-12-25 11:09:25",
    "source": "WIKI",
@@ -10437,13 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/APOEL-Nicosia-at-Anorthosis-Ammohostou/542083"
-  },
-  {
-   "detail": "NBA WAS 108, NYK 105",
-   "detected_at": "2026-12-18 18:45:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600386"
   }
  ],
  "feeds": {
@@ -10472,8 +10472,8 @@
    "last": "2026-12-25 06:33:59"
   },
   "SCORES": {
-   "count": 23578,
-   "last": "2026-12-25 09:38:34"
+   "count": 23579,
+   "last": "2026-12-25 12:03:28"
   },
   "SHEETS": {
    "count": 5492,
@@ -10492,6 +10492,6 @@
    "last": "2026-12-25 08:30:48"
   }
  },
- "generated_at": "2026-12-25T12:03:22",
- "total": 64028
+ "generated_at": "2026-12-25T12:05:22",
+ "total": 64029
 }
