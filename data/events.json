@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALULA 118, ALFATEH 87",
+   "detected_at": "2026-12-25 07:04:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947338/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALITTEHAD 81, OHOD 65",
+   "detected_at": "2026-12-25 07:04:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2966078/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALFAROQ 79, ALKHALEEJ 69",
+   "detected_at": "2026-12-25 07:04:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947374/boxscore"
+  },
+  {
    "detail": "Taiwanese TPBL New Taipei CTBC DEA 99, Taoyuan Taiwan Beer Leopards 84",
    "detected_at": "2026-12-25 06:34:12",
    "source": "SCORES",
@@ -10423,27 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Girona-Liga-U-at-Burgos-Liga-U/542005"
-  },
-  {
-   "detail": "Spanish Liga U UCAM Murcia Liga U 79, Lleida Liga U 74",
-   "detected_at": "2026-12-18 17:49:49",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Lleida-Liga-U-at-UCAM-Murcia-Liga-U/542003"
-  },
-  {
-   "detail": "Spanish Liga U + Mohamed Daouda → UCAM Murcia Liga U",
-   "detected_at": "2026-12-18 17:49:47",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "German Pro A MLP Academics Heidelberg 82, Gartenzaun24 Baskets Paderborn 67",
-   "detected_at": "2026-12-18 17:49:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/MLP-Academics-Heidelberg-at-Gartenzaun24-Baskets-Paderborn/528191"
   }
  ],
  "feeds": {
@@ -10472,8 +10472,8 @@
    "last": "2026-12-25 06:33:59"
   },
   "SCORES": {
-   "count": 23573,
-   "last": "2026-12-25 06:34:12"
+   "count": 23576,
+   "last": "2026-12-25 07:04:47"
   },
   "SHEETS": {
    "count": 5492,
@@ -10492,6 +10492,6 @@
    "last": "2026-12-25 05:34:21"
   }
  },
- "generated_at": "2026-12-25T07:04:22",
- "total": 64008
+ "generated_at": "2026-12-25T07:06:24",
+ "total": 64011
 }
