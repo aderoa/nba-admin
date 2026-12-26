@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Moses Moody  ~ weight_lb: 217 -> 215",
+   "detected_at": "2026-12-25 17:37:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Moses_Moody"
+  },
+  {
+   "detail": "Davion Mitchell  ~ weight_lb: 202 -> 200",
+   "detected_at": "2026-12-25 17:37:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Davion_Mitchell"
+  },
+  {
    "detail": "NBA PHI 126, LAL 104",
    "detected_at": "2026-12-25 17:01:32",
    "source": "SCORES",
@@ -10430,20 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600387"
-  },
-  {
-   "detail": "NBA TOR 115, GSW 112",
-   "detected_at": "2026-12-18 19:04:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600390"
-  },
-  {
-   "detail": "NCAA Norfolk State 124, Virginia Lynchburg 72",
-   "detected_at": "2026-12-18 19:02:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/Virginia-Lynchburg-at-Norfolk-State/543141"
   }
  ],
  "feeds": {
@@ -10484,14 +10484,14 @@
    "last": "2026-12-24 15:26:58"
   },
   "WIKI": {
-   "count": 11623,
-   "last": "2026-12-25 14:36:24"
+   "count": 11625,
+   "last": "2026-12-25 17:37:24"
   },
   "WIKIWATCH": {
    "count": 785,
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T17:28:25",
- "total": 64044
+ "generated_at": "2026-12-25T17:37:27",
+ "total": 64046
 }
