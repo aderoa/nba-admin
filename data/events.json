@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "Gary Trent Jr.  ~ team: Milwaukee Bucks -> Free agent",
+   "detected_at": "2026-12-25 19:11:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Gary_Trent_Jr."
+  },
+  {
+   "detail": "Gary Trent Jr.  ~ league: NBA -> -",
+   "detected_at": "2026-12-25 19:11:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Gary_Trent_Jr."
+  },
+  {
+   "detail": "Gary Trent Jr.  ~ number: 5 -> -",
+   "detected_at": "2026-12-25 19:11:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Gary_Trent_Jr."
+  },
+  {
+   "detail": "Gary Trent Jr.  ~ CAREER  + – Milwaukee Bucks",
+   "detected_at": "2026-12-25 19:11:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Gary_Trent_Jr."
+  },
+  {
    "detail": "Mongolian National League SG Apes 107, BCH Knights 90",
    "detected_at": "2026-12-25 18:58:15",
    "source": "SCORES",
@@ -10423,34 +10451,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Japanese B.League ~ RETURN Nate Williams, Jr. → Chiba Jets (from Nanjing Tongxi Monkey King)",
-   "detected_at": "2026-12-19 08:52:01",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Japanese B.League Toyama Grouses 92, Nagasaki Velca 72",
-   "detected_at": "2026-12-19 08:51:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Nagasaki-Velca-at-Toyama-Grouses/524940"
-  },
-  {
-   "detail": "Japanese B.League Nagoya Diamond Dolphins 93, Sanen Neophoenix 86",
-   "detected_at": "2026-12-19 08:51:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Nagoya-Diamond-Dolphins-at-Sanen-Neophoenix/524941"
-  },
-  {
-   "detail": "Japanese B.League Link Tochigi Brex 73, Osaka Evessa 58",
-   "detected_at": "2026-12-19 08:51:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Link-Tochigi-Brex-at-Osaka-Evessa/524942"
   }
  ],
  "feeds": {
@@ -10491,14 +10491,14 @@
    "last": "2026-12-25 18:55:14"
   },
   "WIKI": {
-   "count": 11626,
-   "last": "2026-12-25 18:24:24"
+   "count": 11630,
+   "last": "2026-12-25 19:11:25"
   },
   "WIKIWATCH": {
    "count": 785,
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T19:02:26",
- "total": 64142
+ "generated_at": "2026-12-25T19:11:40",
+ "total": 64146
 }
