@@ -1,8 +1,43 @@
 {
  "events": [
   {
+   "detail": "Serbian KLS KK Sloboda Uzice 102, KK Cacak 94 63",
+   "detected_at": "2026-12-26 03:09:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/KK-Cacak-94-at-KK-Sloboda-Uzice/545750"
+  },
+  {
+   "detail": "Serbian KLS + Bogdan Zekavica → KK Cacak 94",
+   "detected_at": "2026-12-26 03:09:54",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Serbian KLS KK Hercegovac Gajdobra 96, BKK Radnicki Beograd 86",
+   "detected_at": "2026-12-26 03:09:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/BKK-Radnicki-Beograd-at-KK-Hercegovac-Gajdobra/545754"
+  },
+  {
+   "detail": "Japanese B.League Levanga Hokkaido 83, Gunma Crane Thunders 81",
+   "detected_at": "2026-12-26 03:09:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Gunma-Crane-Thunders-at-Levanga-Hokkaido/524965"
+  },
+  {
+   "detail": "Japanese B.League ~ MOVED James Bell → Gunma Crane Thunders (from Yokohama B Corsairs)",
+   "detected_at": "2026-12-26 03:09:37",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
    "detail": "Australian NBL South East Melbourne 98, Tasmania 92",
-   "detected_at": "2026-12-26 02:56:08",
+   "detected_at": "2026-12-26 03:09:32",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/South-East-Melbourne-at-Tasmania/524476"
@@ -10416,41 +10451,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Ukrainian Superleague + Igor Denisevich → Rivne Oshvsm",
-   "detected_at": "2026-12-19 14:29:47",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Lebanese Division A Antonine 82, Homenetmen Beirut 65",
-   "detected_at": "2026-12-19 14:29:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Homenetmen-Beirut-at-Antonine/546248"
-  },
-  {
-   "detail": "Romanian Divizia A CS Rapid Bucuresti 104, CSO Voluntari 100",
-   "detected_at": "2026-12-19 14:29:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/CSO-Voluntari-at-CS-Rapid-Bucuresti/539041"
-  },
-  {
-   "detail": "Ukrainian Superleague BC Kyiv 97, BC Khmelnytskyi 91",
-   "detected_at": "2026-12-19 14:29:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/BC-Khmelnytskyi-at-BC-Kyiv/546755"
-  },
-  {
-   "detail": "Ukrainian Superleague ~ MOVED Maxim Nikitin → BC Khmelnytskyi (from Stariy Lutsk Volyn)",
-   "detected_at": "2026-12-19 14:29:28",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10475,12 +10475,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12816,
-   "last": "2026-12-25 19:15:34"
+   "count": 12818,
+   "last": "2026-12-26 03:09:54"
   },
   "SCORES": {
-   "count": 23746,
-   "last": "2026-12-26 02:56:08"
+   "count": 23749,
+   "last": "2026-12-26 03:09:58"
   },
   "SHEETS": {
    "count": 5492,
@@ -10499,6 +10499,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-26T03:00:47",
- "total": 64221
+ "generated_at": "2026-12-26T03:10:38",
+ "total": 64226
 }
