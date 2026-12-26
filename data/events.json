@@ -1,6 +1,18 @@
 {
  "events": [
   {
+   "detail": "2026-12-25  Assigned: Drake Powell (Nets)",
+   "detected_at": "2026-12-26 06:05:20",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-25  Assigned: Ben Saraf (Nets)",
+   "detected_at": "2026-12-26 06:05:20",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
    "detail": "Kevon Looney  ~ position: Power forward -> Center",
    "detected_at": "2026-12-26 05:52:26",
    "source": "WIKI",
@@ -10437,20 +10449,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Marcel_Jones_(basketball)"
-  },
-  {
-   "detail": "NCAA Hampton 58, Maryland Eastern Shore 49",
-   "detected_at": "2026-12-19 14:34:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Maryland-Eastern-Shore-at-Hampton/543143"
-  },
-  {
-   "detail": "NCAA West Georgia 74, West Florida 66",
-   "detected_at": "2026-12-19 14:34:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/West-Florida-at-West-Georgia/538550"
   }
  ],
  "feeds": {
@@ -10463,8 +10461,8 @@
    "last": "2026-12-04 15:23:24"
   },
   "GLEAGUE": {
-   "count": 1620,
-   "last": "2026-12-24 09:27:55"
+   "count": 1622,
+   "last": "2026-12-26 06:05:20"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10499,6 +10497,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-26T06:03:21",
- "total": 64256
+ "generated_at": "2026-12-26T06:05:23",
+ "total": 64258
 }
