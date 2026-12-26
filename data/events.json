@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Coby White  ~ weight_lb: 210 -> 206",
+   "detected_at": "2026-12-25 18:24:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Coby_White"
+  },
+  {
    "detail": "Moses Moody  ~ weight_lb: 217 -> 215",
    "detected_at": "2026-12-25 17:37:24",
    "source": "WIKI",
@@ -10437,13 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/South-Carolina-State-at-Wichita-State/539144"
-  },
-  {
-   "detail": "NBA BOS 144, UTA 129",
-   "detected_at": "2026-12-18 19:04:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600387"
   }
  ],
  "feeds": {
@@ -10484,14 +10484,14 @@
    "last": "2026-12-24 15:26:58"
   },
   "WIKI": {
-   "count": 11625,
-   "last": "2026-12-25 17:37:24"
+   "count": 11626,
+   "last": "2026-12-25 18:24:24"
   },
   "WIKIWATCH": {
    "count": 785,
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T18:15:20",
- "total": 64046
+ "generated_at": "2026-12-25T18:24:28",
+ "total": 64047
 }
