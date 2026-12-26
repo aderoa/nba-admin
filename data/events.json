@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Australian NBL South East Melbourne 98, Tasmania 92",
+   "detected_at": "2026-12-26 02:56:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/South-East-Melbourne-at-Tasmania/524476"
+  },
+  {
    "detail": "Albanian Superliga Vllaznia 69, Pogradeci 54",
    "detected_at": "2026-12-26 02:34:17",
    "source": "SCORES",
@@ -10444,13 +10451,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "Ukrainian Superleague ~ MOVED Rostyslav Kabanov → BC Khmelnytskyi (from Stariy Lutsk Volyn)",
-   "detected_at": "2026-12-19 14:29:28",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10479,8 +10479,8 @@
    "last": "2026-12-25 19:15:34"
   },
   "SCORES": {
-   "count": 23745,
-   "last": "2026-12-26 02:34:17"
+   "count": 23746,
+   "last": "2026-12-26 02:56:08"
   },
   "SHEETS": {
    "count": 5492,
@@ -10499,6 +10499,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-26T02:54:25",
- "total": 64220
+ "generated_at": "2026-12-26T02:56:28",
+ "total": 64221
 }
