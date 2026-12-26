@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "William Howard (basketball)  ~ team: Covirán Granada -> JL Bourg",
+   "detected_at": "2026-12-26 05:29:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
+  },
+  {
+   "detail": "William Howard (basketball)  ~ league: Liga ACB -> LNB Élite EuroCup",
+   "detected_at": "2026-12-26 05:29:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
+  },
+  {
+   "detail": "William Howard (basketball)  ~ number: 25 -> 42",
+   "detected_at": "2026-12-26 05:29:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
+  },
+  {
+   "detail": "William Howard (basketball)  ~ CAREER  + 2025–2026 Covirán Granada",
+   "detected_at": "2026-12-26 05:29:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
+  },
+  {
+   "detail": "William Howard (basketball)  ~ CAREER  + 2026–present JL Bourg",
+   "detected_at": "2026-12-26 05:29:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
+  },
+  {
+   "detail": "Derek Cooke  ~ CAREER  + 2019–2020 Pallacanestro Trieste",
+   "detected_at": "2026-12-26 05:29:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Derek_Cooke"
+  },
+  {
    "detail": "Cam McGriff  ~ team: BC Andorra -> MoraBanc Andorra",
    "detected_at": "2026-12-26 05:05:26",
    "source": "WIKI",
@@ -10409,48 +10451,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Franklin-Pierce-at-Delaware-State/543875"
-  },
-  {
-   "detail": "NCAA Tennessee Tech 109, The Citadel 57",
-   "detected_at": "2026-12-19 14:33:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Tennessee-Tech--at-The-Citadel/533663"
-  },
-  {
-   "detail": "Lebanese Division A Beirut Club 98, Sagesse Al Hekmeh Beirut 96",
-   "detected_at": "2026-12-19 14:33:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Sagesse-Al-Hekmeh-Beirut-at-Beirut-Club/546249"
-  },
-  {
-   "detail": "Lebanese Division A ~ MOVED Trazarien White → Sagesse Al Hekmeh Beirut (from Zastal Zielona Gora)",
-   "detected_at": "2026-12-19 14:33:12",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Lebanese Division A + Ajdin Penava → Sagesse Al Hekmeh Beirut",
-   "detected_at": "2026-12-19 14:33:12",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Lebanese Division A + Aref Osman → Beirut Club",
-   "detected_at": "2026-12-19 14:33:12",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "NCAA Fort Wayne 96, Kuyper College 44",
-   "detected_at": "2026-12-19 14:32:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-19/Kuyper-College-at-Fort-Wayne/544502"
   }
  ],
  "feeds": {
@@ -10491,14 +10491,14 @@
    "last": "2026-12-25 18:55:14"
   },
   "WIKI": {
-   "count": 11650,
-   "last": "2026-12-26 05:05:26"
+   "count": 11656,
+   "last": "2026-12-26 05:29:25"
   },
   "WIKIWATCH": {
    "count": 785,
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-26T05:20:22",
- "total": 64249
+ "generated_at": "2026-12-26T05:29:28",
+ "total": 64255
 }
