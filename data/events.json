@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA CHA 111, ATL 107",
+   "detected_at": "2026-12-26 15:09:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600439"
+  },
+  {
    "detail": "Saudi Basketball League ALKHEWAILDIA 65, MUDHAR 53",
    "detected_at": "2026-12-26 14:05:09",
    "source": "SCORES",
@@ -10442,13 +10449,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "German Pro B ~ RETURN Fin Borczanowski → SSV lok Bernau Alba (from ALBA Berlin)",
-   "detected_at": "2026-12-19 16:46:34",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10477,8 +10477,8 @@
    "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 23771,
-   "last": "2026-12-26 14:05:09"
+   "count": 23772,
+   "last": "2026-12-26 15:09:29"
   },
   "SHEETS": {
    "count": 5492,
@@ -10497,6 +10497,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T15:07:52",
- "total": 64302
+ "generated_at": "2026-12-26T15:10:27",
+ "total": 64303
 }
