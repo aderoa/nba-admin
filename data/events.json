@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "detail": "2026-12-25  Portland Trail Blazers signed guard Gary Trent Jr. to a Rest-of-Season Contract.",
+   "detected_at": "2026-12-25 18:50:15",
+   "source": "TRANSACTIONS",
+   "type": "Signing"
+  },
+  {
    "detail": "2026-12-25  Milwaukee Bucks waived guard Gary Trent Jr..",
    "detected_at": "2026-12-25 18:34:33",
    "source": "TRANSACTIONS",
@@ -10436,13 +10442,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600388"
-  },
-  {
-   "detail": "NBA DET 118, CLE 109",
-   "detected_at": "2026-12-18 19:19:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600389"
   }
  ],
  "feeds": {
@@ -10479,8 +10478,8 @@
    "last": "2026-12-22 07:17:19"
   },
   "TRANSACTIONS": {
-   "count": 749,
-   "last": "2026-12-25 18:34:33"
+   "count": 750,
+   "last": "2026-12-25 18:50:15"
   },
   "WIKI": {
    "count": 11626,
@@ -10491,6 +10490,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T18:48:28",
- "total": 64048
+ "generated_at": "2026-12-25T18:50:29",
+ "total": 64049
 }
