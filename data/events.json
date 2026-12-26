@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Malaysian Major Basketball League Johor Southern Tigers 90, Penang Sunrise Youngsters 88",
+   "detected_at": "2026-12-26 06:41:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951476/boxscore"
+  },
+  {
    "detail": "Patrick Beverley  ~ team: Boulazac Basket Dordogne -> Boulazac Dordogne",
    "detected_at": "2026-12-26 06:16:25",
    "source": "WIKI",
@@ -10442,13 +10449,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Marcel_Jones_(basketball)"
-  },
-  {
-   "detail": "Marcel Jones (basketball)  ~ league: NZNBL -> -",
-   "detected_at": "2026-12-19 15:06:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Marcel_Jones_(basketball)"
   }
  ],
  "feeds": {
@@ -10477,8 +10477,8 @@
    "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 23757,
-   "last": "2026-12-26 04:51:36"
+   "count": 23758,
+   "last": "2026-12-26 06:41:39"
   },
   "SHEETS": {
    "count": 5492,
@@ -10497,6 +10497,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-26T06:40:42",
- "total": 64260
+ "generated_at": "2026-12-26T06:42:22",
+ "total": 64261
 }
