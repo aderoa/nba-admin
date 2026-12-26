@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "South Korean KBL Anyang Kwan Jang 85, Suwon KT Sonicboom 70",
+   "detected_at": "2026-12-25 19:15:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-24/Anyang-Kwan-Jang-at-Suwon-KT-Sonicboom/531846"
+  },
+  {
+   "detail": "South Korean KBL + Jinyoung Kim → Anyang Kwan Jang",
+   "detected_at": "2026-12-25 19:15:34",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "South Korean KBL + Jun-Hwan Choi → Anyang Kwan Jang",
+   "detected_at": "2026-12-25 19:15:34",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "Gary Trent Jr.  ~ team: Milwaukee Bucks -> Free agent",
    "detected_at": "2026-12-25 19:11:25",
    "source": "WIKI",
@@ -10430,27 +10451,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Bozic-Estriche-Knights-Kirchheim-at-VfL-SparkassenStars-Bochum/528196"
-  },
-  {
-   "detail": "German Pro A + Alexander Stief → Bozic Estriche Knights Kirchheim",
-   "detected_at": "2026-12-19 08:52:07",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Japanese B.League Yokohama B Corsairs 95, Chiba Jets 89",
-   "detected_at": "2026-12-19 08:52:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Yokohama-B-Corsairs-at-Chiba-Jets/524939"
-  },
-  {
-   "detail": "Japanese B.League + Ira Brown → Chiba Jets",
-   "detected_at": "2026-12-19 08:52:01",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10475,12 +10475,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12814,
-   "last": "2026-12-25 06:33:59"
+   "count": 12816,
+   "last": "2026-12-25 19:15:34"
   },
   "SCORES": {
-   "count": 23679,
-   "last": "2026-12-25 18:58:15"
+   "count": 23680,
+   "last": "2026-12-25 19:15:43"
   },
   "SHEETS": {
    "count": 5492,
@@ -10499,6 +10499,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T19:12:54",
- "total": 64146
+ "generated_at": "2026-12-25T19:16:29",
+ "total": 64149
 }
