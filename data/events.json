@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DEN 116, GSW 108",
+   "detected_at": "2026-12-25 22:26:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600014"
+  },
+  {
    "detail": "Georgian Super Liga Kutaisi 109, Amra Gagra Akhaltsikhe 82",
    "detected_at": "2026-12-25 20:21:39",
    "source": "SCORES",
@@ -10444,13 +10451,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Enea-Abramczyk-Astoria-Bydgoszcz-at-Stal-Ostrow-Wielkopolski/531924"
-  },
-  {
-   "detail": "Polish OBL Zastal Zielona Gora 93, Start Lublin 89",
-   "detected_at": "2026-12-19 08:52:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-18/Zastal-Zielona-Gora-at-Start-Lublin/531927"
   }
  ],
  "feeds": {
@@ -10479,8 +10479,8 @@
    "last": "2026-12-25 19:15:34"
   },
   "SCORES": {
-   "count": 23682,
-   "last": "2026-12-25 20:21:39"
+   "count": 23683,
+   "last": "2026-12-25 22:26:53"
   },
   "SHEETS": {
    "count": 5492,
@@ -10499,6 +10499,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T22:26:48",
- "total": 64153
+ "generated_at": "2026-12-25T22:35:56",
+ "total": 64154
 }
