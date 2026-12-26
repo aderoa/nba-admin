@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "South Korean KBL Korea Gas Corporation 77, Changwon LG Sakers 72",
+   "detected_at": "2026-12-26 04:11:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Korea-Gas-Corporation-at-Changwon-LG-Sakers/531848"
+  },
+  {
+   "detail": "South Korean KBL ~ MOVED Femi Olujobi → Changwon LG Sakers (from Goyang Sono Skygunners)",
+   "detected_at": "2026-12-26 04:11:45",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "South Korean KBL Seoul Samsung Thunders 95, Seoul SK 94",
+   "detected_at": "2026-12-26 04:11:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Seoul-Samsung-Thunders-at-Seoul-SK/531849"
+  },
+  {
+   "detail": "Malaysian Major Basketball League Selangor Hornbills 89, KL Titans 70",
+   "detected_at": "2026-12-26 04:11:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951475/boxscore"
+  },
+  {
+   "detail": "South Korean KBL Goyang Sono Skygunners 80, Ulsan Mobis Phoebus 73",
+   "detected_at": "2026-12-26 04:11:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Ulsan-Mobis-Phoebus-at-Goyang-Sono-Skygunners/531847"
+  },
+  {
+   "detail": "VTB United League Parma Basket Perm 89, MBA Moscow 83",
+   "detected_at": "2026-12-26 04:11:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/MBA-Moscow-at-Parma-Basket-Perm/533355"
+  },
+  {
    "detail": "Taiwanese TPBL Kaohsiung Aquas 128, Hsinchu Toplus Lioneers 100",
    "detected_at": "2026-12-26 04:02:58",
    "source": "SCORES",
@@ -10409,48 +10451,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "Croatian A-1 Liga ~ MOVED Domagoj Vukovic → Samobor (from KK Cibona)",
-   "detected_at": "2026-12-19 14:30:25",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Croatian A-1 Liga ~ MOVED Bruno Bubalo → Samobor (from KK Cibona)",
-   "detected_at": "2026-12-19 14:30:25",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Israeli BSL Hapoel Tel Aviv 86, Maccabi Rishon Lezion 78",
-   "detected_at": "2026-12-19 14:30:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Hapoel-Tel-Aviv-at-Maccabi-Rishon-Lezion/536956"
-  },
-  {
-   "detail": "Swedish Basketligan BC Lulea 83, Sloga Uppsala 78",
-   "detected_at": "2026-12-19 14:30:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/BC-Lulea-at-Sloga-Uppsala/524685"
-  },
-  {
-   "detail": "Cypriot Division A Keravnos Strovolou 82, Michelin Etha Engomis 58",
-   "detected_at": "2026-12-19 14:30:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Keravnos-Strovolou-at-Michelin-Etha-Engomis/542084"
-  },
-  {
-   "detail": "Cypriot Division A AEK Larnaca 81, Frederick Achilleas Kaimakliou 71",
-   "detected_at": "2026-12-19 14:29:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Frederick-Achilleas-Kaimakliou-at-AEK-Larnaca/542081"
   }
  ],
  "feeds": {
@@ -10475,12 +10475,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12818,
-   "last": "2026-12-26 03:09:54"
+   "count": 12819,
+   "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 23751,
-   "last": "2026-12-26 04:02:58"
+   "count": 23756,
+   "last": "2026-12-26 04:11:48"
   },
   "SHEETS": {
    "count": 5492,
@@ -10499,6 +10499,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-26T04:09:22",
- "total": 64228
+ "generated_at": "2026-12-26T04:12:13",
+ "total": 64234
 }
