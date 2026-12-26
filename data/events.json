@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA PHI 126, LAL 104",
+   "detected_at": "2026-12-25 17:01:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600012"
+  },
+  {
    "detail": "Israeli BSL Hapoel Tel Aviv 77, Hapoel Upper Galilee Safed 75",
    "detected_at": "2026-12-25 16:06:39",
    "source": "SCORES",
@@ -10437,13 +10444,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/Virginia-Lynchburg-at-Norfolk-State/543141"
-  },
-  {
-   "detail": "NCAA Le Moyne 77, Saint Peters 67",
-   "detected_at": "2026-12-18 19:02:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/Le-Moyne-at-Saint-Peters/539359"
   }
  ],
  "feeds": {
@@ -10472,8 +10472,8 @@
    "last": "2026-12-25 06:33:59"
   },
   "SCORES": {
-   "count": 23586,
-   "last": "2026-12-25 16:06:39"
+   "count": 23587,
+   "last": "2026-12-25 17:01:32"
   },
   "SHEETS": {
    "count": 5492,
@@ -10492,6 +10492,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T17:00:43",
- "total": 64043
+ "generated_at": "2026-12-25T17:02:25",
+ "total": 64044
 }
