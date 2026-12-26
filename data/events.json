@@ -1,6 +1,12 @@
 {
  "events": [
   {
+   "detail": "2026-12-25  Milwaukee Bucks waived guard Gary Trent Jr..",
+   "detected_at": "2026-12-25 18:34:33",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
    "detail": "Coby White  ~ weight_lb: 210 -> 206",
    "detected_at": "2026-12-25 18:24:24",
    "source": "WIKI",
@@ -10437,13 +10443,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600389"
-  },
-  {
-   "detail": "NCAA Wichita State 91, South Carolina State 65",
-   "detected_at": "2026-12-18 19:06:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-18/South-Carolina-State-at-Wichita-State/539144"
   }
  ],
  "feeds": {
@@ -10480,8 +10479,8 @@
    "last": "2026-12-22 07:17:19"
   },
   "TRANSACTIONS": {
-   "count": 748,
-   "last": "2026-12-24 15:26:58"
+   "count": 749,
+   "last": "2026-12-25 18:34:33"
   },
   "WIKI": {
    "count": 11626,
@@ -10492,6 +10491,6 @@
    "last": "2026-12-25 12:40:27"
   }
  },
- "generated_at": "2026-12-25T18:33:22",
- "total": 64047
+ "generated_at": "2026-12-25T18:34:41",
+ "total": 64048
 }
