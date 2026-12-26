@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA WAS 123, POR 113",
+   "detected_at": "2026-12-26 12:54:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600438"
+  },
+  {
    "detail": "Awudu Abass  ~ CAREER  + 2010–2016 Cantù",
    "detected_at": "2026-12-26 12:49:12",
    "source": "WIKI",
@@ -10442,13 +10449,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Lobe-Huesca-La-Magia-at-Class-Basquet-Sant-Antoni/527838"
-  },
-  {
-   "detail": "Spanish Segunda FEB CB Prat 83, Intermaquinas Benicarlo 69",
-   "detected_at": "2026-12-19 16:46:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/CB-Prat-at-Intermaquinas-Benicarlo/527839"
   }
  ],
  "feeds": {
@@ -10477,8 +10477,8 @@
    "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 23768,
-   "last": "2026-12-26 11:38:35"
+   "count": 23769,
+   "last": "2026-12-26 12:54:40"
   },
   "SHEETS": {
    "count": 5492,
@@ -10497,6 +10497,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T12:53:45",
- "total": 64298
+ "generated_at": "2026-12-26T12:54:45",
+ "total": 64299
 }
