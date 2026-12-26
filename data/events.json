@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALKHEWAILDIA 65, MUDHAR 53",
+   "detected_at": "2026-12-26 14:05:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947384/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALWEHDAH 62, ALTARAJI 54",
+   "detected_at": "2026-12-26 14:05:09",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947386/boxscore"
+  },
+  {
    "detail": "Martin Krampelj  ~ league: Liga ACB -> Liga ACB BCL",
    "detected_at": "2026-12-26 13:34:25",
    "source": "WIKI",
@@ -10435,20 +10449,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "German Pro A EPG GUARDIANS Koblenz 98, ETB Miners Essen 94",
-   "detected_at": "2026-12-19 16:46:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/ETB-Miners-Essen-at-EPG-GUARDIANS-Koblenz/528198"
-  },
-  {
-   "detail": "German Pro A Artland Dragons 67, HAKRO Merlins Crailsheim 63",
-   "detected_at": "2026-12-19 16:46:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/HAKRO-Merlins-Crailsheim-at-Artland-Dragons/528197"
   }
  ],
  "feeds": {
@@ -10477,8 +10477,8 @@
    "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 23769,
-   "last": "2026-12-26 12:54:40"
+   "count": 23771,
+   "last": "2026-12-26 14:05:09"
   },
   "SHEETS": {
    "count": 5492,
@@ -10497,6 +10497,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T14:03:26",
- "total": 64300
+ "generated_at": "2026-12-26T14:05:28",
+ "total": 64302
 }
