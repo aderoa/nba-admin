@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "Spanish Primera FEB Gipuzkoa Basket 98, FIBWI Palma 89",
+   "detected_at": "2026-12-26 21:11:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/FIBWI-Palma-at-Gipuzkoa-Basket/532974"
+  },
+  {
+   "detail": "Bosnian BiH Liga KK Mladost 97, Borac Nektar 70",
+   "detected_at": "2026-12-26 21:11:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Borac-Nektar-at-KK-Mladost/540994"
+  },
+  {
+   "detail": "Georgian Super Liga Rustavi 91, Iverioni 84",
+   "detected_at": "2026-12-26 21:11:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Iverioni-at-Rustavi/544097"
+  },
+  {
+   "detail": "Georgian Super Liga Orbi 85, Tbilisi State University 69",
+   "detected_at": "2026-12-26 21:11:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Tbilisi-State-University-at-Orbi/544096"
+  },
+  {
+   "detail": "Japanese B.League Toyota Alvark 83, Altiri Chiba 62",
+   "detected_at": "2026-12-26 21:11:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Toyota-Alvark-at-Altiri-Chiba/524968"
+  },
+  {
+   "detail": "Japanese B.League + Colby Jones → Altiri Chiba",
+   "detected_at": "2026-12-26 21:10:59",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "Japanese B.League Akita Northern Happinets 99, Toyama Grouses 85",
    "detected_at": "2026-12-26 21:10:38",
    "source": "SCORES",
@@ -2580,13 +2622,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600440"
-  },
-  {
-   "detail": "Japanese B.League Toyota Alvark 83, Altiri Chiba 62",
-   "detected_at": "2026-12-26 16:36:22",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Toyota-Alvark-at-Altiri-Chiba/524968"
   },
   {
    "detail": "Japanese B.League Hitachi Sun Rockers 91, Ibaraki Robots 81",
@@ -10430,41 +10465,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Earl_Clark"
-  },
-  {
-   "detail": "Jared Butler  ~ team: Crvena zvezda Meridianbet -> Hapoel Tel Aviv",
-   "detected_at": "2026-12-21 07:35:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jared_Butler"
-  },
-  {
-   "detail": "Jared Butler  ~ league: Serbian SuperLeague ABA League EuroLeague -> Ligat HaAl EuroLeague",
-   "detected_at": "2026-12-21 07:35:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jared_Butler"
-  },
-  {
-   "detail": "Jared Butler  ~ number: 6 -> 1",
-   "detected_at": "2026-12-21 07:35:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jared_Butler"
-  },
-  {
-   "detail": "Jared Butler  ~ weight_lb: 193 -> -",
-   "detected_at": "2026-12-21 07:35:35",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jared_Butler"
-  },
-  {
-   "detail": "Jared Butler  ~ CAREER  + 2025–2026 Crvena zvezda",
-   "detected_at": "2026-12-21 07:35:35",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Jared_Butler"
   }
  ],
  "feeds": {
@@ -10489,12 +10489,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12830,
-   "last": "2026-12-26 20:07:12"
+   "count": 12831,
+   "last": "2026-12-26 21:10:59"
   },
   "SCORES": {
-   "count": 24128,
-   "last": "2026-12-26 21:10:38"
+   "count": 24132,
+   "last": "2026-12-26 21:11:49"
   },
   "SHEETS": {
    "count": 5492,
@@ -10513,6 +10513,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T21:10:51",
- "total": 64681
+ "generated_at": "2026-12-26T21:13:45",
+ "total": 64686
 }
