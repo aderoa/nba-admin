@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA George Mason 93, McDaniel College 33",
+   "detected_at": "2026-12-27 15:15:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655154"
+  },
+  {
+   "detail": "NBA OKC 119, HOU 102",
+   "detected_at": "2026-12-27 15:14:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600446"
+  },
+  {
+   "detail": "G League Delaware Blue Coats 106, Wisconsin Herd 92",
+   "detected_at": "2026-12-27 15:14:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Iowa Wolves 125, Memphis Hustle 110",
+   "detected_at": "2026-12-27 15:14:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Osceola Magic 113, Grand Rapids Gold 104",
+   "detected_at": "2026-12-27 15:14:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Chucky Hepburn  ~ team: Raptors 905 -> Utah Jazz",
    "detected_at": "2026-12-27 14:30:26",
    "source": "WIKI",
@@ -10423,41 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/William-Carey-at-Troy/544657"
-  },
-  {
-   "detail": "NCAA Texas AM 95, North Florida 73",
-   "detected_at": "2026-12-21 16:15:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/North-Florida-at-Texas-AM/540305"
-  },
-  {
-   "detail": "G League Sioux Falls Skyforce 109, Greensboro Swarm 106",
-   "detected_at": "2026-12-21 15:36:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Luka Brajkovic  ~ position: Center / Power forward -> Center / power forward",
-   "detected_at": "2026-12-21 15:22:51",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Luka_Brajkovic"
-  },
-  {
-   "detail": "Super League Basketball Cheshire Phoenix 100, Leicester Riders 77",
-   "detected_at": "2026-12-21 15:11:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Cheshire-Phoenix-at-Leicester-Riders/535594"
-  },
-  {
-   "detail": "Super League Basketball ~ MOVED Isaiah Kelly → Cheshire Phoenix (from Chabeb El Batroun)",
-   "detected_at": "2026-12-21 15:11:40",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 08:28:11"
   },
   "SCORES": {
-   "count": 24226,
-   "last": "2026-12-27 14:15:49"
+   "count": 24231,
+   "last": "2026-12-27 15:15:22"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T15:08:06",
- "total": 64841
+ "generated_at": "2026-12-27T15:16:29",
+ "total": 64846
 }
