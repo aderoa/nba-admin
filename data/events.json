@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA MEM 122, LAC 100",
+   "detected_at": "2026-12-26 22:05:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600445"
+  },
+  {
    "detail": "Australian NBL Illawarra 105, New Zealand Breakers 94",
    "detected_at": "2026-12-26 22:02:42",
    "source": "SCORES",
@@ -10458,13 +10465,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Australian NBL Adelaide 94, Tasmania 83",
-   "detected_at": "2026-12-21 07:35:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Adelaide-at-Tasmania/524471"
   }
  ],
  "feeds": {
@@ -10493,8 +10493,8 @@
    "last": "2026-12-26 21:10:59"
   },
   "SCORES": {
-   "count": 24133,
-   "last": "2026-12-26 22:02:42"
+   "count": 24134,
+   "last": "2026-12-26 22:05:52"
   },
   "SHEETS": {
    "count": 5492,
@@ -10513,6 +10513,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T22:05:26",
- "total": 64687
+ "generated_at": "2026-12-26T22:06:44",
+ "total": 64688
 }
