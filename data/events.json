@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "VTB United League Enisey Krasnoyarsk 83, Dynamo Vladivostok 72",
+   "detected_at": "2026-12-26 23:28:01",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Enisey-Krasnoyarsk-at-Dynamo-Vladivostok/533356"
+  },
+  {
+   "detail": "VTB Youth United League Samara 2 74, Dynamo M2 59",
+   "detected_at": "2026-12-26 23:27:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Dynamo-M2-at-Samara-2/543503"
+  },
+  {
+   "detail": "VTB Youth United League ChBK 2 117, Avtodor 2 66",
+   "detected_at": "2026-12-26 23:27:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/ChBK-2-at-Avtodor-2/543502"
+  },
+  {
+   "detail": "VTB Youth United League Parma 2 78, UNICS 2 30",
+   "detected_at": "2026-12-26 23:27:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Parma-2-at-UNICS-2/543501"
+  },
+  {
+   "detail": "VTB Youth United League Nizhny Novgorod 2 86, Uralmash 2 66",
+   "detected_at": "2026-12-26 23:27:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/Uralmash-2-at-Nizhny-Novgorod-2/543500"
+  },
+  {
    "detail": "Japanese B.One Niigata Albirex BB 73, Tokyo Hachioji Bee Trains 57",
    "detected_at": "2026-12-26 23:10:44",
    "source": "SCORES",
@@ -10430,41 +10465,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Olympiacos-at-AEK-Athens/544071"
-  },
-  {
-   "detail": "Chinese CBA Beijing Shougang 94, Liaoning 84",
-   "detected_at": "2026-12-21 07:36:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Liaoning-at-Beijing-Shougang/545418"
-  },
-  {
-   "detail": "PBA - Governors Cup Talk N Text Tropang Texters 110, NLEX Road Warriors 88",
-   "detected_at": "2026-12-21 07:36:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/NLEX-Road-Warriors-at-Talk-N-Text-Tropang-Texters/546789"
-  },
-  {
-   "detail": "Chinese CBA Jilin Northeast 93, Tianjin Ronggang 87",
-   "detected_at": "2026-12-21 07:36:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Jilin-Northeast-at-Tianjin-Ronggang/545422"
-  },
-  {
-   "detail": "Chinese CBA ~ MOVED Rob Edwards → Jilin Northeast (from Grissin Bon Reggio Emilia)",
-   "detected_at": "2026-12-21 07:36:14",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Chinese CBA + Zheng Haoran → Tianjin Ronggang",
-   "detected_at": "2026-12-21 07:36:14",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10493,8 +10493,8 @@
    "last": "2026-12-26 22:18:29"
   },
   "SCORES": {
-   "count": 24137,
-   "last": "2026-12-26 23:10:44"
+   "count": 24142,
+   "last": "2026-12-26 23:28:01"
   },
   "SHEETS": {
    "count": 5492,
@@ -10513,6 +10513,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T23:17:48",
- "total": 64693
+ "generated_at": "2026-12-26T23:28:23",
+ "total": 64698
 }
