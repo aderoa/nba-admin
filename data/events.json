@@ -1,6 +1,73 @@
 {
  "events": [
   {
+   "detail": "2026-12-26  Assigned: Bogoljub Markovic (Herd)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-26  Waived: Jamal Bey (Bulls)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-26  Recalled: Bogoljub Markovic (Herd)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-26  Assigned: Christopher Cenac Jr (Celtics)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-26  Waived: Caleb Stone Carrawell (Raptors)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-26  Acquired from Player Pool: Jordan Derkack (Raptors)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-26  Assigned: Bruce Thornton (Vipers)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-26  Acquired: Trey Alexander (Stars)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-26  Acquired from Player Pool: Conor Enright (Boom)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-26  Waived: Kebba Njie (Go Go)",
+   "detected_at": "2026-12-27 08:31:22",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "Jordan Loyd  ~ 31657: number -> 3",
+   "detected_at": "2026-12-27 08:29:26",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "1"
+  },
+  {
    "detail": "Polish OBL WKS Slask Wroclaw 75, Legia Warszawa 72",
    "detected_at": "2026-12-27 08:28:34",
    "source": "SCORES",
@@ -10388,83 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/SL-Takovo-Leotar-at-KK-Radnik-Bijeljina/540983"
-  },
-  {
-   "detail": "Bosnian BiH Liga + Aleksa Popovic → SL Takovo Leotar",
-   "detected_at": "2026-12-21 07:43:26",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Spanish ACB Baskonia 100, MoraBanc Andorra 81",
-   "detected_at": "2026-12-21 07:43:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/MoraBanc-Andorra-at-Baskonia/533527"
-  },
-  {
-   "detail": "Spanish ACB + Elias Valtonen → MoraBanc Andorra",
-   "detected_at": "2026-12-21 07:43:18",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Spanish ACB Real Madrid 90, Casademont Zaragoza 84",
-   "detected_at": "2026-12-21 07:43:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Real-Madrid-at-Casademont-Zaragoza/533528"
-  },
-  {
-   "detail": "Bosnian BiH Liga OKK Sloboda Tuzla 86, HKK Zrinjski 81",
-   "detected_at": "2026-12-21 07:43:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/OKK-Sloboda-Tuzla-at-HKK-Zrinjski/540984"
-  },
-  {
-   "detail": "Bosnian BiH Liga KK Gradina Srebrenik 85, KK Igman Burch Ilidza 80",
-   "detected_at": "2026-12-21 07:42:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/KK-Gradina-Srebrenik-at-KK-Igman-Burch-Ilidza/540989"
-  },
-  {
-   "detail": "Kosovo FBK KB Bashkimi Prizren 103, KB Peja 80",
-   "detected_at": "2026-12-21 07:42:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/KB-Bashkimi-Prizren-at-KB-Peja/535937"
-  },
-  {
-   "detail": "Kosovo FBK Golden Eagle YLLI 95, KB Trepca Mitrovice 66",
-   "detected_at": "2026-12-21 07:42:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/KB-Trepca-Mitrovice-at-Golden-Eagle-YLLI/535935"
-  },
-  {
-   "detail": "Spanish ACB Monbus Obradoiro 91, CB Coruna 79",
-   "detected_at": "2026-12-21 07:42:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/CB-Coruna-at-Monbus-Obradoiro/533524"
-  },
-  {
-   "detail": "Spanish ACB ~ MOVED Pablo Rodriguez Pascual → Monbus Obradoiro (from Obradoiro Liga U)",
-   "detected_at": "2026-12-21 07:42:32",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Adriatic League Liga ABA Dubai 77, BC Hallmann Vienna 67",
-   "detected_at": "2026-12-21 07:42:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Dubai-at-BC-Hallmann-Vienna/537499"
   }
  ],
  "feeds": {
@@ -10477,8 +10467,8 @@
    "last": "2026-12-04 15:23:24"
   },
   "GLEAGUE": {
-   "count": 1622,
-   "last": "2026-12-26 06:05:20"
+   "count": 1632,
+   "last": "2026-12-27 08:31:22"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10509,10 +10499,10 @@
    "last": "2026-12-27 08:25:41"
   },
   "WIKIWATCH": {
-   "count": 792,
-   "last": "2026-12-27 00:18:56"
+   "count": 793,
+   "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T08:29:19",
- "total": 64761
+ "generated_at": "2026-12-27T08:31:26",
+ "total": 64772
 }
