@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA ORL 94, TOR 84",
+   "detected_at": "2026-12-26 18:38:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600442"
+  },
+  {
    "detail": "NBA BKN 113, NOP 110",
    "detected_at": "2026-12-26 18:00:44",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600406"
-  },
-  {
-   "detail": "G League Cleveland Charge 123, Oklahoma City Blue 103",
-   "detected_at": "2026-12-20 18:39:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 24098,
-   "last": "2026-12-26 18:00:44"
+   "count": 24099,
+   "last": "2026-12-26 18:38:42"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T18:37:28",
- "total": 64633
+ "generated_at": "2026-12-26T18:38:46",
+ "total": 64634
 }
