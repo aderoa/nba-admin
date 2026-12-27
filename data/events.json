@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Albanian Superliga Besëlidhja 112, KS Partizani 41",
+   "detected_at": "2026-12-26 17:23:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2932864/boxscore"
+  },
+  {
+   "detail": "Albanian Superliga Skenderbeu 114, Pogradeci 85",
+   "detected_at": "2026-12-26 17:23:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2932866/boxscore"
+  },
+  {
    "detail": "William Howard (basketball)  ~ height_ft: 6 -> -",
    "detected_at": "2026-12-26 17:22:25",
    "source": "WIKI",
@@ -10444,20 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Montecatini-at-UEB-Gesteco-Cividale/529937"
-  },
-  {
-   "detail": "Spanish Segunda FEB CB Algeciras 77, Melilla Ciudad Del Deporte 68",
-   "detected_at": "2026-12-20 18:11:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Melilla-Ciudad-Del-Deporte-at-CB-Algeciras/527663"
-  },
-  {
-   "detail": "Spanish Segunda FEB + Tyrone Quincy → CB Algeciras",
-   "detected_at": "2026-12-20 18:10:58",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 24092,
-   "last": "2026-12-26 17:21:55"
+   "count": 24094,
+   "last": "2026-12-26 17:23:38"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T17:22:28",
- "total": 64626
+ "generated_at": "2026-12-26T17:23:45",
+ "total": 64628
 }
