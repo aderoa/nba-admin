@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Spanish ACB Valencia Basket 97, CB Girona 92",
+   "detected_at": "2026-12-27 12:00:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Valencia-Basket-at-CB-Girona/533535"
+  },
+  {
    "detail": "French Jeep Elite Le Mans Sarthe Basket 85, Cholet Basket 80",
    "detected_at": "2026-12-27 11:34:43",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/V%C3%ADt_Krej%C4%8D%C3%AD"
-  },
-  {
-   "detail": "A. J. Lawson  ~ weight_lb: 185 -> -",
-   "detected_at": "2026-12-21 09:30:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/A._J._Lawson"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 08:28:11"
   },
   "SCORES": {
-   "count": 24217,
-   "last": "2026-12-27 11:34:43"
+   "count": 24218,
+   "last": "2026-12-27 12:00:50"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T11:59:46",
- "total": 64822
+ "generated_at": "2026-12-27T12:01:25",
+ "total": 64823
 }
