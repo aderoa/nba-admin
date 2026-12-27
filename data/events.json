@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Kobe Bufkin  ~ team: Utah Jazz -> Free agent",
+   "detected_at": "2026-12-26 18:55:27",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Kobe_Bufkin"
+  },
+  {
+   "detail": "Kobe Bufkin  ~ league: NBA -> -",
+   "detected_at": "2026-12-26 18:55:27",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Kobe_Bufkin"
+  },
+  {
+   "detail": "Kobe Bufkin  ~ number: 0 -> -",
+   "detected_at": "2026-12-26 18:55:27",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Kobe_Bufkin"
+  },
+  {
+   "detail": "Kobe Bufkin  ~ CAREER  + Utah Jazz",
+   "detected_at": "2026-12-26 18:55:27",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Kobe_Bufkin"
+  },
+  {
+   "detail": "Kobe Bufkin  ~ CAREER  + 2026 →Salt Lake City Stars",
+   "detected_at": "2026-12-26 18:55:27",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Kobe_Bufkin"
+  },
+  {
    "detail": "NBA ORL 94, TOR 84",
    "detected_at": "2026-12-26 18:38:42",
    "source": "SCORES",
@@ -10423,41 +10458,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "German Pro B TSG Reutlingen Ravens 93, FC Bayern Munchen II 73",
-   "detected_at": "2026-12-20 19:13:04",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/TSG-Reutlingen-Ravens-at-FC-Bayern-Munchen-II/525764"
-  },
-  {
-   "detail": "German Pro B ~ MOVED Malik Idbihi → FC Bayern Munchen II (from Dragons Rhoendorf)",
-   "detected_at": "2026-12-20 19:12:58",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "BNXT League Kortrijk Spurs 105, Okapi Aalstar 85",
-   "detected_at": "2026-12-20 19:12:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Okapi-Aalstar-at-Kortrijk-Spurs/528012"
-  },
-  {
-   "detail": "NBA OKC 120, ATL 110",
-   "detected_at": "2026-12-20 18:39:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600405"
-  },
-  {
-   "detail": "NBA SAS 109, NOP 96",
-   "detected_at": "2026-12-20 18:39:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600406"
   }
  ],
  "feeds": {
@@ -10498,14 +10498,14 @@
    "last": "2026-12-25 18:55:14"
   },
   "WIKI": {
-   "count": 11686,
-   "last": "2026-12-26 17:46:27"
+   "count": 11691,
+   "last": "2026-12-26 18:55:27"
   },
   "WIKIWATCH": {
    "count": 790,
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T18:46:23",
- "total": 64634
+ "generated_at": "2026-12-26T18:55:29",
+ "total": 64639
 }
