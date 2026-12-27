@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Japanese B.One Gifu Swoops 84, Aomori Wat's 82",
+   "detected_at": "2026-12-27 00:43:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507502&tab=4"
+  },
+  {
+   "detail": "Japanese B.One Tokyo United 67, Earthfriends Tokyo Z 64",
+   "detected_at": "2026-12-27 00:43:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507508&tab=4"
+  },
+  {
    "detail": "Italian Lega Basket Serie A Virtus Bologna 109, Bertram Tortona 104",
    "detected_at": "2026-12-27 00:42:09",
    "source": "SCORES",
@@ -10451,20 +10465,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/BC-Khmelnytskyi-at-BC-Kharkiv/546795"
-  },
-  {
-   "detail": "Ukrainian Superleague ~ MOVED Nazar Korol → BC Kharkiv (from Stariy Lutsk Volyn)",
-   "detected_at": "2026-12-21 07:39:00",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Estonian-Latvian Basketball League Keila Coolbet 86, Viimsi 83",
-   "detected_at": "2026-12-21 07:38:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Viimsi-at-Keila-Coolbet/537128"
   }
  ],
  "feeds": {
@@ -10493,8 +10493,8 @@
    "last": "2026-12-26 22:18:29"
   },
   "SCORES": {
-   "count": 24161,
-   "last": "2026-12-27 00:42:09"
+   "count": 24163,
+   "last": "2026-12-27 00:43:26"
   },
   "SHEETS": {
    "count": 5492,
@@ -10513,6 +10513,6 @@
    "last": "2026-12-27 00:18:56"
   }
  },
- "generated_at": "2026-12-27T00:43:20",
- "total": 64723
+ "generated_at": "2026-12-27T00:44:53",
+ "total": 64725
 }
