@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Austin Spurs 108, Stockton Kings 102",
+   "detected_at": "2026-12-27 15:22:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Tunisian Pro A US Ansar 52, CS Hammam Sousse 48",
    "detected_at": "2026-12-27 15:19:14",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/New-Orleans-at-Incarnate-Word/542613"
-  },
-  {
-   "detail": "NCAA UAB 65, UNC Asheville 55",
-   "detected_at": "2026-12-21 16:19:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/UNC-Asheville-at-UAB/539154"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 08:28:11"
   },
   "SCORES": {
-   "count": 24236,
-   "last": "2026-12-27 15:19:14"
+   "count": 24237,
+   "last": "2026-12-27 15:22:23"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T15:21:44",
- "total": 64851
+ "generated_at": "2026-12-27T15:22:46",
+ "total": 64852
 }
