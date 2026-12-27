@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA BKN 113, NOP 110",
+   "detected_at": "2026-12-26 18:00:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600441"
+  },
+  {
    "detail": "Kazakhstan National League Almaty Legion 129, Barsy Atyrau farm 56",
    "detected_at": "2026-12-26 17:52:21",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "Hungarian NBIA Atomeromu SE 97, Oroszlanyi Sporteglet E Lions 70",
-   "detected_at": "2026-12-20 18:11:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Oroszlanyi-Sporteglet-E-Lions-at-Atomeromu-SE/535440"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 24097,
-   "last": "2026-12-26 17:52:21"
+   "count": 24098,
+   "last": "2026-12-26 18:00:44"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T17:58:51",
- "total": 64632
+ "generated_at": "2026-12-26T18:01:28",
+ "total": 64633
 }
