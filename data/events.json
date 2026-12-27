@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "Spanish ACB MoraBanc Andorra 96, Forca Lleida CE 85",
+   "detected_at": "2026-12-27 10:15:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Forca-Lleida-CE-at-MoraBanc-Andorra/533534"
+  },
+  {
+   "detail": "Italian Lega Basket Serie A Pallacanestro Trieste 2004 85, Dolomiti Energia Trento 78",
+   "detected_at": "2026-12-27 10:13:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Dolomiti-Energia-Trento-at-Pallacanestro-Trieste-2004/529654"
+  },
+  {
+   "detail": "French LNB Pro B Aix Maurienne Savoie Basket 113, ALM Evreux Basket 92",
+   "detected_at": "2026-12-27 10:09:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Aix-Maurienne-Savoie-Basket-at-ALM-Evreux-Basket/537964"
+  },
+  {
+   "detail": "French LNB Pro B Union La Rochelle 91, Quimper 82",
+   "detected_at": "2026-12-27 10:09:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Quimper-at-Union-La-Rochelle/537965"
+  },
+  {
+   "detail": "French LNB Pro B Orleans Loiret Basket 87, Caen Basket Calvados 69",
+   "detected_at": "2026-12-27 10:09:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Caen-Basket-Calvados-at-Orleans-Loiret-Basket/537966"
+  },
+  {
+   "detail": "French LNB Pro B Poitiers Basket 86 79, JA Vichy 73",
+   "detected_at": "2026-12-27 10:09:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/JA-Vichy-at-Poitiers-Basket-86/537967"
+  },
+  {
+   "detail": "French LNB Pro B Hermine Nantes Atlantique 84, Champagne Chalons Reims CB 78",
+   "detected_at": "2026-12-27 10:09:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Hermine-Nantes-Atlantique-at-Champagne-Chalons-Reims-CB/537968"
+  },
+  {
    "detail": "French Jeep Elite CSP Limoges 82, JL Bourg en Bresse 78",
    "detected_at": "2026-12-27 09:49:47",
    "source": "SCORES",
@@ -10409,52 +10458,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "Belarusian BPL ~ RETURN Dmitry Kontsevich → Brest Region II (from Brest Region)",
-   "detected_at": "2026-12-21 08:47:37",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "Belarusian BPL ~ MOVED Vladyslav Bondarchyk → Brest Region II (from Brest Region)",
-   "detected_at": "2026-12-21 08:47:37",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
-  },
-  {
-   "detail": "Lithuanian LKL Neptunas 103, Taurages 71",
-   "detected_at": "2026-12-21 08:47:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Neptunas-at-Taurages/532766"
-  },
-  {
-   "detail": "Lithuanian LKL ~ RETURN Simas Sarakauskas → Neptunas (from Neptuans Akvaservis Klaipeda)",
-   "detected_at": "2026-12-21 08:47:30",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "CHI  CHANGED Jones, Kam  -  col9: 1075459 -> 1075459.0",
-   "detected_at": "2026-12-21 08:45:22",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "CHI  CHANGED Robinson, Orlando  -  col9: 1075459.0 -> 211257.3867",
-   "detected_at": "2026-12-21 08:45:22",
-   "source": "SHEETS",
-   "type": "CHANGED"
-  },
-  {
-   "detail": "CHI  CHANGED TEAM SALARY (Art, I §1 (nnn)):  -  col9: 406298025.9 -> 405433824.3",
-   "detected_at": "2026-12-21 08:45:22",
-   "source": "SHEETS",
-   "type": "CHANGED"
   }
  ],
  "feeds": {
@@ -10483,8 +10486,8 @@
    "last": "2026-12-27 08:28:11"
   },
   "SCORES": {
-   "count": 24204,
-   "last": "2026-12-27 09:49:47"
+   "count": 24211,
+   "last": "2026-12-27 10:15:50"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T10:08:50",
- "total": 64809
+ "generated_at": "2026-12-27T10:18:29",
+ "total": 64816
 }
