@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Gary Trent Jr.  ~ number: - -> 2",
+   "detected_at": "2026-12-26 17:46:27",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Gary_Trent_Jr."
+  },
+  {
    "detail": "Mongolian National League Western Warriors 80, Omni Erdenet Miners 71",
    "detected_at": "2026-12-26 17:31:52",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/KB-Rahoveci-at-Vellaznimi-Gjakove/535936"
-  },
-  {
-   "detail": "Kosovo FBK ~ MOVED Cli'Ron Hornbeak → Vellaznimi Gjakove (from San Lorenzo de Almagro)",
-   "detected_at": "2026-12-20 18:11:13",
-   "source": "REALGM",
-   "type": "MOVED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10498,14 +10498,14 @@
    "last": "2026-12-25 18:55:14"
   },
   "WIKI": {
-   "count": 11685,
-   "last": "2026-12-26 17:22:25"
+   "count": 11686,
+   "last": "2026-12-26 17:46:27"
   },
   "WIKIWATCH": {
    "count": 790,
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T17:36:52",
- "total": 64629
+ "generated_at": "2026-12-26T17:46:32",
+ "total": 64630
 }
