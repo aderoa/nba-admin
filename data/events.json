@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA IND 118, UTA 114",
+   "detected_at": "2026-12-26 16:47:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600440"
+  },
+  {
    "detail": "Japanese B.League Toyota Alvark 83, Altiri Chiba 62",
    "detected_at": "2026-12-26 16:36:22",
    "source": "SCORES",
@@ -10442,13 +10449,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/Changwon-LG-Sakers-at-Suwon-KT-Sonicboom/531838"
-  },
-  {
-   "detail": "BNXT League CB Liege Mailleux 80, Stella Artois Leuven Bears 76",
-   "detected_at": "2026-12-19 16:47:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-19/CB-Liege-Mailleux-at-Stella-Artois-Leuven-Bears/528011"
   }
  ],
  "feeds": {
@@ -10477,8 +10477,8 @@
    "last": "2026-12-26 04:11:45"
   },
   "SCORES": {
-   "count": 23783,
-   "last": "2026-12-26 16:36:22"
+   "count": 23784,
+   "last": "2026-12-26 16:47:18"
   },
   "SHEETS": {
    "count": 5492,
@@ -10497,6 +10497,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T16:45:40",
- "total": 64314
+ "generated_at": "2026-12-26T16:47:21",
+ "total": 64315
 }
