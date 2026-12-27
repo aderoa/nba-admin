@@ -1,6 +1,32 @@
 {
  "events": [
   {
+   "detail": "2026-12-26  Utah Jazz signed guard Chucky Hepburn to a Two-Way Contract.",
+   "detected_at": "2026-12-26 19:50:36",
+   "source": "TRANSACTIONS",
+   "type": "Signing"
+  },
+  {
+   "detail": "2026-12-26  Utah Jazz waived guard Kobe Bufkin.",
+   "detected_at": "2026-12-26 19:50:36",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
+   "detail": "NBA DET 115, CHI 106",
+   "detected_at": "2026-12-26 19:48:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600443"
+  },
+  {
+   "detail": "NBA DAL 117, PHX 109",
+   "detected_at": "2026-12-26 19:48:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600444"
+  },
+  {
    "detail": "French LNB Pro B Antibes 81, Levallois Sport Club 74",
    "detected_at": "2026-12-26 19:33:43",
    "source": "SCORES",
@@ -10430,34 +10456,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Howard-at-UTEP/544691"
-  },
-  {
-   "detail": "Macedonian Superleague TFT Skopje 88, KK Madzari 85",
-   "detected_at": "2026-12-20 22:23:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/TFT-Skopje-at-KK-Madzari/545428"
-  },
-  {
-   "detail": "NBA IND 132, LAC 124",
-   "detected_at": "2026-12-20 21:46:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600409"
-  },
-  {
-   "detail": "NCAA Nevada 89, Loyola IL 86",
-   "detected_at": "2026-12-20 21:23:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Nevada-at-Loyola-IL/535346"
-  },
-  {
-   "detail": "NCAA Kent State 63, Omaha 56",
-   "detected_at": "2026-12-20 21:23:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-20/Kent-State-at-Omaha/544656"
   }
  ],
  "feeds": {
@@ -10486,16 +10484,16 @@
    "last": "2026-12-26 19:03:41"
   },
   "SCORES": {
-   "count": 24118,
-   "last": "2026-12-26 19:33:43"
+   "count": 24120,
+   "last": "2026-12-26 19:48:36"
   },
   "SHEETS": {
    "count": 5492,
    "last": "2026-12-22 07:17:19"
   },
   "TRANSACTIONS": {
-   "count": 751,
-   "last": "2026-12-25 18:55:14"
+   "count": 753,
+   "last": "2026-12-26 19:50:36"
   },
   "WIKI": {
    "count": 11691,
@@ -10506,6 +10504,6 @@
    "last": "2026-12-26 09:42:34"
   }
  },
- "generated_at": "2026-12-26T19:47:24",
- "total": 64663
+ "generated_at": "2026-12-26T19:50:48",
+ "total": 64667
 }
