@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALTARAJI 59, ALKHEWAILDIA 44",
+   "detected_at": "2026-12-28 12:05:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947360/boxscore"
+  },
+  {
+   "detail": "French Jeep Elite Chalon Sur Saone 87, ASVEL Basket 80",
+   "detected_at": "2026-12-28 12:04:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-28/ASVEL-Basket-at-Chalon-Sur-Saone/538658"
+  },
+  {
    "detail": "Jordan Loyd  ~ 31657: number -> 1",
    "detected_at": "2026-12-28 11:33:39",
    "source": "WIKIWATCH",
@@ -10442,20 +10456,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Enrique_Freeman"
-  },
-  {
-   "detail": "NCAA Montana State 115, Northwest WA 50",
-   "detected_at": "2026-12-22 16:08:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Northwest-WA-at-Montana-State/543161"
-  },
-  {
-   "detail": "NCAA Eastern Illinois 112, East West University 42",
-   "detected_at": "2026-12-22 16:08:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/East-West-University-at-Eastern-Illinois/543160"
   }
  ],
  "feeds": {
@@ -10484,8 +10484,8 @@
    "last": "2026-12-28 08:00:01"
   },
   "SCORES": {
-   "count": 24342,
-   "last": "2026-12-28 11:10:53"
+   "count": 24344,
+   "last": "2026-12-28 12:05:14"
   },
   "SHEETS": {
    "count": 5492,
@@ -10504,6 +10504,6 @@
    "last": "2026-12-28 11:33:39"
   }
  },
- "generated_at": "2026-12-28T12:04:28",
- "total": 65049
+ "generated_at": "2026-12-28T12:06:29",
+ "total": 65051
 }
