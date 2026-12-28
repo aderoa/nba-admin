@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA SAS 132, ATL 96",
+   "detected_at": "2026-12-27 18:34:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600453"
+  },
+  {
    "detail": "French Jeep Elite Nanterre 92 95, Boulazac Basket Dordogne 66",
    "detected_at": "2026-12-27 18:18:34",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Bnei-Herzelia-at-Hapoel-Beer-Sheva/536957"
-  },
-  {
-   "detail": "Cypriot Division A Proteas EKA AEL 80, Apollon Limassol BC 66",
-   "detected_at": "2026-12-21 18:28:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Apollon-Limassol-BC-at-Proteas-EKA-AEL/542082"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 18:18:30"
   },
   "SCORES": {
-   "count": 24247,
-   "last": "2026-12-27 18:18:34"
+   "count": 24248,
+   "last": "2026-12-27 18:34:58"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T18:31:44",
- "total": 64865
+ "generated_at": "2026-12-27T18:39:18",
+ "total": 64866
 }
