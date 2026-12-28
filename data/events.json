@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Southern 89, Southern New Orleans 67",
+   "detected_at": "2026-12-28 15:15:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654751"
+  },
+  {
    "detail": "Icelandic Premier League Alftanes 90, Stjarnan 89",
    "detected_at": "2026-12-28 14:33:43",
    "source": "SCORES",
@@ -10448,13 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup Telenet BC Oostende 105, NHSZ Szolnoki Olajbanyasz 69",
-   "detected_at": "2026-12-22 18:18:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Telenet-BC-Oostende-at-NHSZ-Szolnoki-Olajbanyasz/545307"
   }
  ],
  "feeds": {
@@ -10483,8 +10483,8 @@
    "last": "2026-12-28 08:00:01"
   },
   "SCORES": {
-   "count": 24347,
-   "last": "2026-12-28 14:33:43"
+   "count": 24348,
+   "last": "2026-12-28 15:15:27"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10503,6 @@
    "last": "2026-12-28 13:29:45"
   }
  },
- "generated_at": "2026-12-28T15:11:59",
- "total": 65060
+ "generated_at": "2026-12-28T15:21:18",
+ "total": 65061
 }
