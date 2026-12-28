@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA GSW 105, MIN 104",
+   "detected_at": "2026-12-27 20:15:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600455"
+  },
+  {
    "detail": "NBA DEN 125, IND 102",
    "detected_at": "2026-12-27 19:39:13",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Toccoa-Falls-at-Winthrop/543151"
-  },
-  {
-   "detail": "NCAA UNC Greensboro 97, Carolina 61",
-   "detected_at": "2026-12-21 19:38:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Carolina-at-UNC-Greensboro/543149"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 19:27:09"
   },
   "SCORES": {
-   "count": 24263,
-   "last": "2026-12-27 19:39:13"
+   "count": 24264,
+   "last": "2026-12-27 20:15:31"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T20:13:50",
- "total": 64886
+ "generated_at": "2026-12-27T20:16:28",
+ "total": 64887
 }
