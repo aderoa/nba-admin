@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALULA 92, ALSALAM 70",
+   "detected_at": "2026-12-28 09:04:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947345/boxscore"
+  },
+  {
    "detail": "Brazilian NBB Corinthians 70, Uniao Corinthians 65",
    "detected_at": "2026-12-28 08:00:10",
    "source": "SCORES",
@@ -10449,13 +10456,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Mississippi-Valley-State-at-Ohio-State/537572"
-  },
-  {
-   "detail": "NCAA Brown 78, Stony Brook 71",
-   "detected_at": "2026-12-22 16:07:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Stony-Brook-at-Brown/532558"
   }
  ],
  "feeds": {
@@ -10484,8 +10484,8 @@
    "last": "2026-12-28 08:00:01"
   },
   "SCORES": {
-   "count": 24337,
-   "last": "2026-12-28 08:00:10"
+   "count": 24338,
+   "last": "2026-12-28 09:04:56"
   },
   "SHEETS": {
    "count": 5492,
@@ -10504,6 +10504,6 @@
    "last": "2026-12-28 06:57:06"
   }
  },
- "generated_at": "2026-12-28T09:01:28",
- "total": 65038
+ "generated_at": "2026-12-28T09:10:20",
+ "total": 65039
 }
