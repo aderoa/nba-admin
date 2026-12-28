@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "DeMar DeRozan  ~ team: Denver Nuggets -> -",
+   "detected_at": "2026-12-28 13:25:37",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/DeMar_DeRozan"
+  },
+  {
+   "detail": "DeMar DeRozan  ~ number: 10 -> -",
+   "detected_at": "2026-12-28 13:25:37",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/DeMar_DeRozan"
+  },
+  {
+   "detail": "DeMar DeRozan  ~ CAREER  + Denver Nuggets",
+   "detected_at": "2026-12-28 13:25:37",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/DeMar_DeRozan"
+  },
+  {
    "detail": "NCAA St Bonaventure 88, Roberts Wesleyan College 41",
    "detected_at": "2026-12-28 13:15:32",
    "source": "SCORES",
@@ -10435,27 +10456,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/UCAM-Murcia-CB-at-OpenJobMetis-Varese/534210"
-  },
-  {
-   "detail": "Basketball Champions League Europe Lietuvos Rytas 109, Sabah BC 99",
-   "detected_at": "2026-12-22 17:10:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Lietuvos-Rytas-at-Sabah-BC/534208"
-  },
-  {
-   "detail": "Basketball Champions League Europe Nanterre 92 91, Trabzonspor 84",
-   "detected_at": "2026-12-22 17:10:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Trabzonspor-at-Nanterre-92/534207"
-  },
-  {
-   "detail": "FIBA Europe Cup CS Dinamo Bucuresti 75, Zastal Zielona Gora 68",
-   "detected_at": "2026-12-22 17:10:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Zastal-Zielona-Gora-at-CS-Dinamo-Bucuresti/545306"
   }
  ],
  "feeds": {
@@ -10496,14 +10496,14 @@
    "last": "2026-12-26 19:50:36"
   },
   "WIKI": {
-   "count": 11775,
-   "last": "2026-12-28 11:33:26"
+   "count": 11778,
+   "last": "2026-12-28 13:25:37"
   },
   "WIKIWATCH": {
    "count": 795,
    "last": "2026-12-28 11:33:39"
   }
  },
- "generated_at": "2026-12-28T13:18:28",
- "total": 65053
+ "generated_at": "2026-12-28T13:29:35",
+ "total": 65056
 }
