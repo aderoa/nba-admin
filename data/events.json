@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA St Bonaventure 88, Roberts Wesleyan College 41",
+   "detected_at": "2026-12-28 13:15:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656055"
+  },
+  {
    "detail": "Chinese CBA Guangzhou Loong Lions 84, Jiangsu Kendia 81",
    "detected_at": "2026-12-28 12:19:42",
    "source": "SCORES",
@@ -10449,13 +10456,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Zastal-Zielona-Gora-at-CS-Dinamo-Bucuresti/545306"
-  },
-  {
-   "detail": "FIBA Europe Cup BC Rilski Sportist 86, Kolossos Rodou BC 85",
-   "detected_at": "2026-12-22 17:10:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/BC-Rilski-Sportist-at-Kolossos-Rodou-BC/545305"
   }
  ],
  "feeds": {
@@ -10484,8 +10484,8 @@
    "last": "2026-12-28 08:00:01"
   },
   "SCORES": {
-   "count": 24345,
-   "last": "2026-12-28 12:19:42"
+   "count": 24346,
+   "last": "2026-12-28 13:15:32"
   },
   "SHEETS": {
    "count": 5492,
@@ -10504,6 +10504,6 @@
    "last": "2026-12-28 11:33:39"
   }
  },
- "generated_at": "2026-12-28T13:15:25",
- "total": 65052
+ "generated_at": "2026-12-28T13:16:44",
+ "total": 65053
 }
