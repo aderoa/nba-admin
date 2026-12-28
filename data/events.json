@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA DEN 125, IND 102",
+   "detected_at": "2026-12-27 19:39:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600454"
+  },
+  {
+   "detail": "G League Raptors 905 129, Cleveland Charge 105",
+   "detected_at": "2026-12-27 19:39:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "South Korean KBL Suwon KT Sonicboom 87, Jeonju KCC Egis 78",
    "detected_at": "2026-12-27 19:27:14",
    "source": "SCORES",
@@ -146,13 +160,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Eisbaren-Bremerhaven-at-Giessen-46ers/528208"
-  },
-  {
-   "detail": "G League Raptors 905 129, Cleveland Charge 105",
-   "detected_at": "2026-12-27 18:55:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "NBA DET 104, POR 97",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Carolina-at-UNC-Greensboro/543149"
-  },
-  {
-   "detail": "NCAA Iowa 76, Alabama 69",
-   "detected_at": "2026-12-21 19:38:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Iowa-at-Alabama/529022"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 19:27:09"
   },
   "SCORES": {
-   "count": 24262,
-   "last": "2026-12-27 19:27:14"
+   "count": 24263,
+   "last": "2026-12-27 19:39:13"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T19:37:41",
- "total": 64885
+ "generated_at": "2026-12-27T19:39:22",
+ "total": 64886
 }
