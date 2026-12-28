@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA LAL 110, MEM 98",
+   "detected_at": "2026-12-27 20:37:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600457"
+  },
+  {
+   "detail": "G League Rio Grande Valley Vipers 125, Santa Cruz Warriors 103",
+   "detected_at": "2026-12-27 20:37:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "Swedish Basketligan KFUM Nassjo Basket 100, Uppsala Basket 88",
    "detected_at": "2026-12-27 20:35:20",
    "source": "SCORES",
@@ -10444,20 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600417"
-  },
-  {
-   "detail": "NCAA Southern Indiana 107, Wright State Lake 62",
-   "detected_at": "2026-12-21 19:39:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Wright-State-Lake-at-Southern-Indiana/542181"
-  },
-  {
-   "detail": "NCAA West Georgia 98, Queens University 92",
-   "detected_at": "2026-12-21 19:39:47",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Queens-University-at-West-Georgia/538554"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 19:27:09"
   },
   "SCORES": {
-   "count": 24272,
-   "last": "2026-12-27 20:35:20"
+   "count": 24274,
+   "last": "2026-12-27 20:37:49"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T20:35:54",
- "total": 64895
+ "generated_at": "2026-12-27T20:38:24",
+ "total": 64897
 }
