@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DET 104, POR 97",
+   "detected_at": "2026-12-27 18:46:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600452"
+  },
+  {
    "detail": "NBA SAS 132, ATL 96",
    "detected_at": "2026-12-27 18:34:58",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Israeli BSL Bnei Herzelia 84, Hapoel Beer Sheva 83",
-   "detected_at": "2026-12-21 18:28:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-21/Bnei-Herzelia-at-Hapoel-Beer-Sheva/536957"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 18:18:30"
   },
   "SCORES": {
-   "count": 24248,
-   "last": "2026-12-27 18:34:58"
+   "count": 24249,
+   "last": "2026-12-27 18:46:19"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T18:45:20",
- "total": 64866
+ "generated_at": "2026-12-27T18:47:21",
+ "total": 64867
 }
