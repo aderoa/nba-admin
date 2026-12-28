@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Saudi Basketball League ALKHALEEJ 70, ALWEHDAH 46",
+   "detected_at": "2026-12-28 07:04:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947389/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League OHOD 79, ALQADSIAH 58",
+   "detected_at": "2026-12-28 07:04:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2968461/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALITTEHAD 93, ALFATEH 86",
+   "detected_at": "2026-12-28 07:04:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2968462/boxscore"
+  },
+  {
    "detail": "Talen Horton-Tucker  ~ 121522: position -> Small forward / shooting guard",
    "detected_at": "2026-12-28 06:57:06",
    "source": "WIKIWATCH",
@@ -10435,26 +10456,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "G League Noblesville Boom 140, Oklahoma City Blue 106",
-   "detected_at": "2026-12-22 11:46:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "Qatari QBL Al Ahli 106, Al Khor 73",
-   "detected_at": "2026-12-22 09:21:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2963304/boxscore"
-  },
-  {
-   "detail": "LAL  CHANGED Doncic, Luka  -  col3: 51033600.0 -> 49488300.0, col4: 55116288.0 -> 53447364, col5: 59198976.0 -> 57406428, col9: 165348864 -> 160342092",
-   "detected_at": "2026-12-22 07:17:19",
-   "source": "SHEETS",
-   "type": "CHANGED"
   }
  ],
  "feeds": {
@@ -10483,8 +10484,8 @@
    "last": "2026-12-28 06:56:20"
   },
   "SCORES": {
-   "count": 24327,
-   "last": "2026-12-28 06:56:31"
+   "count": 24330,
+   "last": "2026-12-28 07:04:47"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10504,6 @@
    "last": "2026-12-28 06:57:06"
   }
  },
- "generated_at": "2026-12-28T07:04:24",
- "total": 65006
+ "generated_at": "2026-12-28T07:06:26",
+ "total": 65009
 }
