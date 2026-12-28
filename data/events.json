@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Jordan Loyd  ~ number: 1 -> 10",
+   "detected_at": "2026-12-28 11:33:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jordan_Loyd"
+  },
+  {
    "detail": "Chinese CBA Tianjin Ronggang 106, Jilin Northeast 97",
    "detected_at": "2026-12-28 11:10:53",
    "source": "SCORES",
@@ -10449,13 +10456,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Grace-University-CA-at-Cal-State-Fullerton/539824"
-  },
-  {
-   "detail": "NCAA Texas Southern 83, Rice 79",
-   "detected_at": "2026-12-22 16:08:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Texas-Southern-at-Rice/540315"
   }
  ],
  "feeds": {
@@ -10496,14 +10496,14 @@
    "last": "2026-12-26 19:50:36"
   },
   "WIKI": {
-   "count": 11774,
-   "last": "2026-12-28 10:47:24"
+   "count": 11775,
+   "last": "2026-12-28 11:33:26"
   },
   "WIKIWATCH": {
    "count": 794,
    "last": "2026-12-28 06:57:06"
   }
  },
- "generated_at": "2026-12-28T11:23:50",
- "total": 65047
+ "generated_at": "2026-12-28T11:33:30",
+ "total": 65048
 }
