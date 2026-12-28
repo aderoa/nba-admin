@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "Italian Lega Basket Serie A Grissin Bon Reggio Emilia 106, Givova Scafati 104",
+   "detected_at": "2026-12-27 23:54:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Grissin-Bon-Reggio-Emilia-at-Givova-Scafati/529658"
+  },
+  {
+   "detail": "Italian Lega Basket Serie A ~ MOVED Mustapha Amzil → Givova Scafati (from Merkezefendi Belediyesi Denizli Basket)",
+   "detected_at": "2026-12-27 23:54:44",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Italian Lega Basket Serie A Roma SPQR 94, Acqua San Bernardo Cantu 89",
+   "detected_at": "2026-12-27 23:54:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Acqua-San-Bernardo-Cantu-at-Roma-SPQR/529657"
+  },
+  {
+   "detail": "Japanese B.League Link Tochigi Brex 93, Kobe Storks 74",
+   "detected_at": "2026-12-27 23:54:31",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Kobe-Storks-at-Link-Tochigi-Brex/524986"
+  },
+  {
    "detail": "Lebanese Division A Atlas Ferzol 77, Beirut Club 74",
    "detected_at": "2026-12-27 22:49:24",
    "source": "SCORES",
@@ -729,13 +757,6 @@
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/UCAM-Murcia-CB-at-Monbus-Obradoiro/533536"
   },
   {
-   "detail": "Italian Lega Basket Serie A Grissin Bon Reggio Emilia 106, Givova Scafati 104",
-   "detected_at": "2026-12-27 12:12:45",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Grissin-Bon-Reggio-Emilia-at-Givova-Scafati/529658"
-  },
-  {
    "detail": "Deonte Burton (basketball, born 1994)  ~ team: NLEX Road Warriors -> Free agent",
    "detected_at": "2026-12-27 12:10:25",
    "source": "WIKI",
@@ -1009,13 +1030,6 @@
    "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951477/boxscore"
   },
   {
-   "detail": "Japanese B.League Link Tochigi Brex 93, Kobe Storks 74",
-   "detected_at": "2026-12-27 08:37:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Kobe-Storks-at-Link-Tochigi-Brex/524986"
-  },
-  {
    "detail": "Japanese B.League Aishin Sea Horses 77, Sanen Neophoenix 64",
    "detected_at": "2026-12-27 08:37:44",
    "source": "SCORES",
@@ -1109,13 +1123,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-26/KK-Partizan-at-U-Banca-Transilvania-Cluj-Napoca/537507"
-  },
-  {
-   "detail": "Italian Lega Basket Serie A Roma SPQR 94, Acqua San Bernardo Cantu 89",
-   "detected_at": "2026-12-27 08:28:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Acqua-San-Bernardo-Cantu-at-Roma-SPQR/529657"
   },
   {
    "detail": "Adriatic League Liga ABA Buducnost Voli Podgorica 94, FMP Beograd 73",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Northern-Illinois-at-Arizona/530579"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Reale Mutua Torino 78, Banco di Sardegna Sassari 72",
-   "detected_at": "2026-12-21 20:47:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Banco-di-Sardegna-Sassari-at-Reale-Mutua-Torino/529945"
   }
  ],
  "feeds": {
@@ -10482,12 +10482,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12855,
-   "last": "2026-12-27 22:49:21"
+   "count": 12856,
+   "last": "2026-12-27 23:54:44"
   },
   "SCORES": {
    "count": 24282,
-   "last": "2026-12-27 22:49:24"
+   "last": "2026-12-27 23:54:50"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T23:46:25",
- "total": 64911
+ "generated_at": "2026-12-27T23:55:45",
+ "total": 64912
 }
