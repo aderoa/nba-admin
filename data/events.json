@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA NYK 115, BKN 106",
+   "detected_at": "2026-12-27 18:01:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600449"
+  },
+  {
+   "detail": "NBA UTA 122, SAC 117",
+   "detected_at": "2026-12-27 18:01:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600451"
+  },
+  {
    "detail": "NBA CLE 123, WAS 104",
    "detected_at": "2026-12-27 17:40:42",
    "source": "SCORES",
@@ -10444,20 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-20/Spartak-Pleven-at-BC-Levski-Lukoil/539923"
-  },
-  {
-   "detail": "Bulgarian NBL + Georgi Georgiev → BC Levski Lukoil",
-   "detected_at": "2026-12-21 17:21:29",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "NCAA Florida International 123, Trinity College of Jacksonville 48",
-   "detected_at": "2026-12-21 16:20:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-21/Trinity-College-of-Jacksonville-at-Florida-International/546354"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 08:28:11"
   },
   "SCORES": {
-   "count": 24241,
-   "last": "2026-12-27 17:40:42"
+   "count": 24243,
+   "last": "2026-12-27 18:01:02"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T17:59:44",
- "total": 64856
+ "generated_at": "2026-12-27T18:01:26",
+ "total": 64858
 }
