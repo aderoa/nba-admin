@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA PHI 119, LAC 117",
+   "detected_at": "2026-12-27 21:34:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600456"
+  },
+  {
    "detail": "NBA LAL 110, MEM 98",
    "detected_at": "2026-12-27 20:37:49",
    "source": "SCORES",
@@ -10451,13 +10458,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600416"
-  },
-  {
-   "detail": "NBA SAS 118, MIL 103",
-   "detected_at": "2026-12-21 19:59:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600417"
   }
  ],
  "feeds": {
@@ -10486,8 +10486,8 @@
    "last": "2026-12-27 19:27:09"
   },
   "SCORES": {
-   "count": 24274,
-   "last": "2026-12-27 20:37:49"
+   "count": 24275,
+   "last": "2026-12-27 21:34:25"
   },
   "SHEETS": {
    "count": 5492,
@@ -10506,6 +10506,6 @@
    "last": "2026-12-27 08:29:26"
   }
  },
- "generated_at": "2026-12-27T21:32:48",
- "total": 64897
+ "generated_at": "2026-12-27T21:41:11",
+ "total": 64898
 }
