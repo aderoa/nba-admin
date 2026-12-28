@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Jordan Loyd  ~ 31657: number -> 1",
+   "detected_at": "2026-12-28 11:33:39",
+   "source": "WIKIWATCH",
+   "type": "FIELD",
+   "url": "10"
+  },
+  {
    "detail": "Jordan Loyd  ~ number: 1 -> 10",
    "detected_at": "2026-12-28 11:33:26",
    "source": "WIKI",
@@ -10449,13 +10456,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/East-West-University-at-Eastern-Illinois/543160"
-  },
-  {
-   "detail": "NCAA Cal State Fullerton 108, Grace University CA 44",
-   "detected_at": "2026-12-22 16:08:38",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Grace-University-CA-at-Cal-State-Fullerton/539824"
   }
  ],
  "feeds": {
@@ -10500,10 +10500,10 @@
    "last": "2026-12-28 11:33:26"
   },
   "WIKIWATCH": {
-   "count": 794,
-   "last": "2026-12-28 06:57:06"
+   "count": 795,
+   "last": "2026-12-28 11:33:39"
   }
  },
- "generated_at": "2026-12-28T11:33:30",
- "total": 65048
+ "generated_at": "2026-12-28T11:35:30",
+ "total": 65049
 }
