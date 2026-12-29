@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Central Michigan 92, Michigan Dearborn 75",
+   "detected_at": "2026-12-29 15:15:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649950"
+  },
+  {
    "detail": "Draymond Green  ~ CAREER  + –2026 Golden State Warriors",
    "detected_at": "2026-12-29 14:38:24",
    "source": "WIKI",
@@ -10440,13 +10447,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Johnathan_Williams"
-  },
-  {
-   "detail": "Noah Locke  ~ league: LNB Élite Champions League -> LNB Élite",
-   "detected_at": "2026-12-23 13:38:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Noah_Locke"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24467,
-   "last": "2026-12-29 14:12:19"
+   "count": 24468,
+   "last": "2026-12-29 15:15:36"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T15:15:24",
- "total": 65283
+ "generated_at": "2026-12-29T15:23:27",
+ "total": 65284
 }
