@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Eurocup JL Bourg en Bresse 89, BV Chemnitz 99 82",
+   "detected_at": "2026-12-29 12:44:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/BV-Chemnitz-99-at-JL-Bourg-en-Bresse/527412"
+  },
+  {
+   "detail": "Eurocup Bahcesehir Koleji 83, PAOK BC 72",
+   "detected_at": "2026-12-29 12:44:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/Bahcesehir-Koleji-at-PAOK-BC/527406"
+  },
+  {
    "detail": "Moses Moody  ~ number: - -> 4",
    "detected_at": "2026-12-29 12:20:25",
    "source": "WIKI",
@@ -10433,20 +10447,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Marcus_Keene"
-  },
-  {
-   "detail": "Brady Manek  ~ league: Basketbol Süper Ligi FIBA Champions League -> Basketbol Süper Ligi",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Brady_Manek"
-  },
-  {
-   "detail": "Yiğit Arslan  ~ league: BSL FIBA Champions League -> BSL",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Yi%C4%9Fit_Arslan"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24451,
-   "last": "2026-12-29 11:58:20"
+   "count": 24453,
+   "last": "2026-12-29 12:44:53"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T12:44:33",
- "total": 65265
+ "generated_at": "2026-12-29T12:46:25",
+ "total": 65267
 }
