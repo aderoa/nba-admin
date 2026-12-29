@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Adriatic League 2 KK Sutjeska 89, KK Sloboda Uzice 85",
+   "detected_at": "2026-12-29 13:13:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://druga.aba-liga.com/match-live/30/26/2"
+  },
+  {
+   "detail": "Eurocup Umana Venezia 83, Lenovo Tenerife 79",
+   "detected_at": "2026-12-29 13:12:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/Lenovo-Tenerife-at-Umana-Venezia/527413"
+  },
+  {
+   "detail": "Euroleague Hapoel Tel Aviv 91, Maccabi FOX Tel Aviv 89",
+   "detected_at": "2026-12-29 13:12:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/Maccabi-FOX-Tel-Aviv-at-Hapoel-Tel-Aviv/526980"
+  },
+  {
    "detail": "Eurocup Bertram Tortona 86, Rostock Seawolves 58",
    "detected_at": "2026-12-29 12:57:37",
    "source": "SCORES",
@@ -10426,27 +10447,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Emanuel_Terry"
-  },
-  {
-   "detail": "Yiğit Hamza Mestoğlu  ~ league: Basketbol Süper Ligi FIBA Champions League -> Basketbol Süper Ligi",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Yi%C4%9Fit_Hamza_Mesto%C4%9Flu"
-  },
-  {
-   "detail": "Tolga Geçim  ~ league: Basketbol Süper Ligi FIBA Champions League -> Basketbol Süper Ligi",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Tolga_Ge%C3%A7im"
-  },
-  {
-   "detail": "Rıdvan Öncel  ~ league: Basketbol Süper Ligi FIBA Champions League -> Basketbol Süper Ligi",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/R%C4%B1dvan_%C3%96ncel"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24454,
-   "last": "2026-12-29 12:57:37"
+   "count": 24457,
+   "last": "2026-12-29 13:13:27"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T13:11:29",
- "total": 65268
+ "generated_at": "2026-12-29T13:13:29",
+ "total": 65271
 }
