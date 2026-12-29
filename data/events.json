@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "G League Noblesville Boom 169, Motor City Cruise 116",
+   "detected_at": "2026-12-29 15:33:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Capital City Go-Go 115, College Park Skyhawks 112",
+   "detected_at": "2026-12-29 15:33:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Central Michigan 92, Michigan Dearborn 75",
    "detected_at": "2026-12-29 15:15:36",
    "source": "SCORES",
@@ -20,13 +34,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Draymond_Green"
-  },
-  {
-   "detail": "G League Noblesville Boom 164, Motor City Cruise 113",
-   "detected_at": "2026-12-29 14:12:19",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   },
   {
    "detail": "Euroleague KK Partizan 88, Zalgiris 76",
@@ -10440,13 +10447,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Malcolm_Cazalon"
-  },
-  {
-   "detail": "Johnathan Williams  ~ league: LNB Élite Champions League -> LNB Élite",
-   "detected_at": "2026-12-23 13:38:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Johnathan_Williams"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24468,
-   "last": "2026-12-29 15:15:36"
+   "count": 24469,
+   "last": "2026-12-29 15:33:30"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T15:33:24",
- "total": 65284
+ "generated_at": "2026-12-29T15:35:22",
+ "total": 65285
 }
