@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "DeMar DeRozan  ~ team: - -> Free agent",
+   "detected_at": "2026-12-28 18:05:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/DeMar_DeRozan"
+  },
+  {
+   "detail": "DeMar DeRozan  ~ league: NBA -> -",
+   "detected_at": "2026-12-28 18:05:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/DeMar_DeRozan"
+  },
+  {
+   "detail": "Colby Jones  ~ team: Free agent -> Altiri Chiba",
+   "detected_at": "2026-12-28 18:05:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Colby_Jones"
+  },
+  {
+   "detail": "Colby Jones  ~ league: - -> B.League",
+   "detected_at": "2026-12-28 18:05:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Colby_Jones"
+  },
+  {
+   "detail": "Colby Jones  ~ number: - -> 10",
+   "detected_at": "2026-12-28 18:05:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Colby_Jones"
+  },
+  {
+   "detail": "Colby Jones  ~ CAREER  + 2026–present Altiri Chiba",
+   "detected_at": "2026-12-28 18:05:24",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Colby_Jones"
+  },
+  {
+   "detail": "NCAA Kentucky 73, Gardner Webb 60",
+   "detected_at": "2026-12-28 18:00:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649530"
+  },
+  {
+   "detail": "NCAA Presbyterian 84, Columbia International 53",
+   "detected_at": "2026-12-28 18:00:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655559"
+  },
+  {
    "detail": "NCAA Towson 72, Johns Hopkins 68",
    "detected_at": "2026-12-28 17:48:56",
    "source": "SCORES",
@@ -10399,62 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600421"
-  },
-  {
-   "detail": "Enrique Freeman  ~ height_in: 8 -> 7",
-   "detected_at": "2026-12-22 19:48:18",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Enrique_Freeman"
-  },
-  {
-   "detail": "Uruguayan LUB NACIONAL 93, LARRAÑAGA 76",
-   "detected_at": "2026-12-22 19:41:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919719/summary"
-  },
-  {
-   "detail": "Uruguayan LUB AGUADA 88, MALVIN 81",
-   "detected_at": "2026-12-22 19:41:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/FUBB/en/match/2919724/summary"
-  },
-  {
-   "detail": "G League Mexico City Capitanes 109, Cleveland Charge 108",
-   "detected_at": "2026-12-22 19:32:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
-  },
-  {
-   "detail": "NCAA Tennessee Tech 95, Mercer 86",
-   "detected_at": "2026-12-22 19:30:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Mercer-at-Tennessee-Tech-/533668"
-  },
-  {
-   "detail": "NCAA San Jose State 83, UC San Diego 67",
-   "detected_at": "2026-12-22 19:30:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/UC-San-Diego-at-San-Jose-State/532556"
-  },
-  {
-   "detail": "NCAA Temple 78, Princeton 67",
-   "detected_at": "2026-12-22 19:30:20",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Temple-at-Princeton/542618"
-  },
-  {
-   "detail": "NCAA Drake 79, Southern Illinois 70",
-   "detected_at": "2026-12-22 19:30:10",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Southern-Illinois-at-Drake/541555"
   }
  ],
  "feeds": {
@@ -10483,8 +10483,8 @@
    "last": "2026-12-28 08:00:01"
   },
   "SCORES": {
-   "count": 24361,
-   "last": "2026-12-28 17:48:56"
+   "count": 24363,
+   "last": "2026-12-28 18:00:27"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,14 +10495,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11784,
-   "last": "2026-12-28 17:20:24"
+   "count": 11790,
+   "last": "2026-12-28 18:05:24"
   },
   "WIKIWATCH": {
    "count": 799,
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-28T17:56:43",
- "total": 65082
+ "generated_at": "2026-12-28T18:05:29",
+ "total": 65090
 }
