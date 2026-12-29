@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA Stonehill 55, Dartmouth 47",
+   "detected_at": "2026-12-29 13:15:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650294"
+  },
+  {
+   "detail": "NCAA Houston 95, Texas AM CC 58",
+   "detected_at": "2026-12-29 13:15:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652621"
+  },
+  {
+   "detail": "NCAA Harvard 75, Bryant 51",
+   "detected_at": "2026-12-29 13:15:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655446"
+  },
+  {
+   "detail": "NCAA UMass Lowell 85, Emerson College 52",
+   "detected_at": "2026-12-29 13:15:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6660600"
+  },
+  {
    "detail": "Adriatic League 2 KK Sutjeska 89, KK Sloboda Uzice 85",
    "detected_at": "2026-12-29 13:13:27",
    "source": "SCORES",
@@ -10419,34 +10447,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Xavier_Tillman"
-  },
-  {
-   "detail": "Shaquille Harrison  ~ league: Basketbol Süper Ligi BCL -> Basketbol Süper Ligi",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Shaquille_Harrison"
-  },
-  {
-   "detail": "Tyler Cook  ~ league: Basketbol Süper Ligi FIBA Champions League -> Basketbol Süper Ligi",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Tyler_Cook"
-  },
-  {
-   "detail": "Trevon Scott  ~ league: Basketball Bundesliga Basketball Champions League -> Basketball Bundesliga",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Trevon_Scott"
-  },
-  {
-   "detail": "Emanuel Terry  ~ league: Basketbol Süper Ligi FIBA Champions League -> Basketbol Süper Ligi",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Emanuel_Terry"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24457,
-   "last": "2026-12-29 13:13:27"
+   "count": 24461,
+   "last": "2026-12-29 13:15:39"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T13:14:45",
- "total": 65271
+ "generated_at": "2026-12-29T13:15:43",
+ "total": 65275
 }
