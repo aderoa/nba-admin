@@ -1,6 +1,125 @@
 {
  "events": [
   {
+   "detail": "Brazilian NBB Franca 79, Osasco Basquete 67",
+   "detected_at": "2026-12-28 22:22:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Franca-at-Osasco-Basquete/545529"
+  },
+  {
+   "detail": "Brazilian NBB ~ RETURN Anthony Harris → Osasco Basquete (from Bauru)",
+   "detected_at": "2026-12-28 22:22:01",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Brazilian NBB Mogi das Cruzes 88, Pato Basquete 69",
+   "detected_at": "2026-12-28 22:21:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Pato-Basquete-at-Mogi-das-Cruzes/545531"
+  },
+  {
+   "detail": "Serbian KLS KK Nis 74, KK Tamis 56",
+   "detected_at": "2026-12-28 22:21:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/KK-Nis-at-KK-Tamis/545751"
+  },
+  {
+   "detail": "Serbian KLS ~ MOVED Dorde Simic → KK Nis (from Abu Dhabi Wildcats)",
+   "detected_at": "2026-12-28 22:21:41",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Serbian KLS + Mihailo Nikolic → KK Tamis",
+   "detected_at": "2026-12-28 22:21:41",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Czech NBL BK Decin 91, Nova Hut Ostrava 82",
+   "detected_at": "2026-12-28 22:21:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/BK-Decin-at-Nova-Hut-Ostrava/527533"
+  },
+  {
+   "detail": "Czech NBL SLUNETA Usti nad Labem 80, BK JIP Pardubice 78",
+   "detected_at": "2026-12-28 22:21:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/SLUNETA-Usti-nad-Labem-at-BK-JIP-Pardubice/527534"
+  },
+  {
+   "detail": "Super League Basketball Newcastle Eagles 91, Leicester Riders 76",
+   "detected_at": "2026-12-28 22:21:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Newcastle-Eagles-at-Leicester-Riders/535597"
+  },
+  {
+   "detail": "Super League Basketball + Fahad Abdelalim Saeed → Leicester Riders",
+   "detected_at": "2026-12-28 22:21:10",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Czech NBL USK Praha 87, Olomoucko Prostejov 74",
+   "detected_at": "2026-12-28 22:21:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/USK-Praha-at-Olomoucko-Prostejov/527536"
+  },
+  {
+   "detail": "Czech NBL Sokol Srsni Pisek 92, SK Slavia Praha ERA NBK 86",
+   "detected_at": "2026-12-28 22:20:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Sokol-Srsni-Pisek-at-SK-Slavia-Praha-ERA-NBK/527532"
+  },
+  {
+   "detail": "German BBL Veolia Towers Hamburg 95, ALBA Berlin 91",
+   "detected_at": "2026-12-28 22:20:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/ALBA-Berlin-at-Veolia-Towers-Hamburg/528720"
+  },
+  {
+   "detail": "German BBL ~ MOVED Danny Egbe → Veolia Towers Hamburg (from SC Rist Wedel)",
+   "detected_at": "2026-12-28 22:20:40",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "BNXT League Stella Artois Leuven Bears 84, Landstede Zwolle 78",
+   "detected_at": "2026-12-28 22:20:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-27/Stella-Artois-Leuven-Bears-at-Landstede-Zwolle/528019"
+  },
+  {
+   "detail": "BNXT League + Maxime Drooghmans → Stella Artois Leuven Bears",
+   "detected_at": "2026-12-28 22:20:28",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "G League San Diego Clippers 118, Coachella Valley Lakers 112",
+   "detected_at": "2026-12-28 22:16:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Arizona 91, Incarnate Word 61",
    "detected_at": "2026-12-28 21:15:46",
    "source": "SCORES",
@@ -3129,13 +3248,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507506&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 80, Kanazawa Samuraiz 78",
-   "detected_at": "2026-12-27 00:12:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507514&tab=4"
   },
   {
    "detail": "Japanese B.One Tokushima Gambarous 78, Tryhoop Okayama 68",
@@ -10343,118 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Cal-Poly-at-UNLV/539822"
-  },
-  {
-   "detail": "NCAA Samford 78, Chattanooga 74",
-   "detected_at": "2026-12-23 04:29:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Samford-at-Chattanooga/533667"
-  },
-  {
-   "detail": "NCAA Pacific 83, Sacramento State 75",
-   "detected_at": "2026-12-23 04:26:54",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Pacific-at-Sacramento-State/538059"
-  },
-  {
-   "detail": "NCAA Seattle 85, UC Davis 71",
-   "detected_at": "2026-12-23 04:26:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/UC-Davis-at-Seattle/532555"
-  },
-  {
-   "detail": "NCAA Valparaiso 82, Evansville 75",
-   "detected_at": "2026-12-23 04:26:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Evansville-at-Valparaiso/541554"
-  },
-  {
-   "detail": "NCAA Brigham Young 78, La Salle 49",
-   "detected_at": "2026-12-23 04:26:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/La-Salle-at-Brigham-Young/541197"
-  },
-  {
-   "detail": "NCAA Utah 68, Southern Utah 58",
-   "detected_at": "2026-12-23 04:26:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Southern-Utah-at-Utah/541194"
-  },
-  {
-   "detail": "NCAA Saint Marys 87, Harvard 72",
-   "detected_at": "2026-12-23 04:25:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Harvard-at-Saint-Marys/538060"
-  },
-  {
-   "detail": "NCAA Arkansas State 101, Crowleys Ridge College 50",
-   "detected_at": "2026-12-23 04:25:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Crowleys-Ridge-College-at-Arkansas-State/544660"
-  },
-  {
-   "detail": "NCAA Auburn 90, Lehigh 59",
-   "detected_at": "2026-12-23 04:25:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Lehigh-at-Auburn/540311"
-  },
-  {
-   "detail": "NCAA Southern Methodist 73, Oklahoma 51",
-   "detected_at": "2026-12-23 04:25:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Oklahoma-at-Southern-Methodist/529023"
-  },
-  {
-   "detail": "NCAA Stanford 72, St Thomas 59",
-   "detected_at": "2026-12-23 04:25:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/St-Thomas-at-Stanford/540310"
-  },
-  {
-   "detail": "NCAA Wisconsin 71, Fort Wayne 40",
-   "detected_at": "2026-12-23 04:25:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Fort-Wayne-at-Wisconsin/540309"
-  },
-  {
-   "detail": "NCAA Missouri 71, Chicago State 48",
-   "detected_at": "2026-12-23 04:25:00",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Chicago-State-at-Missouri/539365"
-  },
-  {
-   "detail": "NCAA Memphis 102, Little Rock 67",
-   "detected_at": "2026-12-23 04:24:53",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Little-Rock-at-Memphis/539159"
-  },
-  {
-   "detail": "NCAA Fresno State 68, UC Santa Barbara 56",
-   "detected_at": "2026-12-23 04:24:46",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/UC-Santa-Barbara-at-Fresno-State/544345"
-  },
-  {
-   "detail": "NCAA Radford 77, Elon 73",
-   "detected_at": "2026-12-23 04:24:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Elon-at-Radford/540307"
   }
  ],
  "feeds": {
@@ -10479,12 +10479,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12884,
-   "last": "2026-12-28 21:13:26"
+   "count": 12890,
+   "last": "2026-12-28 22:22:01"
   },
   "SCORES": {
-   "count": 24406,
-   "last": "2026-12-28 21:15:46"
+   "count": 24416,
+   "last": "2026-12-28 22:22:07"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10503,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-28T22:11:30",
- "total": 65148
+ "generated_at": "2026-12-28T22:22:39",
+ "total": 65164
 }
