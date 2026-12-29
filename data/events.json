@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Australian NBL Sydney 109, Melbourne 97",
+   "detected_at": "2026-12-29 03:32:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/Melbourne-at-Sydney/524479"
+  },
+  {
    "detail": "NCAA Idaho State 116, Northwest Indian 65",
    "detected_at": "2026-12-29 02:35:45",
    "source": "SCORES",
@@ -10448,13 +10455,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Nysier_Brooks"
-  },
-  {
-   "detail": "Nysier Brooks  ~ CAREER  + 2026 Çayırova Belediyespor",
-   "detected_at": "2026-12-23 04:41:25",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nysier_Brooks"
   }
  ],
  "feeds": {
@@ -10483,8 +10483,8 @@
    "last": "2026-12-28 22:22:01"
   },
   "SCORES": {
-   "count": 24422,
-   "last": "2026-12-29 02:35:45"
+   "count": 24423,
+   "last": "2026-12-29 03:32:38"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10503,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T03:31:44",
- "total": 65171
+ "generated_at": "2026-12-29T03:33:28",
+ "total": 65172
 }
