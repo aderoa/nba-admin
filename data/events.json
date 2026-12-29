@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Eurocup Turk Telekom 92, London Lions 69",
+   "detected_at": "2026-12-29 10:28:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/London-Lions-at-Turk-Telekom/527415"
+  },
+  {
    "detail": "South Korean KBL Suwon KT Sonicboom 104, Wonju Dongbu Promy 75",
    "detected_at": "2026-12-29 09:36:46",
    "source": "SCORES",
@@ -10440,13 +10447,6 @@
    "source": "REALGM",
    "type": "MOVED",
    "url": ""
-  },
-  {
-   "detail": "FIBA Europe Cup Mykonos 72, CSM Oradea 64",
-   "detected_at": "2026-12-23 12:01:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Mykonos-at-CSM-Oradea/545314"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24446,
-   "last": "2026-12-29 09:36:46"
+   "count": 24447,
+   "last": "2026-12-29 10:28:00"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T10:27:25",
- "total": 65238
+ "generated_at": "2026-12-29T10:29:26",
+ "total": 65239
 }
