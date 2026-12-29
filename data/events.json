@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "Moses Moody  ~ number: - -> 4",
+   "detected_at": "2026-12-29 12:20:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Moses_Moody"
+  },
+  {
+   "detail": "Draymond Green  ~ team: Washington Wizards -> Golden State Warriors",
+   "detected_at": "2026-12-29 12:20:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Draymond_Green"
+  },
+  {
+   "detail": "Draymond Green  ~ number: - -> 23",
+   "detected_at": "2026-12-29 12:20:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Draymond_Green"
+  },
+  {
+   "detail": "Draymond Green  ~ CAREER  + –present Golden State Warriors",
+   "detected_at": "2026-12-29 12:20:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Draymond_Green"
+  },
+  {
    "detail": "Eurocup Buducnost Voli Podgorica 99, Dolomiti Energia Trento 80",
    "detected_at": "2026-12-29 11:58:20",
    "source": "SCORES",
@@ -10419,34 +10447,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Yi%C4%9Fit_Arslan"
-  },
-  {
-   "detail": "Abdoulaye N'Doye  ~ league: LNB Élite Champions League -> LNB Élite",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Abdoulaye_N'Doye"
-  },
-  {
-   "detail": "Adriatic League 2 Zlatibor Cajetina 98, KK Cedevita Junior Zagreb 63",
-   "detected_at": "2026-12-23 13:13:23",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/32/26/2"
-  },
-  {
-   "detail": "Joe Ragland  ~ team: Maccabi Ra'anana -> Neptūnas Klaipėda",
-   "detected_at": "2026-12-23 12:53:00",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Joe_Ragland"
-  },
-  {
-   "detail": "Joe Ragland  ~ league: Liga Leumit -> LKL EuroCup",
-   "detected_at": "2026-12-23 12:53:00",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Joe_Ragland"
   }
  ],
  "feeds": {
@@ -10487,14 +10487,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11827,
-   "last": "2026-12-29 11:57:25"
+   "count": 11831,
+   "last": "2026-12-29 12:20:25"
   },
   "WIKIWATCH": {
    "count": 799,
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T12:11:32",
- "total": 65261
+ "generated_at": "2026-12-29T12:20:30",
+ "total": 65265
 }
