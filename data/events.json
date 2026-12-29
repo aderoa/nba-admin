@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "South Korean KBL Suwon KT Sonicboom 104, Wonju Dongbu Promy 75",
+   "detected_at": "2026-12-29 09:36:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-28/Suwon-KT-Sonicboom-at-Wonju-Dongbu-Promy/531855"
+  },
+  {
+   "detail": "Chinese CBA Shanxi Zhongyu 99, Fujian 68",
+   "detected_at": "2026-12-29 09:36:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-28/Fujian-at-Shanxi-Zhongyu/545573"
+  },
+  {
+   "detail": "Caleb Homesley  ~ team: Basket Zaragoza -> -",
+   "detected_at": "2026-12-29 09:36:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Caleb_Homesley"
+  },
+  {
+   "detail": "Caleb Homesley  ~ league: Liga ACB -> -",
+   "detected_at": "2026-12-29 09:36:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Caleb_Homesley"
+  },
+  {
+   "detail": "Caleb Homesley  ~ number: 5 -> -",
+   "detected_at": "2026-12-29 09:36:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Caleb_Homesley"
+  },
+  {
+   "detail": "Caleb Homesley  ~ CAREER  + 2026 Zaragoza",
+   "detected_at": "2026-12-29 09:36:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Caleb_Homesley"
+  },
+  {
    "detail": "NCAA Southern Indiana 95, Brescia 62",
    "detected_at": "2026-12-29 08:31:00",
    "source": "SCORES",
@@ -10405,48 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Mykonos-at-CSM-Oradea/545314"
-  },
-  {
-   "detail": "FIBA Europe Cup ASP Promitheas Patras 64, BK Opava 55",
-   "detected_at": "2026-12-23 12:01:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/ASP-Promitheas-Patras-at-BK-Opava/545321"
-  },
-  {
-   "detail": "FIBA Europe Cup Chalon Sur Saone 94, BC Kalev Cramo 72",
-   "detected_at": "2026-12-23 12:01:29",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Chalon-Sur-Saone-at-BC-Kalev-Cramo/545324"
-  },
-  {
-   "detail": "FIBA Europe Cup + Klark Riethauser → Chalon Sur Saone",
-   "detected_at": "2026-12-23 12:01:25",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Basketball Champions League Europe Bilbao Basket 98, BC Igokea 93",
-   "detected_at": "2026-12-23 10:58:22",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/BC-Igokea-at-Bilbao-Basket/534212"
-  },
-  {
-   "detail": "Basketball Champions League Europe AEK Athens 85, Port of Antwerp Giants 81",
-   "detected_at": "2026-12-23 10:58:14",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/AEK-Athens-at-Port-of-Antwerp-Giants/546940"
-  },
-  {
-   "detail": "FIBA Europe Cup BC Hallmann Vienna 127, Nitra Blue Wings 117",
-   "detected_at": "2026-12-23 10:58:02",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Nitra-Blue-Wings-at-BC-Hallmann-Vienna/545327"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24444,
-   "last": "2026-12-29 08:31:00"
+   "count": 24446,
+   "last": "2026-12-29 09:36:46"
   },
   "SHEETS": {
    "count": 5492,
@@ -10487,14 +10487,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11805,
-   "last": "2026-12-29 08:27:35"
+   "count": 11809,
+   "last": "2026-12-29 09:36:26"
   },
   "WIKIWATCH": {
    "count": 799,
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T09:28:26",
- "total": 65232
+ "generated_at": "2026-12-29T09:37:27",
+ "total": 65238
 }
