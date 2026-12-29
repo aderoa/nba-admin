@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "Anthony Davis  ~ team: Golden State Warriors -> Washington Wizards",
+   "detected_at": "2026-12-29 11:57:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+  },
+  {
+   "detail": "Anthony Davis  ~ number: - -> 23",
+   "detected_at": "2026-12-29 11:57:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+  },
+  {
+   "detail": "Anthony Davis  ~ CAREER  + –present Washington Wizards",
+   "detected_at": "2026-12-29 11:57:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+  },
+  {
+   "detail": "EASL Busan KCC Egis 96, Macau Hou Chon 92",
+   "detected_at": "2026-12-29 11:56:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.easl.basketball/schedules/cc750a2e-b040-11f1-a09f-f17803b1b76c"
+  },
+  {
    "detail": "Anthony Davis  ~ team: Washington Wizards -> Golden State Warriors",
    "detected_at": "2026-12-29 11:33:26",
    "source": "WIKI",
@@ -10419,34 +10447,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Joe_Ragland"
-  },
-  {
-   "detail": "Nemanja Đurišić  ~ team: Tindastóll -> Euvic GTK Gliwice",
-   "detected_at": "2026-12-23 12:53:00",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
-  },
-  {
-   "detail": "Nemanja Đurišić  ~ league: Úrvalsdeild karla ENBL -> PLK",
-   "detected_at": "2026-12-23 12:53:00",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
-  },
-  {
-   "detail": "Nemanja Đurišić  ~ CAREER  + 2026 Tindastóll",
-   "detected_at": "2026-12-23 12:53:00",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
-  },
-  {
-   "detail": "Nemanja Đurišić  ~ CAREER  + 2026–present GTK Gliwice",
-   "detected_at": "2026-12-23 12:53:00",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Nemanja_%C4%90uri%C5%A1i%C4%87"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24448,
-   "last": "2026-12-29 11:13:27"
+   "count": 24449,
+   "last": "2026-12-29 11:56:15"
   },
   "SHEETS": {
    "count": 5492,
@@ -10487,14 +10487,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11824,
-   "last": "2026-12-29 11:33:26"
+   "count": 11827,
+   "last": "2026-12-29 11:57:25"
   },
   "WIKIWATCH": {
    "count": 799,
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T11:48:09",
- "total": 65255
+ "generated_at": "2026-12-29T11:57:56",
+ "total": 65259
 }
