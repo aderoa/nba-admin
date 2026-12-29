@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Eurocup Maxima Roma 124, Siauliai 87",
+   "detected_at": "2026-12-29 13:27:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/Siauliai-at-Maxima-Roma/527414"
+  },
+  {
+   "detail": "Euroleague Valencia Basket 105, Baskonia 93",
+   "detected_at": "2026-12-29 13:27:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/Valencia-Basket-at-Baskonia/526981"
+  },
+  {
    "detail": "NCAA Stonehill 55, Dartmouth 47",
    "detected_at": "2026-12-29 13:15:39",
    "source": "SCORES",
@@ -10433,20 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://drive.google.com/file/d/1lVlJ2GXRujjD28i4FdDBNUbuGudF4scq/view"
-  },
-  {
-   "detail": "Tunisian Pro A Stade Nabeulien 79, ES Rades 70",
-   "detected_at": "2026-12-23 13:19:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://drive.google.com/file/d/1L2Qm8YX_Wd2tPSQ0KnxgoporOhWjFmmL/view"
-  },
-  {
-   "detail": "Xavier Tillman  ~ league: Basketbol Süper Ligi FIBA Champions League -> Basketbol Süper Ligi",
-   "detected_at": "2026-12-23 13:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Xavier_Tillman"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24461,
-   "last": "2026-12-29 13:15:39"
+   "count": 24463,
+   "last": "2026-12-29 13:27:48"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T13:21:25",
- "total": 65275
+ "generated_at": "2026-12-29T13:30:29",
+ "total": 65277
 }
