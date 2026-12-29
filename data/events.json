@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Facundo Campazzo  ~ height_in: 10 -> 11",
+   "detected_at": "2026-12-28 16:07:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Facundo_Campazzo"
+  },
+  {
+   "detail": "Facundo Campazzo  ~ weight_lb: 185 -> 195",
+   "detected_at": "2026-12-28 16:07:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Facundo_Campazzo"
+  },
+  {
    "detail": "NCAA Southern 89, Southern New Orleans 67",
    "detected_at": "2026-12-28 15:15:27",
    "source": "SCORES",
@@ -10441,20 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/BC-Balkan-at-7Bet-Lietkabelis-Panevezys/527401"
-  },
-  {
-   "detail": "NBA WAS 109, TOR 102",
-   "detected_at": "2026-12-22 18:53:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600420"
-  },
-  {
-   "detail": "G League Stockton Kings 132, Raptors 905 115",
-   "detected_at": "2026-12-22 18:53:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10495,14 +10495,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11778,
-   "last": "2026-12-28 13:25:37"
+   "count": 11780,
+   "last": "2026-12-28 16:07:24"
   },
   "WIKIWATCH": {
    "count": 797,
    "last": "2026-12-28 13:29:45"
   }
  },
- "generated_at": "2026-12-28T15:58:22",
- "total": 65061
+ "generated_at": "2026-12-28T16:07:27",
+ "total": 65063
 }
