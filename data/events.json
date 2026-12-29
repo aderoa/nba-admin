@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Icelandic Premier League KR 98, Valur 72",
+   "detected_at": "2026-12-28 20:48:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "NBA PHX 110, GSW 107",
+   "detected_at": "2026-12-28 20:48:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600460"
+  },
+  {
    "detail": "NCAA Western Kentucky 91, Bethel TN 68",
    "detected_at": "2026-12-28 20:06:22",
    "source": "SCORES",
@@ -10441,20 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Barca-at-ASVEL-Basket/526971"
-  },
-  {
-   "detail": "VTB United League CSKA Moscow 94, Samara 75",
-   "detected_at": "2026-12-23 04:21:18",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Samara-at-CSKA-Moscow/533354"
-  },
-  {
-   "detail": "VTB United League Zenit Saint Petersburg 111, Dynamo Vladivostok 65",
-   "detected_at": "2026-12-23 04:21:11",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Dynamo-Vladivostok-at-Zenit-Saint-Petersburg/533353"
   }
  ],
  "feeds": {
@@ -10483,8 +10483,8 @@
    "last": "2026-12-28 20:05:25"
   },
   "SCORES": {
-   "count": 24395,
-   "last": "2026-12-28 20:06:22"
+   "count": 24397,
+   "last": "2026-12-28 20:48:29"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10503,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-28T20:39:29",
- "total": 65131
+ "generated_at": "2026-12-28T20:48:33",
+ "total": 65133
 }
