@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Towson 72, Johns Hopkins 68",
+   "detected_at": "2026-12-28 17:48:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-28/Johns-Hopkins-at-Towson/543773"
+  },
+  {
+   "detail": "NCAA Winthrop 104, Morris College 84",
+   "detected_at": "2026-12-28 17:48:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-28/Morris-College-at-Winthrop/543164"
+  },
+  {
    "detail": "DeMar DeRozan  ~ 1605: team -> -",
    "detected_at": "2026-12-28 17:43:26",
    "source": "WIKIWATCH",
@@ -10441,20 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Southern-Illinois-at-Drake/541555"
-  },
-  {
-   "detail": "NCAA South Florida 86, Charleston 81",
-   "detected_at": "2026-12-22 19:29:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/South-Florida-at-Charleston/539158"
-  },
-  {
-   "detail": "NCAA Saint Josephs 66, Penn State 55",
-   "detected_at": "2026-12-22 19:29:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Saint-Josephs-at-Penn-State/537830"
   }
  ],
  "feeds": {
@@ -10483,8 +10483,8 @@
    "last": "2026-12-28 08:00:01"
   },
   "SCORES": {
-   "count": 24359,
-   "last": "2026-12-28 16:47:17"
+   "count": 24361,
+   "last": "2026-12-28 17:48:56"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10503,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-28T17:46:43",
- "total": 65080
+ "generated_at": "2026-12-28T17:49:02",
+ "total": 65082
 }
