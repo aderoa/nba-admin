@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Arizona 91, Incarnate Word 61",
+   "detected_at": "2026-12-28 21:15:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651520"
+  },
+  {
+   "detail": "NCAA Washington 85, Cornell 64",
+   "detected_at": "2026-12-28 21:15:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655736"
+  },
+  {
    "detail": "Brazilian NBB Paulistano 82, Caxias Do Sul Basquetetriches 70",
    "detected_at": "2026-12-28 21:13:34",
    "source": "SCORES",
@@ -10441,20 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Elon-at-Radford/540307"
-  },
-  {
-   "detail": "NCAA VCU 100, Morgan State 71",
-   "detected_at": "2026-12-23 04:24:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Morgan-State-at-VCU/539825"
-  },
-  {
-   "detail": "NCAA George Mason 77, Bryant 63",
-   "detected_at": "2026-12-23 04:24:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-22/Bryant-at-George-Mason/539823"
   }
  ],
  "feeds": {
@@ -10483,8 +10483,8 @@
    "last": "2026-12-28 21:13:26"
   },
   "SCORES": {
-   "count": 24404,
-   "last": "2026-12-28 21:13:34"
+   "count": 24406,
+   "last": "2026-12-28 21:15:46"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10503,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-28T21:14:11",
- "total": 65146
+ "generated_at": "2026-12-28T21:16:31",
+ "total": 65148
 }
