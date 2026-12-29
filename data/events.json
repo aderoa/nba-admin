@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA LSU 86, Washington State 63",
+   "detected_at": "2026-12-28 19:16:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654646"
+  },
+  {
    "detail": "NCAA Oklahoma 69, Louisiana Monroe 60",
    "detected_at": "2026-12-28 19:00:51",
    "source": "SCORES",
@@ -10448,13 +10455,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Poitiers-Basket-86-at-Hyeres-Toulon/537952"
-  },
-  {
-   "detail": "French LNB Pro B Aix Maurienne Savoie Basket 94, Antibes 77",
-   "detected_at": "2026-12-22 20:35:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-22/Antibes-at-Aix-Maurienne-Savoie-Basket/537954"
   }
  ],
  "feeds": {
@@ -10483,8 +10483,8 @@
    "last": "2026-12-28 08:00:01"
   },
   "SCORES": {
-   "count": 24370,
-   "last": "2026-12-28 19:00:51"
+   "count": 24371,
+   "last": "2026-12-28 19:16:10"
   },
   "SHEETS": {
    "count": 5492,
@@ -10503,6 +10503,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-28T19:15:51",
- "total": 65097
+ "generated_at": "2026-12-28T19:18:27",
+ "total": 65098
 }
