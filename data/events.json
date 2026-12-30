@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA POR 132, BKN 118",
+   "detected_at": "2026-12-29 21:41:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600468"
+  },
+  {
+   "detail": "NBA PHI 128, SAC 85",
+   "detected_at": "2026-12-29 21:41:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600469"
+  },
+  {
    "detail": "NCAA Iowa 72, South Dakota 45",
    "detected_at": "2026-12-29 21:32:56",
    "source": "SCORES",
@@ -10433,20 +10447,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Brazilian NBB Minas 82, Corinthians 70",
-   "detected_at": "2026-12-24 04:09:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Minas-at-Corinthians/545488"
-  },
-  {
-   "detail": "Euroleague AX Armani Exchange Milan 103, Paris Basketball 94",
-   "detected_at": "2026-12-24 04:09:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Paris-Basketball-at-AX-Armani-Exchange-Milan/526978"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24549,
-   "last": "2026-12-29 21:32:56"
+   "count": 24551,
+   "last": "2026-12-29 21:41:56"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T21:41:41",
- "total": 65382
+ "generated_at": "2026-12-29T21:43:21",
+ "total": 65384
 }
