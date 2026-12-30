@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Cincinnati 94, Bethune Cookman 59",
+   "detected_at": "2026-12-29 16:15:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655252"
+  },
+  {
    "detail": "NCAA Harvard 75, Bryant 51",
    "detected_at": "2026-12-29 16:09:58",
    "source": "SCORES",
@@ -10440,13 +10447,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Jordan_Adams_(basketball,_born_1994)"
-  },
-  {
-   "detail": "Jordan Adams (basketball, born 1994)  ~ CAREER  + 2026–present Bogor Hornbills",
-   "detected_at": "2026-12-23 15:08:24",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Jordan_Adams_(basketball,_born_1994)"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24470,
-   "last": "2026-12-29 16:09:58"
+   "count": 24471,
+   "last": "2026-12-29 16:15:37"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T16:14:45",
- "total": 65287
+ "generated_at": "2026-12-29T16:16:21",
+ "total": 65288
 }
