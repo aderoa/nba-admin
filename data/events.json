@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "detail": "NCAA Air Force 98, Utah 95",
+   "detected_at": "2026-12-30 00:38:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Air-Force-at-Utah/532565"
+  },
+  {
+   "detail": "Swedish Basketligan BC Lulea 86, UMEA Bskt 72",
+   "detected_at": "2026-12-30 00:38:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/UMEA-Bskt-at-BC-Lulea/524689"
+  },
+  {
+   "detail": "Japanese B.League Kawasaki Brave Thunders 103, Shinshu Brave Warriors 74",
+   "detected_at": "2026-12-30 00:37:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Kawasaki-Brave-Thunders-at-Shinshu-Brave-Warriors/524991"
+  },
+  {
+   "detail": "Japanese B.League Ryukyu Golden Kings 84, Aishin Sea Horses 81",
+   "detected_at": "2026-12-30 00:37:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Aishin-Sea-Horses-at-Ryukyu-Golden-Kings/524995"
+  },
+  {
    "detail": "Japanese B.League Toyama Grouses 87, Sanen Neophoenix 76",
    "detected_at": "2026-12-30 00:07:53",
    "source": "SCORES",
@@ -160,13 +188,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6652074"
-  },
-  {
-   "detail": "NCAA Air Force 98, Utah 95",
-   "detected_at": "2026-12-29 21:45:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650354"
   },
   {
    "detail": "NBA POR 132, BKN 118",
@@ -10427,26 +10448,6 @@
    "detected_at": "2026-12-24 09:27:55",
    "source": "GLEAGUE",
    "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "2026-12-23  Recalled: Alex Karaban (Kings)",
-   "detected_at": "2026-12-24 09:27:55",
-   "source": "GLEAGUE",
-   "type": "Call-Up/Recall"
-  },
-  {
-   "detail": "Brazilian NBB Franca 75, Uniceub BRB Brasilia 68",
-   "detected_at": "2026-12-24 05:17:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Franca-at-Uniceub-BRB-Brasilia/545489"
-  },
-  {
-   "detail": "Italian Serie A2 Basket Urania Milano 87, Montecatini 75",
-   "detected_at": "2026-12-24 05:17:07",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Urania-Milano-at-Montecatini/529948"
   }
  ],
  "feeds": {
@@ -10475,8 +10476,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24568,
-   "last": "2026-12-30 00:07:53"
+   "count": 24571,
+   "last": "2026-12-30 00:38:59"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10496,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T00:30:24",
- "total": 65401
+ "generated_at": "2026-12-30T00:39:03",
+ "total": 65404
 }
