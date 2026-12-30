@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Indiana State 74, Drake 66",
+   "detected_at": "2026-12-29 18:00:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653030"
+  },
+  {
    "detail": "NCAA Maryland 70, Radford 53",
    "detected_at": "2026-12-29 17:45:42",
    "source": "SCORES",
@@ -10440,13 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Maxima-Roma-at-Umana-Venezia/527396"
-  },
-  {
-   "detail": "Eurocup Le Mans Sarthe Basket 83, KK Cedevita Olimpija Ljubljana 60",
-   "detected_at": "2026-12-23 18:19:31",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/KK-Cedevita-Olimpija-Ljubljana-at-Le-Mans-Sarthe-Basket/527391"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24478,
-   "last": "2026-12-29 17:45:42"
+   "count": 24479,
+   "last": "2026-12-29 18:00:48"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T17:55:22",
- "total": 65308
+ "generated_at": "2026-12-29T18:04:27",
+ "total": 65309
 }
