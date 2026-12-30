@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Columbia 80, Albany 75",
+   "detected_at": "2026-12-29 17:30:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652942"
+  },
+  {
    "detail": "G League Delaware Blue Coats 139, Wisconsin Herd 111",
    "detected_at": "2026-12-29 17:30:07",
    "source": "SCORES",
@@ -10440,13 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/PAOK-BC-at-Ratiopharm-Ulm/527404"
-  },
-  {
-   "detail": "Eurocup ~ RETURN Lucas Fischer → Ratiopharm Ulm (from Orange Academy Ratiopharm)",
-   "detected_at": "2026-12-23 18:19:06",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24476,
-   "last": "2026-12-29 17:30:07"
+   "count": 24477,
+   "last": "2026-12-29 17:30:41"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T17:30:22",
- "total": 65302
+ "generated_at": "2026-12-29T17:32:21",
+ "total": 65303
 }
