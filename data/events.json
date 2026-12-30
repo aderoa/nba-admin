@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA North Carolina 79, California 62",
+   "detected_at": "2026-12-30 15:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651644"
+  },
+  {
+   "detail": "NCAA Navy 69, Lafayette 67",
+   "detected_at": "2026-12-30 15:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654187"
+  },
+  {
+   "detail": "NCAA Ohio State 94, Oregon 76",
+   "detected_at": "2026-12-30 15:15:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654439"
+  },
+  {
    "detail": "Kassius Robertson  ~ team: Free Agent -> Bilbao Basket",
    "detected_at": "2026-12-30 15:01:25",
    "source": "WIKI",
@@ -10414,27 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/710"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 79, Sono Brothers 69",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/690"
-  },
-  {
-   "detail": "Mongolian National League Western Warriors 75, SG Apes 73",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/691"
-  },
-  {
-   "detail": "Mongolian National League Selenge Bodons 87, SUA TLG Tushig Bagana 72",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/692"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24631,
-   "last": "2026-12-30 14:15:29"
+   "count": 24634,
+   "last": "2026-12-30 15:15:41"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T15:14:40",
- "total": 65558
+ "generated_at": "2026-12-30T15:16:21",
+ "total": 65561
 }
