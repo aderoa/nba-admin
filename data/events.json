@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Adriatic League 2 KK Hercegovac Gajdobra 83, OKK Sloboda Tuzla 61",
+   "detected_at": "2026-12-30 13:13:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://druga.aba-liga.com/match-live/28/26/2"
+  },
+  {
+   "detail": "Eurocup Napoli Basket 82, Neptunas 73",
+   "detected_at": "2026-12-30 13:12:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Neptunas-at-Napoli-Basket/527410"
+  },
+  {
+   "detail": "Euroleague Besiktas Icrypex 74, Bayern Munich 72",
+   "detected_at": "2026-12-30 13:12:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Besiktas-Icrypex-at-Bayern-Munich/526987"
+  },
+  {
    "detail": "NCAA Boston University 77, Loyola MD 70",
    "detected_at": "2026-12-30 13:00:39",
    "source": "SCORES",
@@ -10412,26 +10433,6 @@
    "detected_at": "2026-12-25 18:50:15",
    "source": "TRANSACTIONS",
    "type": "Signing"
-  },
-  {
-   "detail": "2026-12-25  Milwaukee Bucks waived guard Gary Trent Jr..",
-   "detected_at": "2026-12-25 18:34:33",
-   "source": "TRANSACTIONS",
-   "type": "Waive"
-  },
-  {
-   "detail": "Coby White  ~ weight_lb: 210 -> 206",
-   "detected_at": "2026-12-25 18:24:24",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Coby_White"
-  },
-  {
-   "detail": "Moses Moody  ~ weight_lb: 217 -> 215",
-   "detected_at": "2026-12-25 17:37:24",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Moses_Moody"
   }
  ],
  "feeds": {
@@ -10460,8 +10461,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24620,
-   "last": "2026-12-30 13:00:39"
+   "count": 24623,
+   "last": "2026-12-30 13:13:18"
   },
   "SHEETS": {
    "count": 5492,
@@ -10480,6 +10481,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T13:12:23",
- "total": 65543
+ "generated_at": "2026-12-30T13:13:41",
+ "total": 65546
 }
