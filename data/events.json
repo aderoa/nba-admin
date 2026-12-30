@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NBA SAS 123, MEM 104",
+   "detected_at": "2026-12-29 19:38:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600466"
+  },
+  {
+   "detail": "NBA OKC 116, MIL 104",
+   "detected_at": "2026-12-29 19:38:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600467"
+  },
+  {
    "detail": "NCAA Miami FL 85, NC State 75",
    "detected_at": "2026-12-29 19:30:54",
    "source": "SCORES",
@@ -10433,20 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Valencia-Basket-at-Zalgiris/526975"
-  },
-  {
-   "detail": "Euroleague Dubai 73, Panathinaikos 70",
-   "detected_at": "2026-12-24 03:00:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Panathinaikos-at-Dubai/526974"
-  },
-  {
-   "detail": "Australian NBL Adelaide 103, Perth 96",
-   "detected_at": "2026-12-24 03:00:35",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-24/Perth-at-Adelaide/524474"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24528,
-   "last": "2026-12-29 19:30:54"
+   "count": 24530,
+   "last": "2026-12-29 19:38:02"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T19:37:49",
- "total": 65358
+ "generated_at": "2026-12-29T19:40:25",
+ "total": 65360
 }
