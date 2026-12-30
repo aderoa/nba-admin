@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Michigan 86, Toledo 61",
+   "detected_at": "2026-12-30 11:15:51",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652979"
+  },
+  {
    "detail": "Spanish ACB CB Coruna 104, Rio Breogan 97",
    "detected_at": "2026-12-30 11:15:34",
    "source": "SCORES",
@@ -10425,13 +10432,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Zhejiang-Guangsha-at-Shenzhen/545519"
-  },
-  {
-   "detail": "Chinese CBA Fujian 81, Xinjiang Guanghui 74",
-   "detected_at": "2026-12-25 13:02:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Fujian-at-Xinjiang-Guanghui/545520"
   }
  ],
  "feeds": {
@@ -10460,8 +10460,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24611,
-   "last": "2026-12-30 11:15:34"
+   "count": 24612,
+   "last": "2026-12-30 11:15:51"
   },
   "SHEETS": {
    "count": 5492,
@@ -10480,6 +10480,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T11:15:42",
- "total": 65531
+ "generated_at": "2026-12-30T11:16:43",
+ "total": 65532
 }
