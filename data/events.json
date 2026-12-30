@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA UCLA 85, San Diego State 84",
+   "detected_at": "2026-12-29 22:15:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652074"
+  },
+  {
+   "detail": "NCAA Loyola Marymount 80, Pepperdine 77",
+   "detected_at": "2026-12-29 22:15:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656166"
+  },
+  {
    "detail": "NCAA Air Force 98, Utah 95",
    "detected_at": "2026-12-29 21:45:52",
    "source": "SCORES",
@@ -10433,20 +10447,6 @@
    "source": "REALGM",
    "type": "SIGNED",
    "url": ""
-  },
-  {
-   "detail": "Brazilian NBB Paulistano 78, Cruzeiro 68",
-   "detected_at": "2026-12-24 04:09:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Cruzeiro-at-Paulistano/545485"
-  },
-  {
-   "detail": "Brazilian NBB Flamengo 94, Pinheiros Sky 73",
-   "detected_at": "2026-12-24 04:09:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Pinheiros-Sky-at-Flamengo/545487"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24552,
-   "last": "2026-12-29 21:45:52"
+   "count": 24554,
+   "last": "2026-12-29 22:15:50"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T22:10:21",
- "total": 65385
+ "generated_at": "2026-12-29T22:19:20",
+ "total": 65387
 }
