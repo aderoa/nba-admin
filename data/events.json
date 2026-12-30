@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "NCAA Illinois State 82, Evansville 59",
+   "detected_at": "2026-12-30 02:42:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Illinois-State-at-Evansville/541559"
+  },
+  {
+   "detail": "NCAA Northwestern State 74, Stephen F Austin 73",
+   "detected_at": "2026-12-30 02:42:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Northwestern-State-at-Stephen-F-Austin/542627"
+  },
+  {
+   "detail": "NCAA NJIT 102, St Elizabeth 70",
+   "detected_at": "2026-12-30 02:42:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/St-Elizabeth-at-NJIT/540328"
+  },
+  {
+   "detail": "NCAA Murray State 102, Illinois Chicago 64",
+   "detected_at": "2026-12-30 02:42:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Illinois-Chicago-at-Murray-State/541558"
+  },
+  {
+   "detail": "NCAA Arkansas 84, Texas RGV 67",
+   "detected_at": "2026-12-30 02:41:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Texas-RGV-at-Arkansas/542620"
+  },
+  {
    "detail": "Australian NBL Adelaide 93, Brisbane 83",
    "detected_at": "2026-12-30 02:32:31",
    "source": "SCORES",
@@ -512,13 +547,6 @@
    "url": ""
   },
   {
-   "detail": "NCAA Murray State 102, Illinois Chicago 64",
-   "detected_at": "2026-12-29 21:16:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655384"
-  },
-  {
    "detail": "NCAA Texas 97, East Texas AM 66",
    "detected_at": "2026-12-29 20:26:20",
    "source": "SCORES",
@@ -804,27 +832,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/London-Lions-at-Turk-Telekom/527415"
-  },
-  {
-   "detail": "NCAA Northwestern State 74, Stephen F Austin 73",
-   "detected_at": "2026-12-29 19:16:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649828"
-  },
-  {
-   "detail": "NCAA Illinois State 82, Evansville 59",
-   "detected_at": "2026-12-29 19:16:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652520"
-  },
-  {
-   "detail": "NCAA Arkansas 84, Texas RGV 67",
-   "detected_at": "2026-12-29 19:16:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654417"
   },
   {
    "detail": "Icelandic Premier League Tindastoll 105, Grindavik 97",
@@ -10444,13 +10451,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Seoul-SK-at-Goyang-Sono-Skygunners/531810"
-  },
-  {
-   "detail": "South Korean KBL Changwon LG Sakers 82, Anyang Kwan Jang 79",
-   "detected_at": "2026-12-24 19:58:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-03/Anyang-Kwan-Jang-at-Changwon-LG-Sakers/531811"
   }
  ],
  "feeds": {
@@ -10479,8 +10479,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24575,
-   "last": "2026-12-30 02:32:31"
+   "count": 24576,
+   "last": "2026-12-30 02:42:19"
   },
   "SHEETS": {
    "count": 5492,
@@ -10499,6 +10499,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T02:39:42",
- "total": 65435
+ "generated_at": "2026-12-30T02:42:24",
+ "total": 65436
 }
