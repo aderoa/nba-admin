@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague KK Crvena Zvezda 80, Paris Basketball 73",
+   "detected_at": "2026-12-30 13:57:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/KK-Crvena-Zvezda-at-Paris-Basketball/526988"
+  },
+  {
    "detail": "Euroleague AX Armani Exchange Milan 100, Virtus Bologna 84",
    "detected_at": "2026-12-30 13:42:28",
    "source": "SCORES",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/672"
-  },
-  {
-   "detail": "Mongolian National League Khan Falcons 92, Sono Brothers 86",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/685"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24628,
-   "last": "2026-12-30 13:42:28"
+   "count": 24629,
+   "last": "2026-12-30 13:57:26"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T13:57:21",
- "total": 65551
+ "generated_at": "2026-12-30T13:58:41",
+ "total": 65552
 }
