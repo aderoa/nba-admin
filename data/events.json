@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Harvard 75, Bryant 51",
+   "detected_at": "2026-12-29 16:09:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Harvard-at-Bryant/539829"
+  },
+  {
+   "detail": "NCAA Virginia 74, Clemson 65",
+   "detected_at": "2026-12-29 16:09:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Virginia-at-Clemson/538839"
+  },
+  {
    "detail": "Anthony Davis  ~ CAREER  + –present Washington Wizards Golden State Warriors",
    "detected_at": "2026-12-29 15:46:26",
    "source": "WIKI",
@@ -90,13 +104,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6652621"
-  },
-  {
-   "detail": "NCAA Harvard 75, Bryant 51",
-   "detected_at": "2026-12-29 13:15:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655446"
   },
   {
    "detail": "NCAA UMass Lowell 85, Emerson College 52",
@@ -10440,13 +10447,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Jordan_Adams_(basketball,_born_1994)"
-  },
-  {
-   "detail": "Tony Snell  ~ league: LNB Élite Champions League -> LNB Élite",
-   "detected_at": "2026-12-23 13:38:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Tony_Snell"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24469,
-   "last": "2026-12-29 15:33:30"
+   "count": 24470,
+   "last": "2026-12-29 16:09:58"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T16:00:21",
- "total": 65286
+ "generated_at": "2026-12-29T16:10:04",
+ "total": 65287
 }
