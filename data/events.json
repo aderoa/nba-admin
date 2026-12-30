@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "Icelandic Premier League Tindastoll 105, Grindavik 97",
+   "detected_at": "2026-12-29 18:47:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "Icelandic Premier League IR 93, Armann 79",
+   "detected_at": "2026-12-29 18:47:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "NBA ATL 112, CHI 111",
+   "detected_at": "2026-12-29 18:47:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600462"
+  },
+  {
+   "detail": "NBA CHA 102, ORL 79",
+   "detected_at": "2026-12-29 18:47:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600463"
+  },
+  {
+   "detail": "NBA IND 120, LAC 118",
+   "detected_at": "2026-12-29 18:47:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600464"
+  },
+  {
+   "detail": "NCAA Merrimack College 64, Iona 61",
+   "detected_at": "2026-12-29 18:45:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654812"
+  },
+  {
    "detail": "G League Mexico City Capitanes 114, Valley Suns 99",
    "detected_at": "2026-12-29 18:36:50",
    "source": "SCORES",
@@ -10405,48 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600434"
-  },
-  {
-   "detail": "NBA BOS 107, POR 104",
-   "detected_at": "2026-12-23 19:52:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600426"
-  },
-  {
-   "detail": "NBA MEM 141, TOR 104",
-   "detected_at": "2026-12-23 19:52:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600431"
-  },
-  {
-   "detail": "NBA MIN 104, MIL 96",
-   "detected_at": "2026-12-23 19:52:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600432"
-  },
-  {
-   "detail": "NBA OKC 108, NOP 98",
-   "detected_at": "2026-12-23 19:52:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600433"
-  },
-  {
-   "detail": "NBA SAS 94, BKN 90",
-   "detected_at": "2026-12-23 19:25:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600427"
-  },
-  {
-   "detail": "NBA UTA 127, NYK 114",
-   "detected_at": "2026-12-23 19:25:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600429"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24502,
-   "last": "2026-12-29 18:36:50"
+   "count": 24508,
+   "last": "2026-12-29 18:47:12"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T18:40:42",
- "total": 65332
+ "generated_at": "2026-12-29T18:49:18",
+ "total": 65338
 }
