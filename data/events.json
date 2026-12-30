@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Euroleague Anadolu Efes 101, Barca 75",
+   "detected_at": "2026-12-30 11:27:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Barca-at-Anadolu-Efes/526984"
+  },
+  {
+   "detail": "G League Sioux Falls Skyforce 137, Windy City Bulls 126",
+   "detected_at": "2026-12-30 11:27:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Michigan 86, Toledo 61",
    "detected_at": "2026-12-30 11:15:51",
    "source": "SCORES",
@@ -10418,20 +10432,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600011"
-  },
-  {
-   "detail": "Chinese CBA Sichuan Blue Whales 97, Guangzhou Loong Lions 82",
-   "detected_at": "2026-12-25 13:02:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Guangzhou-Loong-Lions-at-Sichuan-Blue-Whales/547147"
-  },
-  {
-   "detail": "Chinese CBA Zhejiang Guangsha 70, Shenzhen 69",
-   "detected_at": "2026-12-25 13:02:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Zhejiang-Guangsha-at-Shenzhen/545519"
   }
  ],
  "feeds": {
@@ -10460,8 +10460,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24612,
-   "last": "2026-12-30 11:15:51"
+   "count": 24613,
+   "last": "2026-12-30 11:27:34"
   },
   "SHEETS": {
    "count": 5492,
@@ -10480,6 +10480,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T11:25:23",
- "total": 65532
+ "generated_at": "2026-12-30T11:34:20",
+ "total": 65533
 }
