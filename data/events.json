@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Bradley 82, Valparaiso 78",
+   "detected_at": "2026-12-29 20:30:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653344"
+  },
+  {
    "detail": "NCAA Texas 97, East Texas AM 66",
    "detected_at": "2026-12-29 20:26:20",
    "source": "SCORES",
@@ -10440,13 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/Southeastern-Louisiana-at-Dayton/532386"
-  },
-  {
-   "detail": "NCAA St Johns 75, Seton Hall 68",
-   "detected_at": "2026-12-24 03:02:06",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/St-Johns-at-Seton-Hall/540319"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24535,
-   "last": "2026-12-29 20:26:20"
+   "count": 24536,
+   "last": "2026-12-29 20:30:55"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T20:29:22",
- "total": 65368
+ "generated_at": "2026-12-29T20:31:22",
+ "total": 65369
 }
