@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Eurocup Rigas Zelli 81, Siblo San Pablo Burgos 66",
+   "detected_at": "2026-12-30 11:12:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Siblo-San-Pablo-Burgos-at-Rigas-Zelli/527417"
+  },
+  {
+   "detail": "Eurocup U Banca Transilvania Cluj Napoca 96, Fraport Skyliners 90",
+   "detected_at": "2026-12-30 11:12:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Fraport-Skyliners-at-U-Banca-Transilvania-Cluj-Napoca/527416"
+  },
+  {
    "detail": "Spanish ACB Bilbao Basket 89, Forca Lleida CE 79",
    "detected_at": "2026-12-30 10:45:37",
    "source": "SCORES",
@@ -10418,20 +10432,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "Fenerbahçe Tarfin"
-  },
-  {
-   "detail": "Stephen Zimmerman  ~ number: - -> 32",
-   "detected_at": "2026-12-25 12:17:24",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Stephen_Zimmerman"
-  },
-  {
-   "detail": "NBA SAS 93, NYK 91",
-   "detected_at": "2026-12-25 12:03:28",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600010"
   }
  ],
  "feeds": {
@@ -10460,8 +10460,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24607,
-   "last": "2026-12-30 10:45:37"
+   "count": 24609,
+   "last": "2026-12-30 11:12:40"
   },
   "SHEETS": {
    "count": 5492,
@@ -10480,6 +10480,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T11:11:21",
- "total": 65527
+ "generated_at": "2026-12-30T11:12:44",
+ "total": 65529
 }
