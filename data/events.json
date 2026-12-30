@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Air Force 98, Utah 95",
+   "detected_at": "2026-12-29 21:45:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650354"
+  },
+  {
    "detail": "NBA POR 132, BKN 118",
    "detected_at": "2026-12-29 21:41:56",
    "source": "SCORES",
@@ -10440,13 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Pinheiros-Sky-at-Flamengo/545487"
-  },
-  {
-   "detail": "Brazilian NBB + Joao Nascimento → Flamengo",
-   "detected_at": "2026-12-24 04:09:20",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24551,
-   "last": "2026-12-29 21:41:56"
+   "count": 24552,
+   "last": "2026-12-29 21:45:52"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T21:44:40",
- "total": 65384
+ "generated_at": "2026-12-29T21:46:22",
+ "total": 65385
 }
