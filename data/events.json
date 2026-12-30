@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Euroleague AX Armani Exchange Milan 100, Virtus Bologna 84",
+   "detected_at": "2026-12-30 13:42:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/AX-Armani-Exchange-Milan-at-Virtus-Bologna/526986"
+  },
+  {
    "detail": "NCAA Nebraska 93, New Haven 53",
    "detected_at": "2026-12-30 13:15:39",
    "source": "SCORES",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/685"
-  },
-  {
-   "detail": "Mongolian National League BCH Knights 71, Selenge Bodons 70",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/693"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24627,
-   "last": "2026-12-30 13:15:39"
+   "count": 24628,
+   "last": "2026-12-30 13:42:28"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T13:41:21",
- "total": 65550
+ "generated_at": "2026-12-30T13:43:24",
+ "total": 65551
 }
