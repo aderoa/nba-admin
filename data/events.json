@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA LAL 131, HOU 113",
+   "detected_at": "2026-12-29 22:37:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600470"
+  },
+  {
    "detail": "NCAA San Francisco 77, Yale 61",
    "detected_at": "2026-12-29 22:35:12",
    "source": "SCORES",
@@ -10440,13 +10447,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Earl_Clark"
-  },
-  {
-   "detail": "Earl Clark  ~ CAREER  + 2026 South Gobi Broncos",
-   "detected_at": "2026-12-24 04:52:28",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Earl_Clark"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24559,
-   "last": "2026-12-29 22:35:12"
+   "count": 24560,
+   "last": "2026-12-29 22:37:38"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T22:35:19",
- "total": 65392
+ "generated_at": "2026-12-29T22:43:31",
+ "total": 65393
 }
