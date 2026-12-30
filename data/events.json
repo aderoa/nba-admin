@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "G League Mexico City Capitanes 114, Valley Suns 99",
+   "detected_at": "2026-12-29 18:36:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Long Island Nets 118, Westchester Knicks 100",
+   "detected_at": "2026-12-29 18:36:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Cleveland Charge 101, Grand Rapids Gold 98",
+   "detected_at": "2026-12-29 18:36:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Le Moyne 125, SUNY ESF 51",
    "detected_at": "2026-12-29 18:15:54",
    "source": "SCORES",
@@ -10426,27 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600429"
-  },
-  {
-   "detail": "NBA HOU 124, PHI 97",
-   "detected_at": "2026-12-23 19:25:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600430"
-  },
-  {
-   "detail": "Spanish Liga U Joventut Liga U 100, Valencia Liga U 76",
-   "detected_at": "2026-12-23 19:23:08",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Valencia-Liga-U-at-Joventut-Liga-U/546939"
-  },
-  {
-   "detail": "Spanish Liga U ~ RETURN Adrian de la Torre → Joventut Liga U (from Joventut Badalona)",
-   "detected_at": "2026-12-23 19:23:02",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24499,
-   "last": "2026-12-29 18:15:54"
+   "count": 24502,
+   "last": "2026-12-29 18:36:50"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T18:35:29",
- "total": 65329
+ "generated_at": "2026-12-29T18:36:55",
+ "total": 65332
 }
