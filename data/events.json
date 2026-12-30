@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "NCAA San Jose State 108, Lincoln CA 48",
+   "detected_at": "2026-12-30 01:40:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Lincoln-CA-at-San-Jose-State/532563"
+  },
+  {
+   "detail": "NCAA Nevada 86, South Dakota State 64",
+   "detected_at": "2026-12-30 01:40:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/South-Dakota-State-at-Nevada/532564"
+  },
+  {
+   "detail": "NCAA Northwestern 83, Chicago State 62",
+   "detected_at": "2026-12-30 01:40:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Chicago-State-at-Northwestern/539368"
+  },
+  {
+   "detail": "NCAA Villanova 78, Fairleigh Dickinson 59",
+   "detected_at": "2026-12-30 01:40:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Fairleigh-Dickinson-at-Villanova/544561"
+  },
+  {
+   "detail": "NCAA Hofstra 103, Molloy 46",
+   "detected_at": "2026-12-30 01:40:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Molloy-at-Hofstra/543776"
+  },
+  {
+   "detail": "NCAA Columbia 80, Albany 75",
+   "detected_at": "2026-12-30 01:40:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Columbia-at-Albany/542185"
+  },
+  {
+   "detail": "NCAA UCLA 85, San Diego State 84",
+   "detected_at": "2026-12-30 01:40:04",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/San-Diego-State-at-UCLA/543165"
+  },
+  {
    "detail": "Frank Kaminsky  ~ team: Alvark Tokyo -> Free agent",
    "detected_at": "2026-12-30 01:25:26",
    "source": "WIKI",
@@ -351,13 +400,6 @@
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/Dubai-at-Real-Madrid/526983"
   },
   {
-   "detail": "NCAA UCLA 85, San Diego State 84",
-   "detected_at": "2026-12-29 22:15:50",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652074"
-  },
-  {
    "detail": "NBA POR 132, BKN 118",
    "detected_at": "2026-12-29 21:41:56",
    "source": "SCORES",
@@ -447,13 +489,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6655384"
-  },
-  {
-   "detail": "NCAA Nevada 86, South Dakota State 64",
-   "detected_at": "2026-12-29 21:16:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651223"
   },
   {
    "detail": "NCAA Texas 97, East Texas AM 66",
@@ -827,13 +862,6 @@
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/SUNY-ESF-at-Le-Moyne/539868"
   },
   {
-   "detail": "NCAA Villanova 78, Fairleigh Dickinson 59",
-   "detected_at": "2026-12-29 18:15:53",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655369"
-  },
-  {
    "detail": "NCAA Mount St Marys 71, Marist 66",
    "detected_at": "2026-12-29 18:15:48",
    "source": "SCORES",
@@ -1021,13 +1049,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Hunter_Dickinson"
-  },
-  {
-   "detail": "NCAA Columbia 80, Albany 75",
-   "detected_at": "2026-12-29 17:30:41",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652942"
   },
   {
    "detail": "G League Delaware Blue Coats 139, Wisconsin Herd 111",
@@ -10429,27 +10450,6 @@
    "detected_at": "2026-12-24 15:26:58",
    "source": "TRANSACTIONS",
    "type": "Waive"
-  },
-  {
-   "detail": "Adriatic League 2 KK Vojvodina Novi Sad 82, KK Mornar 53",
-   "detected_at": "2026-12-24 13:13:48",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://druga.aba-liga.com/match-live/26/26/2"
-  },
-  {
-   "detail": "Kamar Baldwin  ~ league: Israeli Premier League EuroLeague -> Ligat HaAl EuroLeague",
-   "detected_at": "2026-12-24 13:01:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Kamar_Baldwin"
-  },
-  {
-   "detail": "Kamar Baldwin  ~ CAREER  + 2025–2026 FC Bayern Munich",
-   "detected_at": "2026-12-24 13:01:26",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Kamar_Baldwin"
   }
  ],
  "feeds": {
@@ -10478,8 +10478,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24571,
-   "last": "2026-12-30 00:38:59"
+   "count": 24574,
+   "last": "2026-12-30 01:40:49"
   },
   "SHEETS": {
    "count": 5492,
@@ -10498,6 +10498,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T01:37:25",
- "total": 65428
+ "generated_at": "2026-12-30T01:40:59",
+ "total": 65431
 }
