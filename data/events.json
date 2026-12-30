@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "Jules Bernard  ~ team: Iowa Wolves -> Wisconsin Herd",
+   "detected_at": "2026-12-30 12:19:26",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jules_Bernard"
+  },
+  {
+   "detail": "Jules Bernard  ~ CAREER  + 2025–2026 Iowa Wolves",
+   "detected_at": "2026-12-30 12:19:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jules_Bernard"
+  },
+  {
+   "detail": "Jules Bernard  ~ CAREER  + 2026–present Wisconsin Herd",
+   "detected_at": "2026-12-30 12:19:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jules_Bernard"
+  },
+  {
+   "detail": "NCAA Western Carolina 73, Chattanooga 72",
+   "detected_at": "2026-12-30 12:15:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649558"
+  },
+  {
+   "detail": "Spanish ACB CB Girona 93, MoraBanc Andorra 82",
+   "detected_at": "2026-12-30 12:15:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/MoraBanc-Andorra-at-CB-Girona/533540"
+  },
+  {
+   "detail": "Eurocup Ratiopharm Ulm 101, 7Bet Lietkabelis Panevezys 90",
+   "detected_at": "2026-12-30 12:12:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/7Bet-Lietkabelis-Panevezys-at-Ratiopharm-Ulm/527405"
+  },
+  {
    "detail": "Eurocup KK Cedevita Olimpija Ljubljana 85, Aris Midea Thessaloniki 78",
    "detected_at": "2026-12-30 11:57:35",
    "source": "SCORES",
@@ -10390,48 +10432,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Hapoel-Upper-Galilee-Safed-at-Hapoel-Tel-Aviv/536968"
-  },
-  {
-   "detail": "Turkish BSL Bahcesehir Koleji 101, Trabzonspor 79",
-   "detected_at": "2026-12-25 16:06:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Trabzonspor-at-Bahcesehir-Koleji/542258"
-  },
-  {
-   "detail": "PBA - Governors Cup Talk N Text Tropang Texters 83, NLEX Road Warriors 78",
-   "detected_at": "2026-12-25 16:06:25",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/NLEX-Road-Warriors-at-Talk-N-Text-Tropang-Texters/546997"
-  },
-  {
-   "detail": "Jarell Eddie  ~ team: Calor de Cancún -> Al-Karamah SC",
-   "detected_at": "2026-12-25 14:36:24",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jarell_Eddie"
-  },
-  {
-   "detail": "Jarell Eddie  ~ CAREER  + 2026 El Calor de Cancún",
-   "detected_at": "2026-12-25 14:36:24",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Jarell_Eddie"
-  },
-  {
-   "detail": "Jarell Eddie  ~ CAREER  + 2026-present Al-Karamah SC",
-   "detected_at": "2026-12-25 14:36:24",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Jarell_Eddie"
-  },
-  {
-   "detail": "Shane Gibson (basketball)  ~ CAREER  + 2025-2026 Al-Karamah",
-   "detected_at": "2026-12-25 14:36:24",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Shane_Gibson_(basketball)"
   }
  ],
  "feeds": {
@@ -10460,8 +10460,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24614,
-   "last": "2026-12-30 11:57:35"
+   "count": 24617,
+   "last": "2026-12-30 12:15:37"
   },
   "SHEETS": {
    "count": 5492,
@@ -10472,14 +10472,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11912,
-   "last": "2026-12-30 09:43:31"
+   "count": 11915,
+   "last": "2026-12-30 12:19:26"
   },
   "WIKIWATCH": {
    "count": 799,
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T12:11:24",
- "total": 65534
+ "generated_at": "2026-12-30T12:19:29",
+ "total": 65540
 }
