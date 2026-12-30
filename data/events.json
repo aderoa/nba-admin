@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA Le Moyne 125, SUNY ESF 51",
+   "detected_at": "2026-12-29 18:15:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/SUNY-ESF-at-Le-Moyne/539868"
+  },
+  {
+   "detail": "NCAA Ball State 117, East West University 43",
+   "detected_at": "2026-12-29 18:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652408"
+  },
+  {
+   "detail": "NCAA Baylor 112, Mississippi Valley State 49",
+   "detected_at": "2026-12-29 18:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652812"
+  },
+  {
+   "detail": "NCAA Illinois 99, Seattle 76",
+   "detected_at": "2026-12-29 18:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653539"
+  },
+  {
+   "detail": "NCAA Siena 79, Fairfield 72",
+   "detected_at": "2026-12-29 18:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654859"
+  },
+  {
+   "detail": "NCAA Villanova 78, Fairleigh Dickinson 59",
+   "detected_at": "2026-12-29 18:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655369"
+  },
+  {
+   "detail": "NCAA Georgia 106, North Florida 61",
+   "detected_at": "2026-12-29 18:15:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656253"
+  },
+  {
+   "detail": "NCAA Mount St Marys 71, Marist 66",
+   "detected_at": "2026-12-29 18:15:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-29/Marist-at-Mount-St-Marys/540334"
+  },
+  {
    "detail": "NCAA Nicholls State 107, College Of Biblical Studies 81",
    "detected_at": "2026-12-29 18:15:07",
    "source": "SCORES",
@@ -10391,62 +10447,6 @@
    "source": "REALGM",
    "type": "RETURN",
    "url": ""
-  },
-  {
-   "detail": "German Pro A HAKRO Merlins Crailsheim 107, EPG GUARDIANS Koblenz 76",
-   "detected_at": "2026-12-23 19:22:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/EPG-GUARDIANS-Koblenz-at-HAKRO-Merlins-Crailsheim/528205"
-  },
-  {
-   "detail": "Lebanese Division A Sporting Al Riyadi Beirut 110, Central Al Markaziyyah 81",
-   "detected_at": "2026-12-23 19:22:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Central-Al-Markaziyyah-at-Sporting-Al-Riyadi-Beirut/546266"
-  },
-  {
-   "detail": "Lebanese Division A + Marvin Sarkis Lomayo → Central Al Markaziyyah",
-   "detected_at": "2026-12-23 19:22:47",
-   "source": "REALGM",
-   "type": "SIGNED",
-   "url": ""
-  },
-  {
-   "detail": "Spanish Liga U Casademont Zaragoza Liga U 77, Obradoiro Liga U 61",
-   "detected_at": "2026-12-23 19:22:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Obradoiro-Liga-U-at-Casademont-Zaragoza-Liga-U/546938"
-  },
-  {
-   "detail": "Spanish Liga U ~ RETURN Pablo Rodriguez Pascual → Obradoiro Liga U (from Monbus Obradoiro)",
-   "detected_at": "2026-12-23 19:22:39",
-   "source": "REALGM",
-   "type": "RETURN",
-   "url": ""
-  },
-  {
-   "detail": "PBA - Governors Cup Talk N Text Tropang Texters 101, NLEX Road Warriors 90",
-   "detected_at": "2026-12-23 19:22:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/Talk-N-Text-Tropang-Texters-at-NLEX-Road-Warriors/546790"
-  },
-  {
-   "detail": "NBA CHI 143, MIA 110",
-   "detected_at": "2026-12-23 19:09:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600428"
-  },
-  {
-   "detail": "NBA CHA 129, ORL 114",
-   "detected_at": "2026-12-23 18:54:16",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600424"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24491,
-   "last": "2026-12-29 18:15:07"
+   "count": 24499,
+   "last": "2026-12-29 18:15:54"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T18:15:16",
- "total": 65321
+ "generated_at": "2026-12-29T18:18:23",
+ "total": 65329
 }
