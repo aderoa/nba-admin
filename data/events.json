@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Spanish ACB CB Coruna 104, Rio Breogan 97",
+   "detected_at": "2026-12-30 11:15:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/CB-Coruna-at-Rio-Breogan/533539"
+  },
+  {
    "detail": "Adriatic League 2 KK Podgorica 105, TFT Skopje 69",
    "detected_at": "2026-12-30 11:13:21",
    "source": "SCORES",
@@ -10425,13 +10432,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Fujian-at-Xinjiang-Guanghui/545520"
-  },
-  {
-   "detail": "Dwight Powell  ~ team: Fenerbahçe -> Fenerbahçe Tarfin",
-   "detected_at": "2026-12-25 13:02:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Dwight_Powell"
   }
  ],
  "feeds": {
@@ -10460,8 +10460,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24610,
-   "last": "2026-12-30 11:13:21"
+   "count": 24611,
+   "last": "2026-12-30 11:15:34"
   },
   "SHEETS": {
    "count": 5492,
@@ -10480,6 +10480,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T11:14:22",
- "total": 65530
+ "generated_at": "2026-12-30T11:15:42",
+ "total": 65531
 }
