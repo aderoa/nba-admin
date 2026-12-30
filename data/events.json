@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Alabama 82, Samford 64",
+   "detected_at": "2026-12-29 21:00:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651432"
+  },
+  {
    "detail": "NCAA Bradley 82, Valparaiso 78",
    "detected_at": "2026-12-29 20:30:55",
    "source": "SCORES",
@@ -10440,13 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/West-Virginia-Tech-at-Marshall/540317"
-  },
-  {
-   "detail": "NCAA Dayton 71, Southeastern Louisiana 54",
-   "detected_at": "2026-12-24 03:02:13",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-23/Southeastern-Louisiana-at-Dayton/532386"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 20:24:25"
   },
   "SCORES": {
-   "count": 24536,
-   "last": "2026-12-29 20:30:55"
+   "count": 24537,
+   "last": "2026-12-29 21:00:54"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T20:59:41",
- "total": 65369
+ "generated_at": "2026-12-29T21:07:30",
+ "total": 65370
 }
