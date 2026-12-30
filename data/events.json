@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Maryland 70, Radford 53",
+   "detected_at": "2026-12-29 17:45:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652140"
+  },
+  {
    "detail": "Hunter Dickinson  ~ team: Laketown Squadron -> Free agent",
    "detected_at": "2026-12-29 17:41:24",
    "source": "WIKI",
@@ -10440,13 +10447,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/KK-Cedevita-Olimpija-Ljubljana-at-Le-Mans-Sarthe-Basket/527391"
-  },
-  {
-   "detail": "German Pro A VfL SparkassenStars Bochum 80, Nurnberg Falcons BC 67",
-   "detected_at": "2026-12-23 18:19:24",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-23/VfL-SparkassenStars-Bochum-at-Nurnberg-Falcons-BC/546907"
   }
  ],
  "feeds": {
@@ -10475,8 +10475,8 @@
    "last": "2026-12-29 08:30:03"
   },
   "SCORES": {
-   "count": 24477,
-   "last": "2026-12-29 17:30:41"
+   "count": 24478,
+   "last": "2026-12-29 17:45:42"
   },
   "SHEETS": {
    "count": 5492,
@@ -10495,6 +10495,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-29T17:45:21",
- "total": 65307
+ "generated_at": "2026-12-29T17:47:22",
+ "total": 65308
 }
