@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Spanish ACB Bilbao Basket 89, Forca Lleida CE 79",
+   "detected_at": "2026-12-30 10:45:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Forca-Lleida-CE-at-Bilbao-Basket/533538"
+  },
+  {
    "detail": "Brazilian NBB Paulistano 92, Uniao Corinthians 72",
    "detected_at": "2026-12-30 09:46:19",
    "source": "SCORES",
@@ -10425,13 +10432,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600010"
-  },
-  {
-   "detail": "Jared Butler  ~ league: Israeli Basketball Premier League EuroLeague -> Ligat HaAl EuroLeague",
-   "detected_at": "2026-12-25 11:09:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Jared_Butler"
   }
  ],
  "feeds": {
@@ -10460,8 +10460,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24606,
-   "last": "2026-12-30 09:46:19"
+   "count": 24607,
+   "last": "2026-12-30 10:45:37"
   },
   "SHEETS": {
    "count": 5492,
@@ -10480,6 +10480,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T10:40:24",
- "total": 65526
+ "generated_at": "2026-12-30T10:49:53",
+ "total": 65527
 }
