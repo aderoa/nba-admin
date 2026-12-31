@@ -1,6 +1,138 @@
 {
  "events": [
   {
+   "detail": "2026-12-30  Recalled: Khalifa Diop (Charge)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-30  Recalled: Bruce Thornton (Vipers)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-30  Waived: Alex Gil Fernandez (Warriors)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-30  Waivers Cleared: Alex Gil Fernandez",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-30  Assigned: Tarik Biberovic (Legends)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-30  Assigned: Moussa Cisse (Legends)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-30  Waivers Cleared: Jailen Bedford",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-30  Assigned: Dereck Lively Ii (Legends)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-30  Acquired from Player Pool: Shammah Scott (Cruise)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-30  Acquired from Player Pool: Conor Enright (Boom)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-30  Traded: Feron Hunt (Remix)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-30  Traded: David Johnson (Cruise)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-30  Traded: Geronimo Rubio De La Rosa (Cruise)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-30  Acquired from Player Pool: Jeriah Coleman (Go Go)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-30  Recalled: Tarik Biberovic (Legends)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-30  Recalled: Moussa Cisse (Legends)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-30  Recalled: Dereck Lively Ii (Legends)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Call-Up/Recall"
+  },
+  {
+   "detail": "2026-12-30  Waived: Jeriah Coleman (Go Go)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-30  Waivers Cleared: Jeriah Coleman",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-30  Waived: Tae Dozier (Blue)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-30  Waived: Justin Lee Wilson (Blue)",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-30  Waivers Cleared: Tae Dozier",
+   "detected_at": "2026-12-31 06:02:39",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
    "detail": "Trent Forrest  ~ team: Fenerbahçe -> Fenerbahçe Tarfin",
    "detected_at": "2026-12-31 05:50:29",
    "source": "WIKI",
@@ -10281,160 +10413,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2951431/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Teuta 89, KS Tirana 63",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2951435/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Kamza Basket 87, Pogradeci 67",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2951432/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Apolonia 116, Elbasani 74",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2951433/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Skenderbeu 105, KS Partizani 81",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2951434/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga KS Tirana 115, Flamurtari 85",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2954400/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Vllaznia 101, KS Partizani 76",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2954401/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Apolonia 110, Skenderbeu 108",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2954397/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Pogradeci 102, Elbasani 95",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2954399/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Besëlidhja 147, Elbasani 59",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2957878/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Apolonia 118, Pogradeci 71",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2957876/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga KS Tirana 83, KS Partizani 79",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2957880/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Kamza Basket 98, Teuta 94",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2957877/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Kamza Basket 83, Besëlidhja 75",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2954402/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Skenderbeu 102, KS Tirana 83",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961236/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Flamurtari 98, Kamza Basket 90",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961238/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Teuta 137, Elbasani 80",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961237/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Vllaznia 88, Apolonia 82",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961234/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Besëlidhja 161, Pogradeci 66",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961235/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Flamurtari 101, Elbasani 93",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961242/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Teuta 128, Pogradeci 84",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961241/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Vllaznia 83, KS Tirana 68",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961240/boxscore"
-  },
-  {
-   "detail": "Albanian Superliga Besëlidhja 119, Apolonia 94",
-   "detected_at": "2026-12-26 02:34:17",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/ALBS/en/competition/50236/match/2961239/boxscore"
   }
  ],
  "feeds": {
@@ -10447,8 +10425,8 @@
    "last": "2026-12-04 15:23:24"
   },
   "GLEAGUE": {
-   "count": 1681,
-   "last": "2026-12-30 09:21:05"
+   "count": 1703,
+   "last": "2026-12-31 06:02:39"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10483,6 +10461,6 @@
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T06:01:41",
- "total": 65684
+ "generated_at": "2026-12-31T06:02:42",
+ "total": 65706
 }
