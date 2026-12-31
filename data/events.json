@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DET 115, NOP 97",
+   "detected_at": "2026-12-30 18:49:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600471"
+  },
+  {
    "detail": "NCAA Oakland 72, Green Bay 57",
    "detected_at": "2026-12-30 18:31:08",
    "source": "SCORES",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/575"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 74, Sono Brothers 66",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/585"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24667,
-   "last": "2026-12-30 18:31:08"
+   "count": 24668,
+   "last": "2026-12-30 18:49:13"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T18:42:44",
- "total": 65595
+ "generated_at": "2026-12-30T18:51:30",
+ "total": 65596
 }
