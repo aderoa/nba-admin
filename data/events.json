@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Georgia Southern 77, Louisiana 74",
+   "detected_at": "2026-12-31 14:45:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649213"
+  },
+  {
+   "detail": "NBA CLE 135, LAC 123",
+   "detected_at": "2026-12-31 14:41:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600479"
+  },
+  {
+   "detail": "NBA ORL 135, IND 110",
+   "detected_at": "2026-12-31 14:41:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600480"
+  },
+  {
    "detail": "G League Rip City Remix 133, Sioux Falls Skyforce 127",
    "detected_at": "2026-12-31 14:36:27",
    "source": "SCORES",
@@ -10394,26 +10415,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951476/boxscore"
-  },
-  {
-   "detail": "Patrick Beverley  ~ team: Boulazac Basket Dordogne -> Boulazac Dordogne",
-   "detected_at": "2026-12-26 06:16:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Patrick_Beverley"
-  },
-  {
-   "detail": "Patrick Beverley  ~ CAREER  + 2026–present Boulazac Dordogne",
-   "detected_at": "2026-12-26 06:16:25",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Patrick_Beverley"
-  },
-  {
-   "detail": "2026-12-25  Assigned: Drake Powell (Nets)",
-   "detected_at": "2026-12-26 06:05:20",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10442,8 +10443,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24748,
-   "last": "2026-12-31 14:36:27"
+   "count": 24751,
+   "last": "2026-12-31 14:45:33"
   },
   "SHEETS": {
    "count": 5492,
@@ -10462,6 +10463,6 @@
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T14:38:42",
- "total": 65756
+ "generated_at": "2026-12-31T14:47:21",
+ "total": 65759
 }
