@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA Louisiana Tech 86, Coastal Carolina 68",
+   "detected_at": "2026-12-31 14:15:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654300"
+  },
+  {
+   "detail": "NCAA Lipscomb 83, West Georgia 74",
+   "detected_at": "2026-12-31 14:15:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654385"
+  },
+  {
+   "detail": "NCAA William Mary 90, Drexel 76",
+   "detected_at": "2026-12-31 14:15:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652204"
+  },
+  {
    "detail": "NCAA James Madison 96, Arkansas State 93",
    "detected_at": "2026-12-31 13:45:43",
    "source": "SCORES",
@@ -10392,27 +10413,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
-  },
-  {
-   "detail": "William Howard (basketball)  ~ CAREER  + 2026–present JL Bourg",
-   "detected_at": "2026-12-26 05:29:25",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
-  },
-  {
-   "detail": "Derek Cooke  ~ CAREER  + 2019–2020 Pallacanestro Trieste",
-   "detected_at": "2026-12-26 05:29:25",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Derek_Cooke"
-  },
-  {
-   "detail": "Cam McGriff  ~ team: BC Andorra -> MoraBanc Andorra",
-   "detected_at": "2026-12-26 05:05:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Cam_McGriff"
   }
  ],
  "feeds": {
@@ -10441,8 +10441,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24740,
-   "last": "2026-12-31 13:45:43"
+   "count": 24743,
+   "last": "2026-12-31 14:15:33"
   },
   "SHEETS": {
    "count": 5492,
@@ -10461,6 +10461,6 @@
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T14:14:23",
- "total": 65747
+ "generated_at": "2026-12-31T14:16:24",
+ "total": 65750
 }
