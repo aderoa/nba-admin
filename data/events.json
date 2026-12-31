@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "Icelandic Premier League Njardvik 101, Keflavik 97",
+   "detected_at": "2026-12-30 20:53:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "Icelandic Premier League Hottur 84, Sindri 78",
+   "detected_at": "2026-12-30 20:53:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "NBA PHX 123, PHI 117",
+   "detected_at": "2026-12-30 20:53:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600474"
+  },
+  {
    "detail": "NCAA IU Indy 79, Northern Kentucky 78",
    "detected_at": "2026-12-30 20:49:23",
    "source": "SCORES",
@@ -10414,27 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/512"
-  },
-  {
-   "detail": "Mongolian National League Sono Brothers 82, SUA TLG Tushig Bagana 65",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/508"
-  },
-  {
-   "detail": "Mongolian National League Western Warriors 85, Selenge Bodons 79",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/514"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 93, BCH Knights 82",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/510"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24686,
-   "last": "2026-12-30 20:49:23"
+   "count": 24689,
+   "last": "2026-12-30 20:53:16"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T20:51:35",
- "total": 65615
+ "generated_at": "2026-12-30T20:53:42",
+ "total": 65618
 }
