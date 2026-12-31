@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Kon Knueppel  ~ weight_lb: 215 -> 230",
+   "detected_at": "2026-12-30 20:45:24",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Kon_Knueppel"
+  },
+  {
    "detail": "NCAA St Bonaventure 78, VCU 64",
    "detected_at": "2026-12-30 20:15:52",
    "source": "SCORES",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/514"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 93, BCH Knights 82",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/510"
   }
  ],
  "feeds": {
@@ -10475,14 +10475,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11920,
-   "last": "2026-12-30 18:06:25"
+   "count": 11921,
+   "last": "2026-12-30 20:45:24"
   },
   "WIKIWATCH": {
    "count": 799,
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T20:37:24",
- "total": 65615
+ "generated_at": "2026-12-30T20:46:11",
+ "total": 65616
 }
