@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "G League Rip City Remix 133, Sioux Falls Skyforce 127",
+   "detected_at": "2026-12-31 14:36:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NBA ATL 128, MIL 111",
    "detected_at": "2026-12-31 14:31:18",
    "source": "SCORES",
@@ -10407,12 +10414,6 @@
    "detected_at": "2026-12-26 06:05:20",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "2026-12-25  Assigned: Ben Saraf (Nets)",
-   "detected_at": "2026-12-26 06:05:20",
-   "source": "GLEAGUE",
-   "type": "Acquired/Assigned"
   }
  ],
  "feeds": {
@@ -10441,8 +10442,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24747,
-   "last": "2026-12-31 14:31:18"
+   "count": 24748,
+   "last": "2026-12-31 14:36:27"
   },
   "SHEETS": {
    "count": 5492,
@@ -10461,6 +10462,6 @@
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T14:35:44",
- "total": 65755
+ "generated_at": "2026-12-31T14:36:44",
+ "total": 65756
 }
