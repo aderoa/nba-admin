@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA George Washington 98, Loyola IL 93",
+   "detected_at": "2026-12-30 20:00:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654790"
+  },
+  {
+   "detail": "NCAA UMKC 88, Lincoln MO 73",
+   "detected_at": "2026-12-30 20:00:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656280"
+  },
+  {
    "detail": "NCAA South Florida 88, Tulsa 87",
    "detected_at": "2026-12-30 19:45:52",
    "source": "SCORES",
@@ -10421,20 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/511"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 82, Darkhan United 66",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/524"
-  },
-  {
-   "detail": "Mongolian National League South Gobi Broncos 89, Khan Falcons 62",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/526"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24682,
-   "last": "2026-12-30 19:45:52"
+   "count": 24684,
+   "last": "2026-12-30 20:00:56"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T20:00:27",
- "total": 65610
+ "generated_at": "2026-12-30T20:02:26",
+ "total": 65612
 }
