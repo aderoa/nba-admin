@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA Omaha 93, Park Gilbert 73",
+   "detected_at": "2026-12-31 14:26:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Park--Gilbert-at-Omaha/544669"
+  },
+  {
+   "detail": "NCAA North Alabama 73, Bellarmine 63",
+   "detected_at": "2026-12-31 14:26:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/North-Alabama-at-Bellarmine/540345"
+  },
+  {
+   "detail": "NCAA North Dakota State 83, Concordia NEB 65",
+   "detected_at": "2026-12-31 14:26:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Concordia-NEB-at-North-Dakota-State/544670"
+  },
+  {
+   "detail": "NCAA Florida Gulf Coast 67, Central Arkansas 64",
+   "detected_at": "2026-12-31 14:25:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Florida-Gulf-Coast-at-Central-Arkansas/538561"
+  },
+  {
+   "detail": "NCAA James Madison 96, Arkansas State 93",
+   "detected_at": "2026-12-31 14:25:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Arkansas-State-at-James-Madison/533677"
+  },
+  {
+   "detail": "NCAA Old Dominion 68, Louisiana Monroe 61",
+   "detected_at": "2026-12-31 14:25:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Louisiana-Monroe--at-Old-Dominion/533675"
+  },
+  {
+   "detail": "NCAA UNC Wilmington 85, Campbell 78",
+   "detected_at": "2026-12-31 14:25:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Campbell-at-UNC-Wilmington/529035"
+  },
+  {
+   "detail": "Lauri Markkanen  ~ position: Power forward / center -> Power forward",
+   "detected_at": "2026-12-31 14:24:37",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Lauri_Markkanen"
+  },
+  {
    "detail": "NCAA Louisiana Tech 86, Coastal Carolina 68",
    "detected_at": "2026-12-31 14:15:33",
    "source": "SCORES",
@@ -22,39 +78,11 @@
    "url": "https://www.ncaa.com/game/6652204"
   },
   {
-   "detail": "NCAA James Madison 96, Arkansas State 93",
-   "detected_at": "2026-12-31 13:45:43",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649763"
-  },
-  {
    "detail": "G League Noblesville Boom 135, Raptors 905 106",
    "detected_at": "2026-12-31 13:29:55",
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "NCAA Florida Gulf Coast 67, Central Arkansas 64",
-   "detected_at": "2026-12-31 13:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653759"
-  },
-  {
-   "detail": "NCAA Old Dominion 68, Louisiana Monroe 61",
-   "detected_at": "2026-12-31 13:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654252"
-  },
-  {
-   "detail": "NCAA North Alabama 73, Bellarmine 63",
-   "detected_at": "2026-12-31 13:15:42",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655812"
   },
   {
    "detail": "Tomáš Satoranský  ~ height_in: 7 -> 8",
@@ -10385,34 +10413,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Kevon_Looney"
-  },
-  {
-   "detail": "William Howard (basketball)  ~ team: Covirán Granada -> JL Bourg",
-   "detected_at": "2026-12-26 05:29:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
-  },
-  {
-   "detail": "William Howard (basketball)  ~ league: Liga ACB -> LNB Élite EuroCup",
-   "detected_at": "2026-12-26 05:29:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
-  },
-  {
-   "detail": "William Howard (basketball)  ~ number: 25 -> 42",
-   "detected_at": "2026-12-26 05:29:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
-  },
-  {
-   "detail": "William Howard (basketball)  ~ CAREER  + 2025–2026 Covirán Granada",
-   "detected_at": "2026-12-26 05:29:25",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/William_Howard_(basketball)"
   }
  ],
  "feeds": {
@@ -10441,8 +10441,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24743,
-   "last": "2026-12-31 14:15:33"
+   "count": 24746,
+   "last": "2026-12-31 14:26:36"
   },
   "SHEETS": {
    "count": 5492,
@@ -10453,14 +10453,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11965,
-   "last": "2026-12-31 12:56:19"
+   "count": 11966,
+   "last": "2026-12-31 14:24:37"
   },
   "WIKIWATCH": {
    "count": 804,
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T14:16:24",
- "total": 65750
+ "generated_at": "2026-12-31T14:26:51",
+ "total": 65754
 }
