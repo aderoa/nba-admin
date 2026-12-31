@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "G League Stockton Kings 132, Iowa Wolves 111",
+   "detected_at": "2026-12-30 19:22:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
+   "detail": "G League Oklahoma City Blue 113, Salt Lake City Stars 91",
+   "detected_at": "2026-12-30 19:22:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Duke 80, Georgia Tech 60",
    "detected_at": "2026-12-30 19:16:13",
    "source": "SCORES",
@@ -10421,20 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/522"
-  },
-  {
-   "detail": "Mongolian National League Darkhan United 86, South Gobi Broncos 79",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/520"
-  },
-  {
-   "detail": "Mongolian National League SG Apes 103, Western Warriors 86",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/527"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24672,
-   "last": "2026-12-30 19:16:13"
+   "count": 24674,
+   "last": "2026-12-30 19:22:57"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T19:20:48",
- "total": 65600
+ "generated_at": "2026-12-30T19:23:26",
+ "total": 65602
 }
