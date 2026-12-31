@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "NCAA Davidson 85, Duquesne 57",
+   "detected_at": "2026-12-31 02:09:23",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Davidson-at-Duquesne/543883"
+  },
+  {
+   "detail": "NCAA Dayton 81, La Salle 66",
+   "detected_at": "2026-12-31 02:09:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/La-Salle-at-Dayton/543881"
+  },
+  {
+   "detail": "NCAA Saint Josephs 75, Rhode Island 62",
+   "detected_at": "2026-12-31 02:09:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Rhode-Island-at-Saint-Josephs/543880"
+  },
+  {
+   "detail": "NCAA George Mason 87, Richmond 74",
+   "detected_at": "2026-12-31 02:09:03",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Richmond-at-George-Mason/543879"
+  },
+  {
+   "detail": "NCAA Fordham 91, Saint Louis 82",
+   "detected_at": "2026-12-31 02:08:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Saint-Louis-at-Fordham/543878"
+  },
+  {
+   "detail": "Slovakian Extraliga Nitra Blue Wings 86, Slovan Bratislava 78",
+   "detected_at": "2026-12-31 02:08:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Slovan-Bratislava-at-Nitra-Blue-Wings/534312"
+  },
+  {
+   "detail": "Slovakian Extraliga BC Prievidza 68, BK Levicki Patrioti Levice 65",
+   "detected_at": "2026-12-31 02:08:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/BC-Prievidza-at-BK-Levicki-Patrioti-Levice/534313"
+  },
+  {
    "detail": "NCAA Alabama State 72, Talladega 70",
    "detected_at": "2026-12-31 01:04:07",
    "source": "SCORES",
@@ -391,27 +440,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6653286"
-  },
-  {
-   "detail": "NCAA Saint Josephs 75, Rhode Island 62",
-   "detected_at": "2026-12-30 18:15:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654326"
-  },
-  {
-   "detail": "NCAA George Mason 87, Richmond 74",
-   "detected_at": "2026-12-30 18:15:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655156"
-  },
-  {
-   "detail": "NCAA Davidson 85, Duquesne 57",
-   "detected_at": "2026-12-30 18:15:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656182"
   },
   {
    "detail": "Andrew Wiggins  ~ weight_lb: 197 -> 210",
@@ -10407,34 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/139"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 78, Western Warriors 61",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/121"
-  },
-  {
-   "detail": "Mongolian National League Khan Falcons 80, SUA TLG Tushig Bagana 74",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/126"
-  },
-  {
-   "detail": "Mongolian National League Darkhan United 80, Selenge Bodons 71",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/125"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 80, SG Apes 79",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/119"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24699,
-   "last": "2026-12-31 01:04:07"
+   "count": 24703,
+   "last": "2026-12-31 02:09:23"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-31T01:58:23",
- "total": 65631
+ "generated_at": "2026-12-31T02:09:28",
+ "total": 65635
 }
