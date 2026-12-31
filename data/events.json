@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Australian NBL South East Melbourne 100, Illawarra 93",
+   "detected_at": "2026-12-31 00:32:45",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-31/South-East-Melbourne-at-Illawarra/524481"
+  },
+  {
    "detail": "Devin Williams (basketball)  ~ team: Fukui Blowinds -> Yokohama B-Corsairs",
    "detected_at": "2026-12-30 23:47:25",
    "source": "WIKI",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/124"
-  },
-  {
-   "detail": "Mongolian National League Western Warriors 72, Khan Falcons 67",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/131"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24697,
-   "last": "2026-12-30 23:21:38"
+   "count": 24698,
+   "last": "2026-12-31 00:32:45"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-31T00:25:27",
- "total": 65629
+ "generated_at": "2026-12-31T00:33:32",
+ "total": 65630
 }
