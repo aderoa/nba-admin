@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Qatari QBL Al Ahli 75, Al Wakrah 58",
+   "detected_at": "2026-12-31 09:05:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2963307/boxscore"
+  },
+  {
    "detail": "Patrick Beverley  ~ team: Boulazac Dordogne -> Free agent",
    "detected_at": "2026-12-31 08:05:20",
    "source": "WIKI",
@@ -10406,13 +10413,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://tpbl.basketball/schedule/27578"
-  },
-  {
-   "detail": "Taiwanese TPBL New Taipei Kings 97, Taipei Taishin Mars 83",
-   "detected_at": "2026-12-26 04:02:58",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://tpbl.basketball/schedule/27579"
   }
  ],
  "feeds": {
@@ -10441,8 +10441,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24721,
-   "last": "2026-12-31 07:43:57"
+   "count": 24722,
+   "last": "2026-12-31 09:05:59"
   },
   "SHEETS": {
    "count": 5492,
@@ -10461,6 +10461,6 @@
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T09:02:23",
- "total": 65725
+ "generated_at": "2026-12-31T09:11:24",
+ "total": 65726
 }
