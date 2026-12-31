@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Duke 80, Georgia Tech 60",
+   "detected_at": "2026-12-30 19:16:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654948"
+  },
+  {
+   "detail": "NCAA Samford 108, Covenant 79",
+   "detected_at": "2026-12-30 19:16:13",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6660490"
+  },
+  {
    "detail": "G League College Park Skyhawks 112, Capital City Go-Go 101",
    "detected_at": "2026-12-30 19:02:58",
    "source": "SCORES",
@@ -10421,20 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/527"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 89, Khan Falcons 87",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/584"
-  },
-  {
-   "detail": "Mongolian National League SUA TLG Tushig Bagana 81, South Gobi Broncos 76",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/569"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24670,
-   "last": "2026-12-30 19:02:58"
+   "count": 24672,
+   "last": "2026-12-30 19:16:13"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T19:15:32",
- "total": 65598
+ "generated_at": "2026-12-30T19:16:51",
+ "total": 65600
 }
