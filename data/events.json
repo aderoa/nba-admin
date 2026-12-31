@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "NCAA Oakland 72, Green Bay 57",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649432"
+  },
+  {
+   "detail": "NCAA Milwaukee 86, Detroit Mercy 80",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651794"
+  },
+  {
+   "detail": "NCAA IU Indy 79, Northern Kentucky 78",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652645"
+  },
+  {
+   "detail": "NCAA Colgate 68, Bucknell 45",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653286"
+  },
+  {
+   "detail": "NCAA Robert Morris 65, Fort Wayne 59",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653874"
+  },
+  {
+   "detail": "NCAA Saint Josephs 75, Rhode Island 62",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654326"
+  },
+  {
+   "detail": "NCAA George Mason 87, Richmond 74",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655156"
+  },
+  {
+   "detail": "NCAA Wright State 100, Cleveland State 66",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655875"
+  },
+  {
+   "detail": "NCAA Davidson 85, Duquesne 57",
+   "detected_at": "2026-12-30 18:15:57",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6656182"
+  },
+  {
    "detail": "Andrew Wiggins  ~ weight_lb: 197 -> 210",
    "detected_at": "2026-12-30 18:06:25",
    "source": "WIKI",
@@ -10372,69 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/567"
-  },
-  {
-   "detail": "Mongolian National League Sono Brothers 80, Selenge Bodons 71",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/582"
-  },
-  {
-   "detail": "Mongolian National League Darkhan United 88, Khan Falcons 73",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/581"
-  },
-  {
-   "detail": "Mongolian National League South Gobi Broncos 90, BCH Knights 83",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/638"
-  },
-  {
-   "detail": "Mongolian National League SG Apes 94, Selenge Bodons 91",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/592"
-  },
-  {
-   "detail": "Mongolian National League SUA TLG Tushig Bagana 90, Sono Brothers 80",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/597"
-  },
-  {
-   "detail": "Mongolian National League South Gobi Broncos 98, Selenge Bodons 96",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/594"
-  },
-  {
-   "detail": "Mongolian National League Sono Brothers 101, Khan Falcons 78",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/595"
-  },
-  {
-   "detail": "Mongolian National League BCH Knights 87, SUA TLG Tushig Bagana 59",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/596"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 73, Darkhan United 63",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/587"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24651,
-   "last": "2026-12-30 17:30:41"
+   "count": 24660,
+   "last": "2026-12-30 18:15:57"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T18:13:22",
- "total": 65579
+ "generated_at": "2026-12-30T18:16:24",
+ "total": 65588
 }
