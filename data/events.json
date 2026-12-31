@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Qatari QBL Al Wakrah 73, Al Khor 63",
+   "detected_at": "2026-12-30 23:21:38",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2882000/boxscore"
+  },
+  {
    "detail": "NCAA SIU Edwardsville 74, Lindenwood 62",
    "detected_at": "2026-12-30 21:53:41",
    "source": "SCORES",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/129"
-  },
-  {
-   "detail": "Mongolian National League SG Apes 91, Khan Falcons 73",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/134"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24696,
-   "last": "2026-12-30 21:53:41"
+   "count": 24697,
+   "last": "2026-12-30 23:21:38"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T23:13:49",
- "total": 65625
+ "generated_at": "2026-12-30T23:23:21",
+ "total": 65626
 }
