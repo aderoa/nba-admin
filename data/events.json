@@ -1,6 +1,27 @@
 {
  "events": [
   {
+   "detail": "NCAA St Bonaventure 78, VCU 64",
+   "detected_at": "2026-12-30 20:15:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654546"
+  },
+  {
+   "detail": "NCAA SIU Edwardsville 74, Lindenwood 62",
+   "detected_at": "2026-12-30 20:15:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6648911"
+  },
+  {
+   "detail": "NCAA Tennessee Martin 84, Morehead State 67",
+   "detected_at": "2026-12-30 20:15:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653962"
+  },
+  {
    "detail": "NCAA George Washington 98, Loyola IL 93",
    "detected_at": "2026-12-30 20:00:56",
    "source": "SCORES",
@@ -10414,27 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/510"
-  },
-  {
-   "detail": "Mongolian National League Darkhan United 102, Khan Falcons 74",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/513"
-  },
-  {
-   "detail": "Mongolian National League SG Apes 100, Sono Brothers 94",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/505"
-  },
-  {
-   "detail": "Mongolian National League SUA TLG Tushig Bagana 75, Western Warriors 69",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/511"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24684,
-   "last": "2026-12-30 20:00:56"
+   "count": 24687,
+   "last": "2026-12-30 20:15:52"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T20:14:23",
- "total": 65612
+ "generated_at": "2026-12-30T20:23:20",
+ "total": 65615
 }
