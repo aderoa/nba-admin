@@ -1,6 +1,55 @@
 {
  "events": [
   {
+   "detail": "Super League Basketball Surrey 89ers 101, Newcastle Eagles 96",
+   "detected_at": "2026-12-30 19:38:43",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-29/Surrey-89ers-at-Newcastle-Eagles/535602"
+  },
+  {
+   "detail": "Swedish Basketligan Sodertalje 73, KFUM Nassjo Basket 56",
+   "detected_at": "2026-12-30 19:38:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/KFUM-Nassjo-Basket-at-Sodertalje/524692"
+  },
+  {
+   "detail": "NBA TOR 113, WAS 100",
+   "detected_at": "2026-12-30 19:36:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600472"
+  },
+  {
+   "detail": "NBA BOS 115, CHI 100",
+   "detected_at": "2026-12-30 19:36:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600473"
+  },
+  {
+   "detail": "NCAA Louisville 84, Virginia Tech 80",
+   "detected_at": "2026-12-30 19:30:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653483"
+  },
+  {
+   "detail": "NCAA Georgetown 85, Xavier 83",
+   "detected_at": "2026-12-30 19:30:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653782"
+  },
+  {
+   "detail": "NCAA Little Rock 90, Stetson 88",
+   "detected_at": "2026-12-30 19:30:55",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653887"
+  },
+  {
    "detail": "G League Stockton Kings 132, Iowa Wolves 111",
    "detected_at": "2026-12-30 19:22:57",
    "source": "SCORES",
@@ -10386,55 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/523"
-  },
-  {
-   "detail": "Mongolian National League SG Apes 90, SUA TLG Tushig Bagana 80",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/525"
-  },
-  {
-   "detail": "Mongolian National League Khan Falcons 80, BCH Knights 78",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/517"
-  },
-  {
-   "detail": "Mongolian National League Selenge Bodons 72, Omni Erdenet Miners 69",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/519"
-  },
-  {
-   "detail": "Mongolian National League SG Apes 88, Darkhan United 81",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/518"
-  },
-  {
-   "detail": "Mongolian National League South Gobi Broncos 99, Western Warriors 91",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/528"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 87, Sono Brothers 74",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/521"
-  },
-  {
-   "detail": "Mongolian National League Selenge Bodons 90, Khan Falcons 80",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/522"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24674,
-   "last": "2026-12-30 19:22:57"
+   "count": 24681,
+   "last": "2026-12-30 19:38:43"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T19:29:26",
- "total": 65602
+ "generated_at": "2026-12-30T19:39:18",
+ "total": 65609
 }
