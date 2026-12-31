@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Alabama State 72, Talladega 70",
+   "detected_at": "2026-12-31 01:04:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Talladega-at-Alabama-State/543170"
+  },
+  {
+   "detail": "NCAA Milwaukee 86, Detroit Mercy 80",
+   "detected_at": "2026-12-31 01:04:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Milwaukee-at-Detroit-Mercy/539167"
+  },
+  {
    "detail": "Australian NBL South East Melbourne 100, Illawarra 93",
    "detected_at": "2026-12-31 00:32:45",
    "source": "SCORES",
@@ -370,13 +384,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Helsinki-Seagulls-at-Lahti-Basketball/537467"
-  },
-  {
-   "detail": "NCAA Milwaukee 86, Detroit Mercy 80",
-   "detected_at": "2026-12-30 18:15:57",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651794"
   },
   {
    "detail": "NCAA Colgate 68, Bucknell 45",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/119"
-  },
-  {
-   "detail": "Mongolian National League South Gobi Broncos 100, SUA TLG Tushig Bagana 97",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/124"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24698,
-   "last": "2026-12-31 00:32:45"
+   "count": 24699,
+   "last": "2026-12-31 01:04:07"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-31T01:01:25",
- "total": 65630
+ "generated_at": "2026-12-31T01:04:13",
+ "total": 65631
 }
