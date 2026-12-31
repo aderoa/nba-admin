@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Andrew Wiggins  ~ weight_lb: 197 -> 210",
+   "detected_at": "2026-12-30 18:06:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Andrew_Wiggins"
+  },
+  {
    "detail": "NCAA Purdue 81, USC 76",
    "detected_at": "2026-12-30 17:30:41",
    "source": "SCORES",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/587"
-  },
-  {
-   "detail": "Mongolian National League SG Apes 92, Western Warriors 83",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/590"
   }
  ],
  "feeds": {
@@ -10475,14 +10475,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11919,
-   "last": "2026-12-30 15:01:25"
+   "count": 11920,
+   "last": "2026-12-30 18:06:25"
   },
   "WIKIWATCH": {
    "count": 799,
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T17:57:22",
- "total": 65578
+ "generated_at": "2026-12-30T18:06:28",
+ "total": 65579
 }
