@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA DEN 123, MIN 114",
+   "detected_at": "2026-12-31 15:46:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600481"
+  },
+  {
    "detail": "NCAA North Florida 76, Abilene Christian 69",
    "detected_at": "2026-12-31 15:45:37",
    "source": "SCORES",
@@ -10408,13 +10415,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Wade_Baldwin_IV"
-  },
-  {
-   "detail": "Will Clyburn  ~ team: Fenerbahçe -> Fenerbahçe Tarfin",
-   "detected_at": "2026-12-26 09:42:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Will_Clyburn"
   }
  ],
  "feeds": {
@@ -10443,8 +10443,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24762,
-   "last": "2026-12-31 15:45:37"
+   "count": 24763,
+   "last": "2026-12-31 15:46:30"
   },
   "SHEETS": {
    "count": 5492,
@@ -10463,6 +10463,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2026-12-31T15:46:24",
- "total": 65779
+ "generated_at": "2026-12-31T15:47:44",
+ "total": 65780
 }
