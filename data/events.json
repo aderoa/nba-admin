@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Qatari QBL Al Gharafa 97, Qatar Club 91",
+   "detected_at": "2026-12-31 11:05:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2963310/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALTARAJI 67, ALKHALEEJ 59",
+   "detected_at": "2026-12-31 11:04:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947378/boxscore"
+  },
+  {
    "detail": "Chinese CBA Guangdong Dongguan 98, Liaoning 69",
    "detected_at": "2026-12-31 11:03:26",
    "source": "SCORES",
@@ -10399,20 +10413,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Seoul-Samsung-Thunders-at-Seoul-SK/531849"
-  },
-  {
-   "detail": "Malaysian Major Basketball League Selangor Hornbills 89, KL Titans 70",
-   "detected_at": "2026-12-26 04:11:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2951475/boxscore"
-  },
-  {
-   "detail": "South Korean KBL Goyang Sono Skygunners 80, Ulsan Mobis Phoebus 73",
-   "detected_at": "2026-12-26 04:11:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Ulsan-Mobis-Phoebus-at-Goyang-Sono-Skygunners/531847"
   }
  ],
  "feeds": {
@@ -10441,8 +10441,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24724,
-   "last": "2026-12-31 11:03:26"
+   "count": 24726,
+   "last": "2026-12-31 11:05:56"
   },
   "SHEETS": {
    "count": 5492,
@@ -10461,6 +10461,6 @@
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T11:03:59",
- "total": 65728
+ "generated_at": "2026-12-31T11:06:25",
+ "total": 65730
 }
