@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA ATL 128, MIL 111",
+   "detected_at": "2026-12-31 14:31:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600478"
+  },
+  {
    "detail": "NCAA Omaha 93, Park Gilbert 73",
    "detected_at": "2026-12-31 14:26:36",
    "source": "SCORES",
@@ -10406,13 +10413,6 @@
    "detected_at": "2026-12-26 06:05:20",
    "source": "GLEAGUE",
    "type": "Acquired/Assigned"
-  },
-  {
-   "detail": "Kevon Looney  ~ position: Power forward -> Center",
-   "detected_at": "2026-12-26 05:52:26",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Kevon_Looney"
   }
  ],
  "feeds": {
@@ -10441,8 +10441,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24746,
-   "last": "2026-12-31 14:26:36"
+   "count": 24747,
+   "last": "2026-12-31 14:31:18"
   },
   "SHEETS": {
    "count": 5492,
@@ -10461,6 +10461,6 @@
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T14:30:45",
- "total": 65754
+ "generated_at": "2026-12-31T14:31:42",
+ "total": 65755
 }
