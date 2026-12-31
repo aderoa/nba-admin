@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Purdue 81, USC 76",
+   "detected_at": "2026-12-30 17:30:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651676"
+  },
+  {
    "detail": "NCAA Northern Illinois 77, Youngstown State 74",
    "detected_at": "2026-12-30 17:25:39",
    "source": "SCORES",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/590"
-  },
-  {
-   "detail": "Mongolian National League Khan Falcons 90, South Gobi Broncos 86",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/589"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24650,
-   "last": "2026-12-30 17:25:39"
+   "count": 24651,
+   "last": "2026-12-30 17:30:41"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T17:30:30",
- "total": 65577
+ "generated_at": "2026-12-30T17:32:22",
+ "total": 65578
 }
