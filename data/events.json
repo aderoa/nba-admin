@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA SIU Edwardsville 74, Lindenwood 62",
+   "detected_at": "2026-12-30 21:53:41",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Lindenwood-at-SIU-Edwardsville/532569"
+  },
+  {
+   "detail": "NCAA Tennessee Martin 84, Morehead State 67",
+   "detected_at": "2026-12-30 21:53:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Morehead-State-at-Tennessee-Martin/532568"
+  },
+  {
+   "detail": "NCAA UMKC 88, Lincoln MO 73",
+   "detected_at": "2026-12-30 21:53:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Lincoln-MO-at-UMKC/540339"
+  },
+  {
+   "detail": "NCAA William Carey 78, Alabama AM 75",
+   "detected_at": "2026-12-30 21:53:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/William-Carey-at-Alabama-AM-/543172"
+  },
+  {
+   "detail": "NCAA Memphis 89, East Carolina 73",
+   "detected_at": "2026-12-30 21:53:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/East-Carolina-at-Memphis/544118"
+  },
+  {
+   "detail": "NCAA North Dakota 129, Minnesota Morris 68",
+   "detected_at": "2026-12-30 21:53:06",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Minnesota-Morris-at-North-Dakota/544667"
+  },
+  {
+   "detail": "NCAA George Washington 98, Loyola IL 93",
+   "detected_at": "2026-12-30 21:53:00",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/George-Washington-at-Loyola-IL/543882"
+  },
+  {
+   "detail": "NCAA Oregon State 109, Western Oregon 50",
+   "detected_at": "2026-12-30 21:52:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-30/Western-Oregon-at-Oregon-State/544512"
+  },
+  {
    "detail": "NBA GSW 106, HOU 105",
    "detected_at": "2026-12-30 21:41:14",
    "source": "SCORES",
@@ -146,34 +202,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Kon_Knueppel"
-  },
-  {
-   "detail": "NCAA SIU Edwardsville 74, Lindenwood 62",
-   "detected_at": "2026-12-30 20:15:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6648911"
-  },
-  {
-   "detail": "NCAA Tennessee Martin 84, Morehead State 67",
-   "detected_at": "2026-12-30 20:15:52",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653962"
-  },
-  {
-   "detail": "NCAA George Washington 98, Loyola IL 93",
-   "detected_at": "2026-12-30 20:00:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654790"
-  },
-  {
-   "detail": "NCAA UMKC 88, Lincoln MO 73",
-   "detected_at": "2026-12-30 20:00:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656280"
   },
   {
    "detail": "Super League Basketball Surrey 89ers 101, Newcastle Eagles 96",
@@ -10407,34 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/134"
-  },
-  {
-   "detail": "Mongolian National League BCH Knights 85, Selenge Bodons 81",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/127"
-  },
-  {
-   "detail": "Mongolian National League Sono Brothers 94, Western Warriors 90",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/132"
-  },
-  {
-   "detail": "Mongolian National League Omni Erdenet Miners 81, Khan Falcons 63",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/506"
-  },
-  {
-   "detail": "Mongolian National League SG Apes 93, South Gobi Broncos 88",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/507"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24692,
-   "last": "2026-12-30 21:41:14"
+   "count": 24696,
+   "last": "2026-12-30 21:53:41"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T21:43:25",
- "total": 65621
+ "generated_at": "2026-12-30T21:53:49",
+ "total": 65625
 }
