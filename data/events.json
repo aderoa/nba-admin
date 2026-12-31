@@ -1,6 +1,76 @@
 {
  "events": [
   {
+   "detail": "NCAA North Carolina AT 74, Elon 65",
+   "detected_at": "2026-12-31 15:34:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/North-Carolina-AT-at-Elon/529036"
+  },
+  {
+   "detail": "NCAA Jacksonville 76, Texas Arlington 65",
+   "detected_at": "2026-12-31 15:34:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Jacksonville-at-Texas-Arlington/540346"
+  },
+  {
+   "detail": "NCAA Lipscomb 83, West Georgia 74",
+   "detected_at": "2026-12-31 15:33:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/West-Georgia-at-Lipscomb/538562"
+  },
+  {
+   "detail": "NCAA Louisiana Tech 86, Coastal Carolina 68",
+   "detected_at": "2026-12-31 15:33:49",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Louisiana-Tech-at-Coastal-Carolina/533680"
+  },
+  {
+   "detail": "NCAA Georgia Southern 77, Louisiana 74",
+   "detected_at": "2026-12-31 15:33:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Louisiana-at-Georgia-Southern/533679"
+  },
+  {
+   "detail": "NCAA Queens University 86, Austin Peay 70",
+   "detected_at": "2026-12-31 15:33:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Austin-Peay-at-Queens-University/538560"
+  },
+  {
+   "detail": "NCAA William Mary 90, Drexel 76",
+   "detected_at": "2026-12-31 15:33:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Drexel-at-William-Mary/529037"
+  },
+  {
+   "detail": "Anthony Davis  ~ number: 23 -> 3",
+   "detected_at": "2026-12-31 15:32:54",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+  },
+  {
+   "detail": "Anthony Davis  ~ CAREER  + 2026 Washington Wizards",
+   "detected_at": "2026-12-31 15:32:54",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Anthony_Davis"
+  },
+  {
+   "detail": "Will Richard  ~ number: 3 -> -",
+   "detected_at": "2026-12-31 15:32:54",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Will_Richard"
+  },
+  {
    "detail": "NCAA Missouri State 76, Sam Houston State 70",
    "detected_at": "2026-12-31 15:15:36",
    "source": "SCORES",
@@ -48,13 +118,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6655068"
-  },
-  {
-   "detail": "NCAA Georgia Southern 77, Louisiana 74",
-   "detected_at": "2026-12-31 14:45:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649213"
   },
   {
    "detail": "NBA CLE 135, LAC 123",
@@ -139,27 +202,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Lauri_Markkanen"
-  },
-  {
-   "detail": "NCAA Louisiana Tech 86, Coastal Carolina 68",
-   "detected_at": "2026-12-31 14:15:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654300"
-  },
-  {
-   "detail": "NCAA Lipscomb 83, West Georgia 74",
-   "detected_at": "2026-12-31 14:15:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654385"
-  },
-  {
-   "detail": "NCAA William Mary 90, Drexel 76",
-   "detected_at": "2026-12-31 14:15:32",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652204"
   },
   {
    "detail": "G League Noblesville Boom 135, Raptors 905 106",
@@ -10373,48 +10415,6 @@
    "source": "WIKIWATCH",
    "type": "FIELD",
    "url": "Small forward / shooting guard"
-  },
-  {
-   "detail": "Will Clyburn  ~ 22382: team -> Fenerbahçe",
-   "detected_at": "2026-12-26 09:29:28",
-   "source": "WIKIWATCH",
-   "type": "FIELD",
-   "url": "Fenerbahçe Tarfin"
-  },
-  {
-   "detail": "Qatari QBL Al Sadd 109, Al Gharafa 92",
-   "detected_at": "2026-12-26 09:05:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2963308/boxscore"
-  },
-  {
-   "detail": "Reggie Perry (basketball)  ~ number: 99 -> 3",
-   "detected_at": "2026-12-26 08:34:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Reggie_Perry_(basketball)"
-  },
-  {
-   "detail": "Chinese CBA Ningbo Rockets 104, Jiangsu Kendia 98",
-   "detected_at": "2026-12-26 07:25:03",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Jiangsu-Kendia-at-Ningbo-Rockets/545517"
-  },
-  {
-   "detail": "Chinese CBA Liaoning 109, Tianjin Ronggang 103",
-   "detected_at": "2026-12-26 07:24:56",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Tianjin-Ronggang-at-Liaoning/545515"
-  },
-  {
-   "detail": "Chinese CBA Zhejiang Chouzhou 83, Nanjing Tongxi Monkey King 66",
-   "detected_at": "2026-12-26 07:24:51",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://basketball.realgm.com/international/boxscore/2026-12-25/Zhejiang-Chouzhou-at-Nanjing-Tongxi-Monkey-King/545516"
   }
  ],
  "feeds": {
@@ -10443,8 +10443,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24758,
-   "last": "2026-12-31 15:15:36"
+   "count": 24761,
+   "last": "2026-12-31 15:34:21"
   },
   "SHEETS": {
    "count": 5492,
@@ -10455,14 +10455,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11966,
-   "last": "2026-12-31 14:24:37"
+   "count": 11969,
+   "last": "2026-12-31 15:32:54"
   },
   "WIKIWATCH": {
    "count": 804,
    "last": "2026-12-31 05:40:30"
   }
  },
- "generated_at": "2026-12-31T15:23:57",
- "total": 65766
+ "generated_at": "2026-12-31T15:34:30",
+ "total": 65772
 }
