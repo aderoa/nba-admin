@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA South Florida 88, Tulsa 87",
+   "detected_at": "2026-12-30 19:45:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654555"
+  },
+  {
    "detail": "Super League Basketball Surrey 89ers 101, Newcastle Eagles 96",
    "detected_at": "2026-12-30 19:38:43",
    "source": "SCORES",
@@ -10428,13 +10435,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://mongolia.basketball/en/games/526"
-  },
-  {
-   "detail": "Mongolian National League Sono Brothers 90, South Gobi Broncos 78",
-   "detected_at": "2026-12-25 18:58:15",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://mongolia.basketball/en/games/523"
   }
  ],
  "feeds": {
@@ -10463,8 +10463,8 @@
    "last": "2026-12-30 09:45:04"
   },
   "SCORES": {
-   "count": 24681,
-   "last": "2026-12-30 19:38:43"
+   "count": 24682,
+   "last": "2026-12-30 19:45:52"
   },
   "SHEETS": {
    "count": 5492,
@@ -10483,6 +10483,6 @@
    "last": "2026-12-28 17:43:26"
   }
  },
- "generated_at": "2026-12-30T19:45:24",
- "total": 65609
+ "generated_at": "2026-12-30T19:47:25",
+ "total": 65610
 }
