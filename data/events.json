@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Will Richard  ~ number: - -> 7",
+   "detected_at": "2026-12-31 16:18:20",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Will_Richard"
+  },
+  {
+   "detail": "NCAA Eastern Washington 93, Southern Utah 84",
+   "detected_at": "2026-12-31 16:15:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6655916"
+  },
+  {
    "detail": "Zion Williamson  ~ weight_lb: 277 -> 271",
    "detected_at": "2026-12-31 15:56:19",
    "source": "WIKI",
@@ -10401,20 +10415,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2963309/boxscore"
-  },
-  {
-   "detail": "Derek Cooke  ~ CAREER  + 2025–2026 Maccabi Ra'anana",
-   "detected_at": "2026-12-26 11:13:25",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Derek_Cooke"
-  },
-  {
-   "detail": "Kevon Looney  ~ position: Center -> Power forward",
-   "detected_at": "2026-12-26 10:27:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Kevon_Looney"
   }
  ],
  "feeds": {
@@ -10443,8 +10443,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24763,
-   "last": "2026-12-31 15:46:30"
+   "count": 24764,
+   "last": "2026-12-31 16:15:42"
   },
   "SHEETS": {
    "count": 5492,
@@ -10455,14 +10455,14 @@
    "last": "2026-12-28 14:27:15"
   },
   "WIKI": {
-   "count": 11978,
-   "last": "2026-12-31 15:56:19"
+   "count": 11979,
+   "last": "2026-12-31 16:18:20"
   },
   "WIKIWATCH": {
    "count": 810,
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2026-12-31T16:09:26",
- "total": 65789
+ "generated_at": "2026-12-31T16:18:26",
+ "total": 65791
 }
