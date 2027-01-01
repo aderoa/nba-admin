@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Eastern Kentucky 70, West Florida 69",
+   "detected_at": "2026-12-31 16:30:37",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6649348"
+  },
+  {
    "detail": "2026-12-31  Golden State Warriors received forward Anthony Davis from Washington Wizards.",
    "detected_at": "2026-12-31 16:23:14",
    "source": "TRANSACTIONS",
@@ -10403,13 +10410,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947386/boxscore"
-  },
-  {
-   "detail": "Martin Krampelj  ~ league: Liga ACB -> Liga ACB BCL",
-   "detected_at": "2026-12-26 13:34:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Martin_Krampelj"
   }
  ],
  "feeds": {
@@ -10438,8 +10438,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24764,
-   "last": "2026-12-31 16:15:42"
+   "count": 24765,
+   "last": "2026-12-31 16:30:37"
   },
   "SHEETS": {
    "count": 5492,
@@ -10458,6 +10458,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2026-12-31T16:30:21",
- "total": 65796
+ "generated_at": "2026-12-31T16:32:24",
+ "total": 65797
 }
