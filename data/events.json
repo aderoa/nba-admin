@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Mongolian National League Darkhan United 92, South Gobi Broncos 78",
+   "detected_at": "2027-01-01 01:49:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://mongolia.basketball/en/games/1057"
+  },
+  {
    "detail": "Danish Basketligaen Gladsaxe Basketball Klub 101, BK Vejen 62",
    "detected_at": "2027-01-01 01:12:58",
    "source": "SCORES",
@@ -10403,13 +10410,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507394&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Fukushima Firebonds 91, Yamagata Wyverns 67",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507396&tab=4"
   }
  ],
  "feeds": {
@@ -10438,8 +10438,8 @@
    "last": "2027-01-01 01:12:41"
   },
   "SCORES": {
-   "count": 24810,
-   "last": "2027-01-01 01:12:58"
+   "count": 24811,
+   "last": "2027-01-01 01:49:54"
   },
   "SHEETS": {
    "count": 5492,
@@ -10458,6 +10458,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T01:47:21",
- "total": 65892
+ "generated_at": "2027-01-01T01:56:15",
+ "total": 65893
 }
