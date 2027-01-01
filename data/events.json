@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Cal Poly 73, UC Riverside 70",
+   "detected_at": "2026-12-31 16:45:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654404"
+  },
+  {
    "detail": "Finnish Korisliiga Korihait 104, Kipina 86",
    "detected_at": "2026-12-31 16:41:35",
    "source": "SCORES",
@@ -10403,13 +10410,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600439"
-  },
-  {
-   "detail": "Saudi Basketball League ALKHEWAILDIA 65, MUDHAR 53",
-   "detected_at": "2026-12-26 14:05:09",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947384/boxscore"
   }
  ],
  "feeds": {
@@ -10438,8 +10438,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24766,
-   "last": "2026-12-31 16:41:35"
+   "count": 24767,
+   "last": "2026-12-31 16:45:36"
   },
   "SHEETS": {
    "count": 5492,
@@ -10458,6 +10458,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2026-12-31T16:44:24",
- "total": 65798
+ "generated_at": "2026-12-31T16:46:23",
+ "total": 65799
 }
