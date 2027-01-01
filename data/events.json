@@ -1,6 +1,36 @@
 {
  "events": [
   {
+   "detail": "2026-12-31  Golden State Warriors received forward Anthony Davis from Washington Wizards.",
+   "detected_at": "2026-12-31 16:23:14",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-31  Washington Wizards received guard Moses Moody from Golden State Warriors.",
+   "detected_at": "2026-12-31 16:23:14",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-31  Washington Wizards received forward Kristaps Porzingis from Golden State Warriors.",
+   "detected_at": "2026-12-31 16:23:14",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-31  Washington Wizards received forward Draymond Green from Golden State Warriors.",
+   "detected_at": "2026-12-31 16:23:14",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-31  Washington Wizards received draft consideration from Golden State Warriors.",
+   "detected_at": "2026-12-31 16:23:14",
+   "source": "TRANSACTIONS",
+   "type": "Trade"
+  },
+  {
    "detail": "Will Richard  ~ number: - -> 7",
    "detected_at": "2026-12-31 16:18:20",
    "source": "WIKI",
@@ -10380,41 +10410,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Martin_Krampelj"
-  },
-  {
-   "detail": "NBA WAS 123, POR 113",
-   "detected_at": "2026-12-26 12:54:40",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.nba.com/game/0022600438"
-  },
-  {
-   "detail": "Awudu Abass  ~ CAREER  + 2010–2016 Cantù",
-   "detected_at": "2026-12-26 12:49:12",
-   "source": "WIKI",
-   "type": "CAREER",
-   "url": "https://en.wikipedia.org/wiki/Awudu_Abass"
-  },
-  {
-   "detail": "Matic Rebec  ~ number: - -> 00",
-   "detected_at": "2026-12-26 12:49:11",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/Matic_Rebec"
-  },
-  {
-   "detail": "John Tonje  ~ number: 2 -> 4",
-   "detected_at": "2026-12-26 11:37:25",
-   "source": "WIKI",
-   "type": "CHANGED",
-   "url": "https://en.wikipedia.org/wiki/John_Tonje"
-  },
-  {
-   "detail": "Qatari QBL Al Arabi 77, Al Ahli 67",
-   "detected_at": "2026-12-26 11:20:59",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://hosted.dcd.shared.geniussports.com/QBL/en/competition/49726/match/2963309/boxscore"
   }
  ],
  "feeds": {
@@ -10451,8 +10446,8 @@
    "last": "2026-12-22 07:17:19"
   },
   "TRANSACTIONS": {
-   "count": 754,
-   "last": "2026-12-28 14:27:15"
+   "count": 759,
+   "last": "2026-12-31 16:23:14"
   },
   "WIKI": {
    "count": 11979,
@@ -10463,6 +10458,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2026-12-31T16:21:42",
- "total": 65791
+ "generated_at": "2026-12-31T16:23:22",
+ "total": 65796
 }
