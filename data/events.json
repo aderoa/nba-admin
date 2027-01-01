@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "Trevon Duval  ~ team: Greensboro Swarm -> Free agent",
+   "detected_at": "2026-12-31 18:32:19",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Trevon_Duval"
+  },
+  {
+   "detail": "Trevon Duval  ~ league: NBA G League -> -",
+   "detected_at": "2026-12-31 18:32:19",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Trevon_Duval"
+  },
+  {
+   "detail": "Trevon Duval  ~ number: 34 -> -",
+   "detected_at": "2026-12-31 18:32:19",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Trevon_Duval"
+  },
+  {
+   "detail": "Trevon Duval  ~ CAREER  + 2026 Greensboro Swarm",
+   "detected_at": "2026-12-31 18:32:19",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Trevon_Duval"
+  },
+  {
+   "detail": "NCAA UConn 72, Butler 60",
+   "detected_at": "2026-12-31 18:30:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6651374"
+  },
+  {
    "detail": "Kevin Murphy (basketball)  ~ team: Al Ahly -> Free agent",
    "detected_at": "2026-12-31 18:10:11",
    "source": "WIKI",
@@ -10375,41 +10410,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507498&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Ehime Orange Vikings 84, Kagoshima Rebnise 74",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507499&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yamagata Wyverns 77, Tokyo Hachioji Bee Trains 73",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507478&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 94, Iwate Big Bulls 65",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507480&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Earthfriends Tokyo Z 83, Saitama Broncos 68",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507482&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 97, Niigata Albirex BB 81",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507484&tab=4"
   }
  ],
  "feeds": {
@@ -10438,8 +10438,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24776,
-   "last": "2026-12-31 17:51:16"
+   "count": 24777,
+   "last": "2026-12-31 18:30:34"
   },
   "SHEETS": {
    "count": 5492,
@@ -10450,14 +10450,14 @@
    "last": "2026-12-31 16:23:14"
   },
   "WIKI": {
-   "count": 11988,
-   "last": "2026-12-31 18:10:11"
+   "count": 11992,
+   "last": "2026-12-31 18:32:19"
   },
   "WIKIWATCH": {
    "count": 810,
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2026-12-31T18:24:22",
- "total": 65817
+ "generated_at": "2026-12-31T18:32:21",
+ "total": 65822
 }
