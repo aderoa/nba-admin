@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Japanese B.League Shinshu Brave Warriors 98, Kobe Storks 88",
+   "detected_at": "2027-01-01 00:22:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-01/Shinshu-Brave-Warriors-at-Kobe-Storks/524998"
+  },
+  {
    "detail": "Czech NBL SK Slavia Praha ERA NBK 94, BK Decin 73",
    "detected_at": "2027-01-01 00:04:24",
    "source": "SCORES",
@@ -10403,13 +10410,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507416&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 72, Nagoya Fighting Eagles 63",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507408&tab=4"
   }
  ],
  "feeds": {
@@ -10438,8 +10438,8 @@
    "last": "2026-12-31 22:58:21"
   },
   "SCORES": {
-   "count": 24803,
-   "last": "2027-01-01 00:04:24"
+   "count": 24804,
+   "last": "2027-01-01 00:22:36"
   },
   "SHEETS": {
    "count": 5492,
@@ -10458,6 +10458,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T00:17:26",
- "total": 65883
+ "generated_at": "2027-01-01T00:26:15",
+ "total": 65884
 }
