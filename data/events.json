@@ -1,6 +1,336 @@
 {
  "events": [
   {
+   "detail": "NCAA South Alabama 73, Marshall 70",
+   "detected_at": "2027-01-01 11:34:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/South-Alabama-at-Marshall/533676"
+  },
+  {
+   "detail": "NCAA Charleston 102, Northeastern 79",
+   "detected_at": "2027-01-01 11:34:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Northeastern-at-Charleston/529039"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Crifo Wines Ruvo di Puglia 92, Pasta Reggia JuveCaserta 86",
+   "detected_at": "2027-01-01 11:33:58",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Pasta-Reggia-JuveCaserta-at-Crifo-Wines-Ruvo-di-Puglia/529965"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Akern Libertas Livorno 83, Zeus Energy Group Rieti 66",
+   "detected_at": "2027-01-01 11:33:52",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Zeus-Energy-Group-Rieti-at-Akern-Libertas-Livorno/529964"
+  },
+  {
+   "detail": "Italian Serie A2 Basket + Celis Taflaj → Zeus Energy Group Rieti",
+   "detected_at": "2027-01-01 11:33:49",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Italian Serie A2 Basket Unieuro Forli 87, Reale Mutua Torino 71",
+   "detected_at": "2027-01-01 11:33:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Reale-Mutua-Torino-at-Unieuro-Forli/529963"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Banco di Sardegna Sassari 71, Fortituto Kontatto Bologna 69",
+   "detected_at": "2027-01-01 11:33:40",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Fortituto-Kontatto-Bologna-at-Banco-di-Sardegna-Sassari/529962"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Gemini Mestre 81, Urania Milano 79",
+   "detected_at": "2027-01-01 11:33:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Urania-Milano-at-Gemini-Mestre/529956"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Elachem Vigevano 85, Montecatini 72",
+   "detected_at": "2027-01-01 11:33:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Elachem-Vigevano-at-Montecatini/529957"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Georgio Tesi Group Pistoia 76, Carpegna Prosciutto Basket Pesaro 68",
+   "detected_at": "2027-01-01 11:33:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Georgio-Tesi-Group-Pistoia-at-Carpegna-Prosciutto-Basket-Pesaro/529958"
+  },
+  {
+   "detail": "Italian Serie A2 Basket RivieraBanca Rimini 91, Enel Brindisi 73",
+   "detected_at": "2027-01-01 11:33:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Enel-Brindisi-at-RivieraBanca-Rimini/529959"
+  },
+  {
+   "detail": "Italian Serie A2 Basket Sidigas Avellino 95, Sella Cento 82",
+   "detected_at": "2027-01-01 11:33:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Sella-Cento-at-Sidigas-Avellino/529960"
+  },
+  {
+   "detail": "Italian Serie A2 Basket UEB Gesteco Cividale 94, Ferraroni Juvi Cremona 80",
+   "detected_at": "2027-01-01 11:33:01",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Ferraroni-Juvi-Cremona-at-UEB-Gesteco-Cividale/529961"
+  },
+  {
+   "detail": "Hungarian NBIA DEAC 95, Sopron KC 76",
+   "detected_at": "2027-01-01 11:32:54",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Sopron-KC-at-DEAC/535451"
+  },
+  {
+   "detail": "Hungarian NBIA NKA Universitas Pecs 77, Atomeromu SE 74",
+   "detected_at": "2027-01-01 11:32:48",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Atomeromu-SE-at-NKA-Universitas-Pecs/535448"
+  },
+  {
+   "detail": "Hungarian NBIA Kometa KVGY Kaposvari KK 77, SZTE Szedeak 71",
+   "detected_at": "2027-01-01 11:32:42",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Kometa-KVGY-Kaposvari-KK-at-SZTE-Szedeak/535447"
+  },
+  {
+   "detail": "Hungarian NBIA NHSZ Szolnoki Olajbanyasz 86, Oroszlanyi Sporteglet E Lions 80",
+   "detected_at": "2027-01-01 11:32:34",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/NHSZ-Szolnoki-Olajbanyasz-at-Oroszlanyi-Sporteglet-E-Lions/535446"
+  },
+  {
+   "detail": "Hungarian NBIA ~ MOVED Henri Mikael Kantonen → NHSZ Szolnoki Olajbanyasz (from FC Arges Pitesti)",
+   "detected_at": "2027-01-01 11:32:29",
+   "source": "REALGM",
+   "type": "MOVED",
+   "url": ""
+  },
+  {
+   "detail": "Hungarian NBIA Falco Vulcano Energia KC Szombathely 108, Phoenix MT Fot 70",
+   "detected_at": "2027-01-01 11:32:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Falco-Vulcano-Energia-KC-Szombathely-at-Phoenix-MT-Fot/535445"
+  },
+  {
+   "detail": "Australian NBL + Lual Diing → Perth",
+   "detected_at": "2027-01-01 11:32:16",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Australian NBL Perth 96, Tasmania 69",
+   "detected_at": "2027-01-01 11:32:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-01/Perth-at-Tasmania/524483"
+  },
+  {
+   "detail": "Jonathan Gibson (basketball)  ~ team: Al-Ula -> Free agent",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jonathan_Gibson_(basketball)"
+  },
+  {
+   "detail": "Jonathan Gibson (basketball)  ~ league: Saudi Basketball League -> -",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jonathan_Gibson_(basketball)"
+  },
+  {
+   "detail": "Jonathan Gibson (basketball)  ~ number: 22 -> -",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Jonathan_Gibson_(basketball)"
+  },
+  {
+   "detail": "Jonathan Gibson (basketball)  ~ CAREER  + 2024–2026 Al-Ula",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Jonathan_Gibson_(basketball)"
+  },
+  {
+   "detail": "Danny Wolf  ~ height_ft: 6 -> 7",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Danny_Wolf"
+  },
+  {
+   "detail": "Danny Wolf  ~ height_in: 11 -> 0",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Danny_Wolf"
+  },
+  {
+   "detail": "Mason Jones (basketball)  ~ team: Hong Kong Bulls -> Free agent",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Mason_Jones_(basketball)"
+  },
+  {
+   "detail": "Mason Jones (basketball)  ~ league: NBL -> -",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Mason_Jones_(basketball)"
+  },
+  {
+   "detail": "Mason Jones (basketball)  ~ number: 15 -> -",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Mason_Jones_(basketball)"
+  },
+  {
+   "detail": "Mason Jones (basketball)  ~ CAREER  + 2025–2027 Hong Kong Bulls",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Mason_Jones_(basketball)"
+  },
+  {
+   "detail": "Harrison Ingram  ~ position: Small forward / power forward -> Small forward",
+   "detected_at": "2027-01-01 11:32:11",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Harrison_Ingram"
+  },
+  {
+   "detail": "Saudi Basketball League ALSALAM 68, OHOD 63",
+   "detected_at": "2027-01-01 11:24:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2969185/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALFAROQ 69, ALKHEWAILDIA 62",
+   "detected_at": "2027-01-01 11:24:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947391/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALQADSIAH 81, ALFATEH 71",
+   "detected_at": "2027-01-01 11:24:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2965082/boxscore"
+  },
+  {
+   "detail": "Saudi Basketball League ALULA 76, ALITTEHAD 73",
+   "detected_at": "2027-01-01 11:24:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/sabl/en/competition/50369/match/2947348/boxscore"
+  },
+  {
+   "detail": "2026-12-31  Assigned: Branden Carlson (Remix)",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-31  Assigned: Hansen Yang (Remix)",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-31  Traded: Patrick Mccaw (Kings)",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-31  Traded: Tj Bickerstaff (Raptors)",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Trade"
+  },
+  {
+   "detail": "2026-12-31  Waivers Cleared: Abou Ousmane",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-31  Waivers Cleared: Jaehshon Thomas",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-31  Waivers Cleared: Myron Amey",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-31  Acquired from Player Pool: Abou Ousmane (Clippers)",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2026-12-31  Waived: Conor Enright (Boom)",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-31  Waivers Cleared: Conor Enright",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-31  Waived: Shammah Scott (Cruise)",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-31  Waivers Cleared: Shammah Scott",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2026-12-31  Acquired from Player Pool: Tae Dozier (Blue)",
+   "detected_at": "2027-01-01 11:23:42",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
    "detail": "NCAA Eastern Kentucky 70, West Florida 69",
    "detected_at": "2027-01-01 02:19:39",
    "source": "SCORES",
@@ -1016,13 +1346,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Will_Richard"
-  },
-  {
-   "detail": "NCAA Charleston 102, Northeastern 79",
-   "detected_at": "2026-12-31 15:15:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654143"
   },
   {
    "detail": "NBA CLE 135, LAC 123",
@@ -10074,342 +10397,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507336&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Iwate Big Bulls 87, Veltex Shizuoka 72",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507338&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Nagoya Fighting Eagles 104, Tokyo United 78",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507340&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Ehime Orange Vikings 78, Rizing Zephyr Fukuoka 70",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507344&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kumamoto Volters 102, Kagoshima Rebnise 93",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507346&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokyo United 95, Kumamoto Volters 83",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507351&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 104, Fukushima Firebonds 86",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507349&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tachikawa Dice 85, Earthfriends Tokyo Z 74",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507353&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Niigata Albirex BB 92, Gifu Swoops 75",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507355&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 76, Kanazawa Samuraiz 68",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507357&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Bambitious Nara 104, Aomori Wat's 75",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507361&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 82, Veltex Shizuoka 69",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507363&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kagawa Five Arrows 71, Tokyo Hachioji Bee Trains 61",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507365&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Iwate Big Bulls 86, Yamagata Wyverns 77",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507348&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 110, Fukushima Firebonds 102",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507350&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tachikawa Dice 72, Earthfriends Tokyo Z 63",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507354&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Niigata Albirex BB 73, Gifu Swoops 70",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507356&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Bambitious Nara 95, Aomori Wat's 91",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507362&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 76, Veltex Shizuoka 66",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507364&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kagawa Five Arrows 82, Tokyo Hachioji Bee Trains 68",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507366&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokushima Gambarous 98, Rizing Zephyr Fukuoka 86",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507367&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Rizing Zephyr Fukuoka 96, Tokushima Gambarous 74",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507368&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kanazawa Samuraiz 90, Yamagata Wyverns 78",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507371&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Fukushima Firebonds 80, Tokyo Hachioji Bee Trains 54",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507377&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 84, Ehime Orange Vikings 71",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507389&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 86, Aomori Wat's 84",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507369&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kanazawa Samuraiz 87, Yamagata Wyverns 80",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507372&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Saitama Broncos 98, Tachikawa Dice 83",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507373&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokyo United 77, Earthfriends Tokyo Z 62",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507375&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kumamoto Volters 107, Yokohama Excellence 83",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507379&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Fukui Blowinds 81, Niigata Albirex BB 59",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507381&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Rizing Zephyr Fukuoka 89, Gifu Swoops 79",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507383&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokushima Gambarous 68, Iwate Big Bulls 57",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507387&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 95, Ehime Orange Vikings 59",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507390&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kagoshima Rebnise 97, Kagawa Five Arrows 94",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507391&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 113, Aomori Wat's 73",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507370&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tachikawa Dice 80, Saitama Broncos 71",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507374&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokyo United 76, Earthfriends Tokyo Z 64",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507376&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Fukui Blowinds 84, Niigata Albirex BB 69",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507382&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokushima Gambarous 91, Iwate Big Bulls 68",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507388&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kagoshima Rebnise 87, Kagawa Five Arrows 80",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507392&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 94, Gifu Swoops 68",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507403&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 97, Rizing Zephyr Fukuoka 81",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507413&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Iwate Big Bulls 90, Aomori Wat's 81",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507393&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Fukushima Firebonds 95, Yamagata Wyverns 80",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507395&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Saitama Broncos 83, Tokyo United 79",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507397&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kagoshima Rebnise 99, Tachikawa Dice 94",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507399&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Earthfriends Tokyo Z 88, Tokyo Hachioji Bee Trains 49",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507401&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Gifu Swoops 79, Yokohama Excellence 70",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507404&tab=4"
   }
  ],
  "feeds": {
@@ -10422,8 +10409,8 @@
    "last": "2026-12-04 15:23:24"
   },
   "GLEAGUE": {
-   "count": 1703,
-   "last": "2026-12-31 06:02:39"
+   "count": 1716,
+   "last": "2027-01-01 11:23:42"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10434,12 +10421,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12930,
-   "last": "2027-01-01 02:18:31"
+   "count": 12933,
+   "last": "2027-01-01 11:33:49"
   },
   "SCORES": {
-   "count": 24815,
-   "last": "2027-01-01 02:19:39"
+   "count": 24836,
+   "last": "2027-01-01 11:34:33"
   },
   "SHEETS": {
    "count": 5492,
@@ -10450,14 +10437,14 @@
    "last": "2026-12-31 16:23:14"
   },
   "WIKI": {
-   "count": 12014,
-   "last": "2026-12-31 22:56:13"
+   "count": 12025,
+   "last": "2027-01-01 11:32:11"
   },
   "WIKIWATCH": {
    "count": 810,
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T02:23:27",
- "total": 65898
+ "generated_at": "2027-01-01T11:34:38",
+ "total": 65946
 }
