@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Radford 77, Presbyterian 69",
+   "detected_at": "2027-01-01 15:00:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654204"
+  },
+  {
    "detail": "Danny Wolf  ~ position: Power forward / center -> Power forward",
    "detected_at": "2027-01-01 14:36:30",
    "source": "WIKI",
@@ -10390,13 +10397,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507319&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokyo United 73, Kagawa Five Arrows 58",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507320&tab=4"
   }
  ],
  "feeds": {
@@ -10425,8 +10425,8 @@
    "last": "2027-01-01 11:33:49"
   },
   "SCORES": {
-   "count": 24844,
-   "last": "2027-01-01 14:00:26"
+   "count": 24845,
+   "last": "2027-01-01 15:00:36"
   },
   "SHEETS": {
    "count": 5492,
@@ -10445,6 +10445,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T14:59:56",
- "total": 65961
+ "generated_at": "2027-01-01T15:02:02",
+ "total": 65962
 }
