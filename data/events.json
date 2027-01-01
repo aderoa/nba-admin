@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "NCAA Eastern Kentucky 70, West Florida 69",
+   "detected_at": "2027-01-01 02:19:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Eastern-Kentucky-at-West-Florida/541209"
+  },
+  {
+   "detail": "NCAA Cal State Northridge 81, Sacramento State 66",
+   "detected_at": "2027-01-01 02:19:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Cal-State-Northridge-at-Sacramento-State/538069"
+  },
+  {
+   "detail": "NCAA North Florida 76, Abilene Christian 69",
+   "detected_at": "2027-01-01 02:19:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/North-Florida-at-Abilene-Christian/538559"
+  },
+  {
+   "detail": "NCAA Utah Valley 77, Cal State Bakersfield 64",
+   "detected_at": "2027-01-01 02:19:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Cal-State-Bakersfield-at-Utah-Valley/538070"
+  },
+  {
+   "detail": "NCAA Missouri State 76, Sam Houston State 70",
+   "detected_at": "2027-01-01 02:19:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Missouri-State-at-Sam-Houston-State/529031"
+  },
+  {
+   "detail": "Danish Basketligaen Randers Cimbria 94, Holbaek Stenhus 74",
+   "detected_at": "2027-01-01 02:18:44",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Holbaek-Stenhus-at-Randers-Cimbria/531746"
+  },
+  {
+   "detail": "South Korean KBL Anyang Kwan Jang 100, Seoul Samsung Thunders 64",
+   "detected_at": "2027-01-01 02:18:35",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-31/Seoul-Samsung-Thunders-at-Anyang-Kwan-Jang/531859"
+  },
+  {
+   "detail": "South Korean KBL + Joon-Hyung Kim → Anyang Kwan Jang",
+   "detected_at": "2027-01-01 02:18:31",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "German BBL Rostock Seawolves 97, ALBA Berlin 86",
+   "detected_at": "2027-01-01 02:18:28",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-31/Rostock-Seawolves-at-ALBA-Berlin/528729"
+  },
+  {
    "detail": "Mongolian National League Darkhan United 92, South Gobi Broncos 78",
    "detected_at": "2027-01-01 01:49:54",
    "source": "SCORES",
@@ -736,13 +799,6 @@
    "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Kipina-at-Korihait/537469"
   },
   {
-   "detail": "NCAA Eastern Kentucky 70, West Florida 69",
-   "detected_at": "2026-12-31 16:30:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6649348"
-  },
-  {
    "detail": "2026-12-31  Golden State Warriors received forward Anthony Davis from Washington Wizards.",
    "detected_at": "2026-12-31 16:23:14",
    "source": "TRANSACTIONS",
@@ -848,13 +904,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.nba.com/game/0022600481"
-  },
-  {
-   "detail": "NCAA North Florida 76, Abilene Christian 69",
-   "detected_at": "2026-12-31 15:45:37",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655517"
   },
   {
    "detail": "Anthony Gill  ~ 24216: team -> Washington Wizards",
@@ -967,20 +1016,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Will_Richard"
-  },
-  {
-   "detail": "NCAA Missouri State 76, Sam Houston State 70",
-   "detected_at": "2026-12-31 15:15:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655434"
-  },
-  {
-   "detail": "NCAA Cal State Northridge 81, Sacramento State 66",
-   "detected_at": "2026-12-31 15:15:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651764"
   },
   {
    "detail": "NCAA Charleston 102, Northeastern 79",
@@ -10375,41 +10410,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507404&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Veltex Shizuoka 80, Fukui Blowinds 60",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507405&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokushima Gambarous 97, Niigata Albirex BB 73",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507409&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kagawa Five Arrows 81, Bambitious Nara 78",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507411&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 99, Rizing Zephyr Fukuoka 72",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507414&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Iwate Big Bulls 84, Aomori Wat's 78",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507394&tab=4"
   }
  ],
  "feeds": {
@@ -10434,12 +10434,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12929,
-   "last": "2027-01-01 01:12:41"
+   "count": 12930,
+   "last": "2027-01-01 02:18:31"
   },
   "SCORES": {
-   "count": 24811,
-   "last": "2027-01-01 01:49:54"
+   "count": 24815,
+   "last": "2027-01-01 02:19:39"
   },
   "SHEETS": {
    "count": 5492,
@@ -10458,6 +10458,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T02:10:23",
- "total": 65893
+ "generated_at": "2027-01-01T02:19:44",
+ "total": 65898
 }
