@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Marist 82, Canisius 54",
+   "detected_at": "2027-01-01 13:15:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6650517"
+  },
+  {
+   "detail": "NCAA Merrimack College 72, Manhattan 68",
+   "detected_at": "2027-01-01 13:15:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653139"
+  },
+  {
    "detail": "Moses Moody  ~ number: - -> 24",
    "detected_at": "2027-01-01 13:03:26",
    "source": "WIKI",
@@ -10383,20 +10397,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507329&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Veltex Shizuoka 69, Iwate Big Bulls 68",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507337&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokyo United 95, Nagoya Fighting Eagles 76",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507339&tab=4"
   }
  ],
  "feeds": {
@@ -10425,8 +10425,8 @@
    "last": "2027-01-01 11:33:49"
   },
   "SCORES": {
-   "count": 24838,
-   "last": "2027-01-01 13:00:27"
+   "count": 24840,
+   "last": "2027-01-01 13:15:26"
   },
   "SHEETS": {
    "count": 5492,
@@ -10445,6 +10445,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T13:15:21",
- "total": 65952
+ "generated_at": "2027-01-01T13:17:04",
+ "total": 65954
 }
