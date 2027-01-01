@@ -1,6 +1,69 @@
 {
  "events": [
   {
+   "detail": "NCAA Florida Atlantic 82, Charlotte 77",
+   "detected_at": "2026-12-31 18:55:21",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Charlotte-at-Florida-Atlantic-/544121"
+  },
+  {
+   "detail": "NCAA UC Irvine 59, Long Beach State 51",
+   "detected_at": "2026-12-31 18:55:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/UC-Irvine-at-Long-Beach-State/538262"
+  },
+  {
+   "detail": "NCAA Montana 80, Northern Colorado 71",
+   "detected_at": "2026-12-31 18:55:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Northern-Colorado-at-Montana/534532"
+  },
+  {
+   "detail": "NCAA Western Kentucky 65, Kennesaw State 61",
+   "detected_at": "2026-12-31 18:55:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Western-Kentucky-at-Kennesaw-State/529032"
+  },
+  {
+   "detail": "NCAA UConn 72, Butler 60",
+   "detected_at": "2026-12-31 18:54:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/UConn-at-Butler/540347"
+  },
+  {
+   "detail": "Lebanese Division A Antranik Beirut 92, Atlas Ferzol 86",
+   "detected_at": "2026-12-31 18:54:32",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-30/Atlas-Ferzol-at-Antranik-Beirut/546272"
+  },
+  {
+   "detail": "Lebanese Division A + Tim Bond → Antranik Beirut",
+   "detected_at": "2026-12-31 18:54:30",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Super League Basketball Sheffield Sharks 91, Manchester Basketball 82",
+   "detected_at": "2026-12-31 18:54:25",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2026-12-31/Manchester-Basketball-at-Sheffield-Sharks/535603"
+  },
+  {
+   "detail": "Super League Basketball + Mostapha El Moutaouakkil → Manchester Basketball",
+   "detected_at": "2026-12-31 18:54:22",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
    "detail": "Trevon Duval  ~ team: Greensboro Swarm -> Free agent",
    "detected_at": "2026-12-31 18:32:19",
    "source": "WIKI",
@@ -27,13 +90,6 @@
    "source": "WIKI",
    "type": "CAREER",
    "url": "https://en.wikipedia.org/wiki/Trevon_Duval"
-  },
-  {
-   "detail": "NCAA UConn 72, Butler 60",
-   "detected_at": "2026-12-31 18:30:34",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651374"
   },
   {
    "detail": "Kevin Murphy (basketball)  ~ team: Al Ahly -> Free agent",
@@ -148,13 +204,6 @@
    "url": "https://www.nba.com/game/0022600482"
   },
   {
-   "detail": "NCAA Florida Atlantic 82, Charlotte 77",
-   "detected_at": "2026-12-31 17:30:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655926"
-  },
-  {
    "detail": "Michael Gbinije  ~ team: Free agent -> -",
    "detected_at": "2026-12-31 17:25:53",
    "source": "WIKI",
@@ -181,27 +230,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Michael_Gbinije"
-  },
-  {
-   "detail": "NCAA UC Irvine 59, Long Beach State 51",
-   "detected_at": "2026-12-31 17:15:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653428"
-  },
-  {
-   "detail": "NCAA Montana 80, Northern Colorado 71",
-   "detected_at": "2026-12-31 17:15:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654688"
-  },
-  {
-   "detail": "NCAA Western Kentucky 65, Kennesaw State 61",
-   "detected_at": "2026-12-31 17:15:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655084"
   },
   {
    "detail": "Finnish Korisliiga Korihait 104, Kipina 86",
@@ -10382,34 +10410,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507487&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 85, Veltex Shizuoka 80",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507489&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Nagoya Fighting Eagles 83, Aomori Wat's 77",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507491&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kumamoto Volters 99, Kagawa Five Arrows 81",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507495&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Rizing Zephyr Fukuoka 86, Fukushima Firebonds 83",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507498&tab=4"
   }
  ],
  "feeds": {
@@ -10434,12 +10434,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12914,
-   "last": "2026-12-31 07:43:48"
+   "count": 12916,
+   "last": "2026-12-31 18:54:30"
   },
   "SCORES": {
-   "count": 24777,
-   "last": "2026-12-31 18:30:34"
+   "count": 24779,
+   "last": "2026-12-31 18:55:21"
   },
   "SHEETS": {
    "count": 5492,
@@ -10458,6 +10458,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2026-12-31T18:46:21",
- "total": 65822
+ "generated_at": "2026-12-31T18:55:27",
+ "total": 65826
 }
