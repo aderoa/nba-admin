@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NCAA Siena 84, Iona 71",
+   "detected_at": "2027-01-01 14:00:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6654813"
+  },
+  {
    "detail": "NCAA Winthrop 90, Gardner Webb 72",
    "detected_at": "2027-01-01 13:31:22",
    "source": "SCORES",
@@ -10390,13 +10397,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507341&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yamagata Wyverns 88, Aomori Wat's 85",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507323&tab=4"
   }
  ],
  "feeds": {
@@ -10425,8 +10425,8 @@
    "last": "2027-01-01 11:33:49"
   },
   "SCORES": {
-   "count": 24843,
-   "last": "2027-01-01 13:31:22"
+   "count": 24844,
+   "last": "2027-01-01 14:00:26"
   },
   "SHEETS": {
    "count": 5492,
@@ -10445,6 +10445,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T14:00:23",
- "total": 65957
+ "generated_at": "2027-01-01T14:02:23",
+ "total": 65958
 }
