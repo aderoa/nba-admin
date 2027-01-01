@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "detail": "NCAA Montana State 79, Portland State 74",
+   "detected_at": "2026-12-31 17:49:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Portland-State-at-Montana-State/534531"
+  },
+  {
+   "detail": "NCAA San Diego State 99, Life Pacific 67",
+   "detected_at": "2026-12-31 17:49:39",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Life-Pacific-at-San-Diego-State/544514"
+  },
+  {
+   "detail": "NCAA UC San Diego 101, Cal State Fullerton 92",
+   "detected_at": "2026-12-31 17:49:29",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/UC-San-Diego-at-Cal-State-Fullerton/538072"
+  },
+  {
+   "detail": "NCAA Jacksonville State 62, Middle Tennessee State 61",
+   "detected_at": "2026-12-31 17:49:18",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Middle-Tennessee-State-at-Jacksonville-State/529033"
+  },
+  {
+   "detail": "NCAA Northern Arizona 81, Weber State 67",
+   "detected_at": "2026-12-31 17:49:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Northern-Arizona-at-Weber-State/534530"
+  },
+  {
+   "detail": "NCAA Florida International 82, New Mexico State 71",
+   "detected_at": "2026-12-31 17:48:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Florida-International-at-New-Mexico-State/529034"
+  },
+  {
+   "detail": "NCAA Creighton 91, Marquette 81",
+   "detected_at": "2026-12-31 17:48:46",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2026-12-31/Marquette-at-Creighton/540348"
+  },
+  {
+   "detail": "NBA BKN 129, SAC 105",
+   "detected_at": "2026-12-31 17:40:53",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600482"
+  },
+  {
    "detail": "NCAA Florida Atlantic 82, Charlotte 77",
    "detected_at": "2026-12-31 17:30:36",
    "source": "SCORES",
@@ -41,13 +97,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6652336"
-  },
-  {
-   "detail": "NCAA Creighton 91, Marquette 81",
-   "detected_at": "2026-12-31 17:15:39",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653826"
   },
   {
    "detail": "NCAA UC Irvine 59, Long Beach State 51",
@@ -346,32 +395,11 @@
    "url": "https://www.ncaa.com/game/6654143"
   },
   {
-   "detail": "NCAA Florida International 82, New Mexico State 71",
-   "detected_at": "2026-12-31 15:15:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654516"
-  },
-  {
-   "detail": "NCAA Montana State 79, Portland State 74",
-   "detected_at": "2026-12-31 15:15:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655019"
-  },
-  {
    "detail": "NCAA South Alabama 73, Marshall 70",
    "detected_at": "2026-12-31 15:15:36",
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.ncaa.com/game/6666816"
-  },
-  {
-   "detail": "NCAA Northern Arizona 81, Weber State 67",
-   "detected_at": "2026-12-31 15:00:44",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655068"
   },
   {
    "detail": "NBA CLE 135, LAC 123",
@@ -10382,34 +10410,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507496&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Ehime Orange Vikings 89, Kagoshima Rebnise 81",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507500&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Gifu Swoops 87, Aomori Wat's 85",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507501&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Iwate Big Bulls 92, Bambitious Nara 77",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507503&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 86, Fukushima Firebonds 83",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507505&tab=4"
   }
  ],
  "feeds": {
@@ -10438,8 +10438,8 @@
    "last": "2026-12-31 07:43:48"
   },
   "SCORES": {
-   "count": 24773,
-   "last": "2026-12-31 17:30:36"
+   "count": 24777,
+   "last": "2026-12-31 17:49:50"
   },
   "SHEETS": {
    "count": 5492,
@@ -10458,6 +10458,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2026-12-31T17:40:24",
- "total": 65809
+ "generated_at": "2026-12-31T17:50:07",
+ "total": 65813
 }
