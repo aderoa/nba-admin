@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA BOS 121, UTA 107",
+   "detected_at": "2027-01-01 21:11:36",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600491"
+  },
+  {
    "detail": "Swedish Basketligan Sloga Uppsala 80, Koping Stars 75",
    "detected_at": "2027-01-01 21:00:40",
    "source": "SCORES",
@@ -10386,13 +10393,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507256&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 89, Nagoya Fighting Eagles 82",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507258&tab=4"
   }
  ],
  "feeds": {
@@ -10421,8 +10421,8 @@
    "last": "2027-01-01 21:00:34"
   },
   "SCORES": {
-   "count": 24871,
-   "last": "2027-01-01 21:00:40"
+   "count": 24872,
+   "last": "2027-01-01 21:11:36"
   },
   "SHEETS": {
    "count": 5492,
@@ -10441,6 +10441,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T21:11:35",
- "total": 66015
+ "generated_at": "2027-01-01T21:12:43",
+ "total": 66016
 }
