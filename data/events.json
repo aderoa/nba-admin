@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "NBA PHI 113, MIL 101",
+   "detected_at": "2027-01-01 19:39:16",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600489"
+  },
+  {
    "detail": "NBA DET 119, ORL 104",
    "detected_at": "2027-01-01 19:23:36",
    "source": "SCORES",
@@ -10388,13 +10395,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507289&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Fukushima Firebonds 110, Aomori Wat's 91",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507268&tab=4"
   }
  ],
  "feeds": {
@@ -10423,8 +10423,8 @@
    "last": "2027-01-01 18:56:30"
   },
   "SCORES": {
-   "count": 24865,
-   "last": "2027-01-01 19:23:36"
+   "count": 24866,
+   "last": "2027-01-01 19:39:16"
   },
   "SHEETS": {
    "count": 5492,
@@ -10443,6 +10443,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T19:37:23",
- "total": 65997
+ "generated_at": "2027-01-01T19:39:22",
+ "total": 65998
 }
