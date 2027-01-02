@@ -1,6 +1,50 @@
 {
  "events": [
   {
+   "detail": "2027-01-01  Acquired from Player Pool: Shammah Scott (Cruise)",
+   "detected_at": "2027-01-02 07:19:52",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2027-01-01  Waivers Cleared: Justin Lee Wilson",
+   "detected_at": "2027-01-02 07:19:52",
+   "source": "GLEAGUE",
+   "type": "Waived/Buyout"
+  },
+  {
+   "detail": "2027-01-01  Acquired from Player Pool: Myron Amey (Suns)",
+   "detected_at": "2027-01-02 07:19:52",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2027-01-01  Assigned: Labaron Philon Jr (Blue Coats)",
+   "detected_at": "2027-01-02 07:19:52",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "2027-01-01  Assigned: Jaden Bradley (Raptors)",
+   "detected_at": "2027-01-02 07:19:52",
+   "source": "GLEAGUE",
+   "type": "Acquired/Assigned"
+  },
+  {
+   "detail": "Chinese CBA Jilin Northeast 93, Nanjing Tongxi Monkey King 85",
+   "detected_at": "2027-01-02 07:16:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-02/Nanjing-Tongxi-Monkey-King-at-Jilin-Northeast/545595"
+  },
+  {
+   "detail": "Australian NBL South East Melbourne 87, Adelaide 65",
+   "detected_at": "2027-01-02 07:16:07",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-02/South-East-Melbourne-at-Adelaide/524485"
+  },
+  {
    "detail": "NBA BOS 121, UTA 107",
    "detected_at": "2027-01-01 21:11:36",
    "source": "SCORES",
@@ -10344,55 +10388,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507265&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Saitama Broncos 85, Kagawa Five Arrows 73",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507244&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokyo United 82, Yamagata Wyverns 63",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507245&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Koshigaya Alphas 93, Earthfriends Tokyo Z 65",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507248&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tachikawa Dice 85, Tokyo Hachioji Bee Trains 79",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507250&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 111, Gifu Swoops 67",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507252&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Niigata Albirex BB 73, Fukui Blowinds 67",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507254&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Aomori Wat's 80, Kanazawa Samuraiz 74",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507256&tab=4"
   }
  ],
  "feeds": {
@@ -10405,8 +10400,8 @@
    "last": "2026-12-04 15:23:24"
   },
   "GLEAGUE": {
-   "count": 1716,
-   "last": "2027-01-01 11:23:42"
+   "count": 1721,
+   "last": "2027-01-02 07:19:52"
   },
   "PLAYERS": {
    "count": 1938,
@@ -10421,8 +10416,8 @@
    "last": "2027-01-01 21:00:34"
   },
   "SCORES": {
-   "count": 24872,
-   "last": "2027-01-01 21:11:36"
+   "count": 24874,
+   "last": "2027-01-02 07:16:15"
   },
   "SHEETS": {
    "count": 5492,
@@ -10441,6 +10436,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-02T07:15:48",
- "total": 66016
+ "generated_at": "2027-01-02T07:20:06",
+ "total": 66023
 }
