@@ -1,6 +1,13 @@
 {
  "events": [
   {
+   "detail": "Tunisian Pro A CS Sfaxien 69, ES Rades 68",
+   "detected_at": "2027-01-02 09:19:12",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://drive.google.com/file/d/1wpS23apglNbjSG3Q2tCjYlOXWQTpnsTy/view"
+  },
+  {
    "detail": "Nikola Radičević  ~ league: Liga ACB Champions League -> Liga ACB BCL",
    "detected_at": "2027-01-02 09:07:24",
    "source": "WIKI",
@@ -10381,13 +10388,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507205&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Nagoya Fighting Eagles 92, Yamagata Wyverns 82",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507186&tab=4"
   }
  ],
  "feeds": {
@@ -10416,8 +10416,8 @@
    "last": "2027-01-01 21:00:34"
   },
   "SCORES": {
-   "count": 24895,
-   "last": "2027-01-02 09:06:05"
+   "count": 24896,
+   "last": "2027-01-02 09:19:12"
   },
   "SHEETS": {
    "count": 5492,
@@ -10436,6 +10436,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-02T09:18:42",
- "total": 66075
+ "generated_at": "2027-01-02T09:19:45",
+ "total": 66076
 }
