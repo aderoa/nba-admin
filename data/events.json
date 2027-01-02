@@ -1,6 +1,104 @@
 {
  "events": [
   {
+   "detail": "NCAA Fairfield 87, Rider 67",
+   "detected_at": "2027-01-01 18:57:20",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Fairfield-at-Rider/542634"
+  },
+  {
+   "detail": "NCAA Marist 82, Canisius 54",
+   "detected_at": "2027-01-01 18:57:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Canisius-at-Marist/539830"
+  },
+  {
+   "detail": "NCAA Charleston Southern 75, Longwood 71",
+   "detected_at": "2027-01-01 18:57:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Charleston-Southern-at-Longwood/542375"
+  },
+  {
+   "detail": "NCAA Belmont 78, Illinois Chicago 66",
+   "detected_at": "2027-01-01 18:57:11",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Illinois-Chicago-at-Belmont/541561"
+  },
+  {
+   "detail": "NCAA Radford 77, Presbyterian 69",
+   "detected_at": "2027-01-01 18:57:08",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Presbyterian-at-Radford/542373"
+  },
+  {
+   "detail": "NCAA Siena 84, Iona 71",
+   "detected_at": "2027-01-01 18:57:05",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Iona-at-Siena/540349"
+  },
+  {
+   "detail": "NCAA Winthrop 90, Gardner Webb 72",
+   "detected_at": "2027-01-01 18:57:02",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Gardner-Webb-at-Winthrop/542374"
+  },
+  {
+   "detail": "NCAA Murray State 88, Drake 67",
+   "detected_at": "2027-01-01 18:56:59",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Drake-at-Murray-State/541562"
+  },
+  {
+   "detail": "NCAA Utah State 87, Westminster Utah 57",
+   "detected_at": "2027-01-01 18:56:56",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Westminster-Utah-at-Utah-State/544668"
+  },
+  {
+   "detail": "Super League Basketball + Seth Wylie → Leicester Riders",
+   "detected_at": "2027-01-01 18:56:30",
+   "source": "REALGM",
+   "type": "SIGNED",
+   "url": ""
+  },
+  {
+   "detail": "Super League Basketball Leicester Riders 85, Liverpool Basketball 63",
+   "detected_at": "2027-01-01 18:56:30",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-01/Liverpool-Basketball-at-Leicester-Riders/535604"
+  },
+  {
+   "detail": "Israeli BSL ~ RETURN Jacob Wiley → Ironi Nes Ziona (from Kedainiai Nevezis)",
+   "detected_at": "2027-01-01 18:56:27",
+   "source": "REALGM",
+   "type": "RETURN",
+   "url": ""
+  },
+  {
+   "detail": "Israeli BSL Ironi Nes Ziona 83, Hapoel Unet Holon 80",
+   "detected_at": "2027-01-01 18:56:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-01/Hapoel-Unet-Holon-at-Ironi-Nes-Ziona/536973"
+  },
+  {
+   "detail": "Turkish BSL Korfez Mansia 88, Bordo Sportif Balikesir 77",
+   "detected_at": "2027-01-01 18:56:24",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-01/Bordo-Sportif-Balikesir-at-Korfez-Mansia/542312"
+  },
+  {
    "detail": "Jeremy Tyler  ~ team: Free agent -> -",
    "detected_at": "2027-01-01 18:27:26",
    "source": "WIKI",
@@ -111,13 +209,6 @@
    "url": "https://en.wikipedia.org/wiki/Alan_Williams_(basketball)"
   },
   {
-   "detail": "NCAA Charleston Southern 75, Longwood 71",
-   "detected_at": "2027-01-01 17:15:33",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653318"
-  },
-  {
    "detail": "NBA SAS 120, WAS 101",
    "detected_at": "2027-01-01 16:31:01",
    "source": "SCORES",
@@ -153,20 +244,6 @@
    "url": "https://en.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Satoransk%C3%BD"
   },
   {
-   "detail": "NCAA Murray State 88, Drake 67",
-   "detected_at": "2027-01-01 16:15:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653034"
-  },
-  {
-   "detail": "NCAA Belmont 78, Illinois Chicago 66",
-   "detected_at": "2027-01-01 16:15:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6652279"
-  },
-  {
    "detail": "G League Westchester Knicks 123, Osceola Magic 116",
    "detected_at": "2027-01-01 15:33:18",
    "source": "SCORES",
@@ -179,20 +256,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": ""
-  },
-  {
-   "detail": "NCAA Utah State 87, Westminster Utah 57",
-   "detected_at": "2027-01-01 15:15:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6655046"
-  },
-  {
-   "detail": "NCAA Radford 77, Presbyterian 69",
-   "detected_at": "2027-01-01 15:00:36",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654204"
   },
   {
    "detail": "Danny Wolf  ~ position: Power forward / center -> Power forward",
@@ -214,27 +277,6 @@
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Danny_Wolf"
-  },
-  {
-   "detail": "NCAA Siena 84, Iona 71",
-   "detected_at": "2027-01-01 14:00:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654813"
-  },
-  {
-   "detail": "NCAA Winthrop 90, Gardner Webb 72",
-   "detected_at": "2027-01-01 13:31:22",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6656108"
-  },
-  {
-   "detail": "NCAA Marist 82, Canisius 54",
-   "detected_at": "2027-01-01 13:15:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6650517"
   },
   {
    "detail": "Moses Moody  ~ number: - -> 24",
@@ -10353,48 +10395,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507284&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 111, Kagawa Five Arrows 92",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507286&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kagoshima Rebnise 106, Kanazawa Samuraiz 88",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507290&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokyo United 69, Veltex Shizuoka 68",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507299&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Veltex Shizuoka 83, Tokyo United 74",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507300&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kagawa Five Arrows 78, Ehime Orange Vikings 76",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507311&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tachikawa Dice 100, Aomori Wat's 84",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507291&tab=4"
   }
  ],
  "feeds": {
@@ -10419,12 +10419,12 @@
    "last": "2026-08-08 23:59:59"
   },
   "REALGM": {
-   "count": 12933,
-   "last": "2027-01-01 11:33:49"
+   "count": 12935,
+   "last": "2027-01-01 18:56:30"
   },
   "SCORES": {
-   "count": 24858,
-   "last": "2027-01-01 17:55:22"
+   "count": 24862,
+   "last": "2027-01-01 18:57:20"
   },
   "SHEETS": {
    "count": 5492,
@@ -10443,6 +10443,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T18:54:41",
- "total": 65985
+ "generated_at": "2027-01-01T18:57:27",
+ "total": 65991
 }
