@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "NCAA Murray State 88, Drake 67",
+   "detected_at": "2027-01-01 16:15:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653034"
+  },
+  {
+   "detail": "NCAA Belmont 78, Illinois Chicago 66",
+   "detected_at": "2027-01-01 16:15:27",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6652279"
+  },
+  {
    "detail": "G League Westchester Knicks 123, Osceola Magic 116",
    "detected_at": "2027-01-01 15:33:18",
    "source": "SCORES",
@@ -10383,20 +10397,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507315&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 99, Tachikawa Dice 97",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507316&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kanazawa Samuraiz 76, Tokyo Hachioji Bee Trains 58",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507317&tab=4"
   }
  ],
  "feeds": {
@@ -10425,8 +10425,8 @@
    "last": "2027-01-01 11:33:49"
   },
   "SCORES": {
-   "count": 24847,
-   "last": "2027-01-01 15:33:18"
+   "count": 24849,
+   "last": "2027-01-01 16:15:27"
   },
   "SHEETS": {
    "count": 5492,
@@ -10445,6 +10445,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T16:14:22",
- "total": 65964
+ "generated_at": "2027-01-01T16:16:24",
+ "total": 65966
 }
