@@ -1,6 +1,48 @@
 {
  "events": [
   {
+   "detail": "NCAA Sacred Heart 89, Niagara 72",
+   "detected_at": "2027-01-01 17:55:22",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Niagara-at-Sacred-Heart/542632"
+  },
+  {
+   "detail": "NCAA Quinnipiac 61, Saint Peters 60",
+   "detected_at": "2027-01-01 17:55:19",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Saint-Peters-at-Quinnipiac/542631"
+  },
+  {
+   "detail": "NCAA USC Upstate 76, UNC Asheville 68",
+   "detected_at": "2027-01-01 17:55:15",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/UNC-Asheville-at-USC-Upstate/542372"
+  },
+  {
+   "detail": "NCAA Merrimack College 72, Manhattan 68",
+   "detected_at": "2027-01-01 17:55:10",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/ncaa/boxscore/2027-01-01/Merrimack-College-at-Manhattan/542633"
+  },
+  {
+   "detail": "Chinese CBA Guangzhou Loong Lions 95, Jiangsu Kendia 91",
+   "detected_at": "2027-01-01 17:54:50",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-01/Jiangsu-Kendia-at-Guangzhou-Loong-Lions/545587"
+  },
+  {
+   "detail": "Chinese CBA Shandong 93, Zhejiang Guangsha 79",
+   "detected_at": "2027-01-01 17:54:47",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://basketball.realgm.com/international/boxscore/2027-01-01/Zhejiang-Guangsha-at-Shandong/545590"
+  },
+  {
    "detail": "Chinese CBA Tianjin Ronggang 89, Sichuan Blue Whales 84",
    "detected_at": "2027-01-01 17:54:37",
    "source": "SCORES",
@@ -167,13 +209,6 @@
    "url": "https://www.ncaa.com/game/6656108"
   },
   {
-   "detail": "NCAA Sacred Heart 89, Niagara 72",
-   "detected_at": "2027-01-01 13:31:21",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6654877"
-  },
-  {
    "detail": "NCAA Marist 82, Canisius 54",
    "detected_at": "2027-01-01 13:15:26",
    "source": "SCORES",
@@ -181,25 +216,11 @@
    "url": "https://www.ncaa.com/game/6650517"
   },
   {
-   "detail": "NCAA Merrimack College 72, Manhattan 68",
-   "detected_at": "2027-01-01 13:15:26",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6653139"
-  },
-  {
    "detail": "Moses Moody  ~ number: - -> 24",
    "detected_at": "2027-01-01 13:03:26",
    "source": "WIKI",
    "type": "CHANGED",
    "url": "https://en.wikipedia.org/wiki/Moses_Moody"
-  },
-  {
-   "detail": "NCAA Quinnipiac 61, Saint Peters 60",
-   "detected_at": "2027-01-01 13:00:27",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.ncaa.com/game/6651344"
   },
   {
    "detail": "Mitar Bošnjaković  ~ team: Free agent -> Vojvodina",
@@ -10374,27 +10395,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507301&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Niigata Albirex BB 83, Yokohama Excellence 77",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507303&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Fukui Blowinds 83, Gifu Swoops 62",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507305&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 86, Bambitious Nara 65",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507307&tab=4"
   }
  ],
  "feeds": {
@@ -10423,8 +10423,8 @@
    "last": "2027-01-01 11:33:49"
   },
   "SCORES": {
-   "count": 24855,
-   "last": "2027-01-01 17:54:37"
+   "count": 24858,
+   "last": "2027-01-01 17:55:22"
   },
   "SHEETS": {
    "count": 5492,
@@ -10443,6 +10443,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T17:54:41",
- "total": 65979
+ "generated_at": "2027-01-01T18:05:12",
+ "total": 65982
 }
