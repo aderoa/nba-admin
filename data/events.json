@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Ante Tomić (basketball)  ~ league: Liga ACB Basketball Champions League -> Liga ACB BCL",
+   "detected_at": "2027-01-02 09:51:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/Ante_Tomi%C4%87_(basketball)"
+  },
+  {
+   "detail": "Ante Tomić (basketball)  ~ CAREER  + 2012–2020 FC Barcelona",
+   "detected_at": "2027-01-02 09:51:25",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Ante_Tomi%C4%87_(basketball)"
+  },
+  {
    "detail": "Adriatic League Liga ABA KK Spartak Subotica 82, KK Zadar 76",
    "detected_at": "2027-01-02 09:24:19",
    "source": "SCORES",
@@ -10374,20 +10388,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507197&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Veltex Shizuoka 91, Tryhoop Okayama 81",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507201&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokushima Gambarous 106, Bambitious Nara 69",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507203&tab=4"
   }
  ],
  "feeds": {
@@ -10428,14 +10428,14 @@
    "last": "2027-01-01 20:03:14"
   },
   "WIKI": {
-   "count": 12082,
-   "last": "2027-01-02 09:07:24"
+   "count": 12084,
+   "last": "2027-01-02 09:51:25"
   },
   "WIKIWATCH": {
    "count": 810,
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-02T09:42:41",
- "total": 66077
+ "generated_at": "2027-01-02T09:51:32",
+ "total": 66079
 }
