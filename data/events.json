@@ -1,6 +1,18 @@
 {
  "events": [
   {
+   "detail": "2027-01-01  Washington Wizards waived forward Anthony Gill.",
+   "detected_at": "2027-01-01 17:22:15",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
+   "detail": "2027-01-01  Washington Wizards waived forward Tristan Vukcevic.",
+   "detected_at": "2027-01-01 17:22:15",
+   "source": "TRANSACTIONS",
+   "type": "Waive"
+  },
+  {
    "detail": "Alan Williams (basketball)  ~ CAREER  + 2022–2024 South East Melbourne Phoenix",
    "detected_at": "2027-01-01 17:16:26",
    "source": "WIKI",
@@ -10383,20 +10395,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507294&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Nagoya Fighting Eagles 100, Fukushima Firebonds 74",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507296&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Earthfriends Tokyo Z 66, Saitama Broncos 62",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507302&tab=4"
   }
  ],
  "feeds": {
@@ -10433,8 +10431,8 @@
    "last": "2026-12-22 07:17:19"
   },
   "TRANSACTIONS": {
-   "count": 759,
-   "last": "2026-12-31 16:23:14"
+   "count": 761,
+   "last": "2027-01-01 17:22:15"
   },
   "WIKI": {
    "count": 12037,
@@ -10445,6 +10443,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T17:20:25",
- "total": 65973
+ "generated_at": "2027-01-01T17:22:22",
+ "total": 65975
 }
