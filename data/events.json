@@ -1,6 +1,41 @@
 {
  "events": [
   {
+   "detail": "James Anderson (basketball)  ~ team: Free agent -> -",
+   "detected_at": "2027-01-01 19:12:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/James_Anderson_(basketball)"
+  },
+  {
+   "detail": "James Anderson (basketball)  ~ position: Small forward / shooting guard -> -",
+   "detected_at": "2027-01-01 19:12:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/James_Anderson_(basketball)"
+  },
+  {
+   "detail": "James Anderson (basketball)  ~ career_end: - -> 2025",
+   "detected_at": "2027-01-01 19:12:25",
+   "source": "WIKI",
+   "type": "CHANGED",
+   "url": "https://en.wikipedia.org/wiki/James_Anderson_(basketball)"
+  },
+  {
+   "detail": "NBA TOR 130, LAC 95",
+   "detected_at": "2027-01-01 19:11:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.nba.com/game/0022600488"
+  },
+  {
+   "detail": "G League Grand Rapids Gold 119, Windy City Bulls 98",
+   "detected_at": "2027-01-01 19:11:17",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": ""
+  },
+  {
    "detail": "NCAA Fairfield 87, Rider 67",
    "detected_at": "2027-01-01 18:57:20",
    "source": "SCORES",
@@ -10360,41 +10395,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507270&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tachikawa Dice 82, Gifu Swoops 80",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507272&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Niigata Albirex BB 75, Iwate Big Bulls 51",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507276&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Saitama Broncos 89, Fukui Blowinds 64",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507278&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Nagoya Fighting Eagles 81, Bambitious Nara 65",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507282&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tryhoop Okayama 83, Tokushima Gambarous 59",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507284&tab=4"
   }
  ],
  "feeds": {
@@ -10423,8 +10423,8 @@
    "last": "2027-01-01 18:56:30"
   },
   "SCORES": {
-   "count": 24862,
-   "last": "2027-01-01 18:57:20"
+   "count": 24864,
+   "last": "2027-01-01 19:11:17"
   },
   "SHEETS": {
    "count": 5492,
@@ -10435,14 +10435,14 @@
    "last": "2027-01-01 17:22:15"
   },
   "WIKI": {
-   "count": 12040,
-   "last": "2027-01-01 18:27:26"
+   "count": 12043,
+   "last": "2027-01-01 19:12:25"
   },
   "WIKIWATCH": {
    "count": 810,
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T19:04:22",
- "total": 65991
+ "generated_at": "2027-01-01T19:12:30",
+ "total": 65996
 }
