@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Taiwanese TPBL Kaohsiung Aquas 101, New Taipei Kings 89",
+   "detected_at": "2027-01-02 08:03:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://tpbl.basketball/schedule/27583"
+  },
+  {
+   "detail": "Taiwanese TPBL New Taipei CTBC DEA 110, Formosa Dreamers 89",
+   "detected_at": "2027-01-02 08:03:26",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://tpbl.basketball/schedule/27584"
+  },
+  {
    "detail": "Kaodirichi Akobundu-Ehiogu  ~ team: Žalgiris Kaunas -> Joventut Badalona",
    "detected_at": "2027-01-02 07:37:35",
    "source": "WIKI",
@@ -10374,20 +10388,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507213&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Tokyo Hachioji Bee Trains 61, Earthfriends Tokyo Z 53",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507216&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 106, Fukui Blowinds 87",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507217&tab=4"
   }
  ],
  "feeds": {
@@ -10416,8 +10416,8 @@
    "last": "2027-01-01 21:00:34"
   },
   "SCORES": {
-   "count": 24888,
-   "last": "2027-01-02 07:26:57"
+   "count": 24890,
+   "last": "2027-01-02 08:03:26"
   },
   "SHEETS": {
    "count": 5492,
@@ -10436,6 +10436,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-02T08:03:23",
- "total": 66058
+ "generated_at": "2027-01-02T08:05:23",
+ "total": 66060
 }
