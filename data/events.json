@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Alan Williams (basketball)  ~ CAREER  + 2022–2024 South East Melbourne Phoenix",
+   "detected_at": "2027-01-01 17:16:26",
+   "source": "WIKI",
+   "type": "CAREER",
+   "url": "https://en.wikipedia.org/wiki/Alan_Williams_(basketball)"
+  },
+  {
+   "detail": "NCAA Charleston Southern 75, Longwood 71",
+   "detected_at": "2027-01-01 17:15:33",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://www.ncaa.com/game/6653318"
+  },
+  {
    "detail": "NBA SAS 120, WAS 101",
    "detected_at": "2027-01-01 16:31:01",
    "source": "SCORES",
@@ -10383,20 +10397,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507302&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Yokohama Excellence 90, Niigata Albirex BB 75",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507304&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Fukui Blowinds 80, Gifu Swoops 78",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507306&tab=4"
   }
  ],
  "feeds": {
@@ -10425,8 +10425,8 @@
    "last": "2027-01-01 11:33:49"
   },
   "SCORES": {
-   "count": 24850,
-   "last": "2027-01-01 16:31:01"
+   "count": 24851,
+   "last": "2027-01-01 17:15:33"
   },
   "SHEETS": {
    "count": 5492,
@@ -10437,14 +10437,14 @@
    "last": "2026-12-31 16:23:14"
   },
   "WIKI": {
-   "count": 12036,
-   "last": "2027-01-01 16:30:26"
+   "count": 12037,
+   "last": "2027-01-01 17:16:26"
   },
   "WIKIWATCH": {
    "count": 810,
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-01T17:08:23",
- "total": 65971
+ "generated_at": "2027-01-01T17:16:32",
+ "total": 65973
 }
