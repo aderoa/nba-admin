@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "detail": "Malaysian Major Basketball League NS Matrix Deers 82, Selangor Hornbills 68",
+   "detected_at": "2027-01-02 07:20:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2971449/boxscore"
+  },
+  {
+   "detail": "Malaysian Major Basketball League Johor Southern Tigers 88, KL Titans 74",
+   "detected_at": "2027-01-02 07:20:14",
+   "source": "SCORES",
+   "type": "FINAL",
+   "url": "https://hosted.dcd.shared.geniussports.com/MABA/en/competition/50458/match/2971450/boxscore"
+  },
+  {
    "detail": "2027-01-01  Acquired from Player Pool: Shammah Scott (Cruise)",
    "detected_at": "2027-01-02 07:19:52",
    "source": "GLEAGUE",
@@ -10374,20 +10388,6 @@
    "source": "SCORES",
    "type": "FINAL",
    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507261&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Ehime Orange Vikings 94, Kagoshima Rebnise 89",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507263&tab=4"
-  },
-  {
-   "detail": "Japanese B.One Kumamoto Volters 86, Rizing Zephyr Fukuoka 61",
-   "detected_at": "2026-12-26 17:21:55",
-   "source": "SCORES",
-   "type": "FINAL",
-   "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507265&tab=4"
   }
  ],
  "feeds": {
@@ -10416,8 +10416,8 @@
    "last": "2027-01-01 21:00:34"
   },
   "SCORES": {
-   "count": 24874,
-   "last": "2027-01-02 07:16:15"
+   "count": 24876,
+   "last": "2027-01-02 07:20:14"
   },
   "SHEETS": {
    "count": 5492,
@@ -10436,6 +10436,6 @@
    "last": "2026-12-31 15:34:38"
   }
  },
- "generated_at": "2027-01-02T07:20:06",
- "total": 66023
+ "generated_at": "2027-01-02T07:21:42",
+ "total": 66025
 }
